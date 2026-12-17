@@ -1,0 +1,22 @@
+p = 2147483579  S = 1500  dims by level: [3, 6, 17, 116]
+family size: 6650 (7s)
+  length  1: family     3  rank     3  relations    0  position-only 0
+  length  2: family     3  rank     3  relations    0  position-only 0
+  length  3: family     8  rank     8  relations    0  position-only 2
+  length  4: family    17  rank    17  relations    0  position-only 0
+  length  5: family    65  rank    44  relations   21  position-only 6
+  length  6: family   146  rank    74  relations   72  position-only 0
+  length  7: family   310  rank   177  relations  133  position-only 24
+  length  8: family   497  rank   323  relations  174  position-only 0
+  length  9: family   752  rank   609  relations  143  position-only 76
+  length 10: family  1049  rank   932  relations  117  position-only 0
+  length 11: family  1237  rank  1213  relations   24  position-only 168
+  length 12: family  1198  rank  1161  relations   37  position-only 0
+  length 13: family   909  rank   909  relations    0  position-only 138
+  length 14: family   381  rank   366  relations   15  position-only 0
+  length 15: family    72  rank    72  relations    0  position-only 18
+  length 16: family     3  rank     3  relations    0  position-only 0
+total 5914  matches McKone's list: True  relations: 736
+position-only dimension in L_0..L_4: [0, 0, 2, 14, 432] (13s)
+commuting pairs new at level 4: 90   at level 3: 1   at level 5: 93005
+a(5) <= 17483985 minus commuting pairs = 17390980

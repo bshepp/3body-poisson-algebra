@@ -1,0 +1,7 @@
+alpha=log  equal masses (beta=9; boundary beta*=9.0): J_0..J_2 = [52, 95, 110]
+alpha=4/5  equal masses (beta=9; boundary beta*=1.653061224489796): J_0..J_2 = [52, 95, 110]
+alpha=2    equal masses (beta=9; boundary beta*=None): J_0..J_2 = [52, 94, 110]
+alpha=12   equal masses (beta=9; boundary beta*=None): J_0..J_2 = [52, 95, 110]
+alpha=-4   equal masses (beta=9; boundary beta*=None): J_0..J_2 = [51, 92, 109]
+alpha=1    equal masses (beta=9; boundary beta*=1.0): J_0..J_2 = [52, 96, 110]
+alpha=7/10 equal masses (beta=9; boundary beta*=2.0864197530864197): J_0..J_2 = [52, 96, 110]

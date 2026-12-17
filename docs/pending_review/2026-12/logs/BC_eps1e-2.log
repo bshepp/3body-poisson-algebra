@@ -1,0 +1,30 @@
+eps=0.01
+B: spread at fixed beta / spread across beta (refuted if > 0.25 and > 3x noise)
+  alpha=0.5   s52/s53    ratio 6.18   within 0.043  noise 0.012
+  alpha=0.5   s96/s97    ratio 0.73   within 0.063  noise 0.019
+  alpha=0.5   s112/s113  ratio 0.63   within 0.124  noise 0.020
+  alpha=0.5   s116/s1    ratio 0.44   within 0.354  noise 0.025
+  alpha=0.5   max gap    ratio 1.02   within 1.691  noise 0.173
+  alpha=1.0   s52/s53    ratio 2.16   within 0.029  noise 0.011
+  alpha=1.0   s96/s97    ratio 1.04   within 0.045  noise 0.017
+  alpha=1.0   s112/s113  ratio 0.77   within 0.124  noise 0.020
+  alpha=1.0   s116/s1    ratio 0.43   within 0.334  noise 0.026
+  alpha=1.0   max gap    ratio 0.96   within 1.735  noise 0.209
+C: feature locations (max, min, sharpest bend) by alpha; target beta* = [3.24, 1.86, 1.0, 0.48]
+  s52/s53    path (1,1,t): [[None, 1.8, 0.6], [0.6, 5.2, 0.6], [0.6, 2.2, 0.6], [4.4, None, 0.4]]
+  s52/s53    path (1,3,t): [[None, None, 1.2], [None, 1.2, 0.4], [2.6, 1.6, 0.4], [3.2, None, 0.4]]
+  s52/s53    path (1,10,t): [[2.0, None, 1.2], [2.6, None, 1.4], [None, None, 1.6], [None, None, 0.4]]
+  s96/s97    path (1,1,t): [[None, 5.6, 0.4], [None, None, 0.4], [None, 0.4, 5.8], [None, None, 5.8]]
+  s96/s97    path (1,3,t): [[4.8, None, 1.6], [3.6, None, 3.4], [3.2, 1.0, 0.4], [3.2, None, 0.4]]
+  s96/s97    path (1,10,t): [[None, None, 0.4], [None, None, 0.4], [2.6, None, 0.4], [2.4, None, 6.2]]
+  s112/s113  path (1,1,t): [[3.8, 6.6, 6.6], [4.4, 1.0, 6.6], [5.0, 1.8, 6.8], [5.4, 2.8, 0.4]]
+  s112/s113  path (1,3,t): [[None, None, 0.8], [None, None, 0.4], [None, None, 0.4], [6.6, None, 0.4]]
+  s112/s113  path (1,10,t): [[6.0, None, 6.8], [5.6, None, 0.4], [5.2, None, 0.8], [4.8, 0.4, 0.4]]
+  s116/s1    path (1,1,t): [[None, None, 1.8], [None, None, 2.4], [None, None, 0.4], [None, None, 0.4]]
+  s116/s1    path (1,3,t): [[None, None, 0.4], [6.4, None, 0.4], [6.4, None, 0.4], [6.4, None, 0.4]]
+  s116/s1    path (1,10,t): [[None, None, 0.4], [6.2, None, 0.4], [6.2, None, 0.4], [6.2, None, 0.4]]
+  max gap    path (1,1,t): [[0.8, 6.6, 1.6], [0.8, 6.6, 1.6], [1.0, 6.6, 1.0], [1.0, 2.0, 1.4]]
+  max gap    path (1,3,t): [[1.2, 4.6, 6.4], [1.2, 5.0, 2.0], [1.0, 5.0, 1.2], [1.2, 4.6, 2.0]]
+  max gap    path (1,10,t): [[3.0, 4.8, 5.2], [3.6, 4.4, 4.4], [3.6, 4.4, 3.8], [3.2, 6.0, 4.2]]
+C: any statistic tracks beta*: False | same rule with random targets passes 0.1% of the time
+[69s]

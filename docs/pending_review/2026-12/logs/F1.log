@@ -1,0 +1,5 @@
+alpha=1/2  equal masses: random momenta [1, 10, 55, 115]  circular [1, 10, 55, 115]
+alpha=1    equal masses: random momenta [1, 10, 55, 115]  circular [1, 10, 55, 115]
+alpha=3/2  equal masses: random momenta [1, 10, 55, 115]  circular [1, 10, 55, 115]
+alpha=log  equal masses: random momenta [1, 10, 55, 115]  circular [1, 10, 55, 115]
+[18s]

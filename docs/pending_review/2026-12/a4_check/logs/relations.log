@@ -1,0 +1,4 @@
+p=2147483647 free-u: dims [3, 6, 17, 116], family 6650, rank 5914, by length [3, 3, 8, 17, 44, 74, 177, 323, 609, 932, 1213, 1161, 909, 366, 72, 3] (14s)
+p=2147483629 free-u: dims [3, 6, 17, 116], family 6650, rank 5914, by length [3, 3, 8, 17, 44, 74, 177, 323, 609, 932, 1213, 1161, 909, 366, 72, 3] (27s)
+p=2147483587 free-u: dims [3, 6, 17, 116], family 6650, rank 5914, by length [3, 3, 8, 17, 44, 74, 177, 323, 609, 932, 1213, 1161, 909, 366, 72, 3] (40s)
+relations: 736  unreconstructed entries: 0  largest |integer coefficient|: 68  longest relation: 425

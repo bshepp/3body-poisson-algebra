@@ -7073,3 +7073,31 @@ of the tree to C:\Users\Snarf\AppData\Local\Temp\jet_eval_dups\ (the
 auto-mode classifier refused a delete); jet_eval/.gitignore ignores
 *.npy/*.npz value checkpoints. jaga was off (ping timed out); everything
 above ran on the desktop.
+
+## 2026-12-15/16 — a(4) = 5,914 proved by Robert P. P. McKone; L1 proof draft; atlas stability test
+
+**1. OEIS A395423 extended.** Robert P. P. McKone added a(4) = 5914 with a proof outline on
+2026-11-19 (approved 2026-11-27): equal masses, planar, 1/r, plus 561134 <= a(5) <= 17483832. Both
+bounds on a(4) were reproduced independently (`docs/pending_review/2026-12/A4_PROOF_CHECK.md`): the 16
+block ranks at a new prime on real phase-space points, and an upper bound from 736 relations of our
+own (`a4_check/relations.json.gz`). Not checked: the lower bound on a(5), and McKone's 91 identities,
+which are not published. Our July and September mod-p runs are described as supporting evidence;
+the proof is McKone's.
+
+**2. Site, explainer and docs updated** to a(4) = 5914, proved by McKone. Dated records (v0.2.0
+release notes, phase-1 findings, earlier log entries) were left as written. The papers were not
+edited: Paper 1 still says d(4) >= 5,604 and that the sequence is not in the OEIS.
+
+**3. Correction.** `results/jet_eval/a4_census_summary.json` called the July value a lower bound
+"unconditionally". Those runs sample u_ij as free variables. The runs on real phase-space points
+(2026-09-25, 2026-12-16) give the physical lower bound and agree.
+
+**4. Earlier in the session (all in `docs/pending_review/2026-12/`, unreviewed).** Draft hand proof
+that dim L_1 = N(3N-5)/2 for all N (`L1_FORMULA_PROOF.md`). Exact test of whether the atlas encodes
+stability boundaries (`ATLAS_STABILITY_TEST.md`): it does not; it does see the symmetry of the
+equal-mass Lagrange triangle.
+
+**5. Site deploy.** Only the a(4) updates went live, applied to the live copies of `index.html` and
+`tracker.html`. A full sync was not run: the July wording corrections are still held for review
+(commit `92ceb0d`), and the local `data/figures/manifest.json` no longer matches what `figures.html`
+reads. The deploy note in `project_status.md` said the live site carries current `main`; corrected.

@@ -625,11 +625,11 @@ body::before {
         <h3>The Universal Singular Sequence (N=3)</h3>
         <div style="text-align:center; padding: 1rem 0;">
           <span style="font-size:2rem; font-weight:700; color:var(--phosphor); font-family:var(--mono); text-shadow: 0 0 20px var(--phosphor-glow);">
-            [ 3, &nbsp;6, &nbsp;17, &nbsp;116, &nbsp;≥5604 ]
+            [ 3, &nbsp;6, &nbsp;17, &nbsp;116, &nbsp;5914 ]
           </span>
         </div>
         <div style="font-size:0.75rem; color:var(--text-secondary); text-align:center;">
-          Level 0 through 4 · Level-4 lower bound from SVD at 200K samples
+          Level 0 through 4 · Level 4 proved by <a href="https://oeis.org/wiki/User:Robert_P._P._McKone" target="_blank" rel="noopener" style="color:var(--phosphor); text-decoration:none;">Robert P. P. McKone</a> for equal masses, planar, 1/r (<a href="https://oeis.org/A395423" target="_blank" rel="noopener" style="color:var(--phosphor); text-decoration:none;">OEIS A395423</a>, Nov 2026)
         </div>
       </div>
 
@@ -789,8 +789,8 @@ body::before {
         </div>
         <div class="phase-items">
           <div class="work-item"><span class="id">4.1</span><div><div class="title">Independent CAS Verification (Mathematica &amp; SageMath)</div><div class="desc">Wolfram Language 14.3 reproduces [3, 6, 17, 116] for both 1/r (40s) and 1/r² (50s), and the harmonic closure [3, 6, 13, 15, 15] through L=4 (Apr 21, 2026), using <code>MatrixRank</code> over <code>Rationals</code> on a <code>SparseArray</code>, an exact rational rank algorithm. A third leg, SageMath (FLINT-backed rank over GF(2³¹−1), a mod-p rank), confirms the same numbers (2026-05-11). The headline numbers now stand on three independent CAS implementations: two exact rational legs (SymPy, and Wolfram MatrixRank over Rationals) plus a mod-p leg (SageMath, FLINT-backed rank over GF(2³¹−1)).</div></div><span class="chip chip-done">Done</span></div>
-          <div class="work-item"><span class="id">4.2</span><div><div class="title">OEIS Submission of [3, 6, 17, 116]: <a href="https://oeis.org/A395423" target="_blank" rel="noopener" style="color:var(--phosphor); text-decoration:none;">A395423</a></div><div class="desc">Submitted to OEIS Apr 21, 2026; A-number <strong>A395423</strong> assigned, awaiting editorial review. Source-format draft and human-readable companion staged in <code>OEIS/candidates/A395423.md</code>. Four further candidate sequences drafted (N=4 singular, N=3 harmonic, L2 closed-form, A095794 cross-reference) for follow-on submission once the headline entry is approved.</div></div><span class="chip chip-wip">In Review</span></div>
-          <div class="work-item"><span class="id">4.3</span><div><div class="title">Level-4 Bound Improvement</div><div class="desc">Current: d(4) ≥ 5,604 at 200K samples. mpmath at 4.4% when reclaimed.</div></div><span class="chip chip-todo">Not Started</span></div>
+          <div class="work-item"><span class="id">4.2</span><div><div class="title">OEIS Submission of [3, 6, 17, 116]: <a href="https://oeis.org/A395423" target="_blank" rel="noopener" style="color:var(--phosphor); text-decoration:none;">A395423</a></div><div class="desc">Submitted Apr 21, 2026; published Jul 29, 2026 as <strong>A395423</strong>. Extended to a(4) = 5914 by Robert P. P. McKone, Nov 2026. Four further candidate sequences drafted (N=4 singular, N=3 harmonic, L2 closed-form, A095794 cross-reference) for follow-on submission.</div></div><span class="chip chip-done">Done</span></div>
+          <div class="work-item"><span class="id">4.3</span><div><div class="title">Level-4 Dimension: d(4) = 5,914</div><div class="desc">Proved by Robert P. P. McKone for equal masses, planar, 1/r (OEIS A395423, Nov 2026). Our modular computations support the result and give the same value for 1/r² and 1/r³, where no proof is known yet. In 1D our runs find at least 5,042; whether 1D and planar differ is open.</div></div><span class="chip chip-done">Done</span></div>
         </div>
       </div>
 
@@ -1027,9 +1027,9 @@ body::before {
         <h4>Falsifiable Predictions (Paper 3)</h4>
         <p>Three predictions that would falsify or strengthen the universality conjecture:</p>
         <div class="evidence-grid" style="grid-template-columns:1fr;">
-          <div class="evidence"><span class="check">✓</span> <strong>P1:</strong> N=5, d=1 → [10, 25, 145] confirmed through L2; L3 OOM-blocked on 256 GB (brackets checkpointed on S3; mod-p rank is the open route)</div>
+          <div class="evidence"><span class="check">✓</span> <strong>P1:</strong> N=5, d=1 → [10, 25, 145] confirmed through L2; L3 = 5,965 (modular rank, Jul 2026)</div>
           <div class="evidence"><span class="check">✓</span> <strong>P2:</strong> N=4 with 1/r², 1/r³, log(r) → all confirmed [6, 14, 62] (Apr 1, 2026)</div>
-          <div class="evidence"><span class="pending">○</span> <strong>P3:</strong> d(4) for 1/r² → predict matches d(4) for 1/r (level-4 universality)</div>
+          <div class="evidence"><span class="check">✓</span> <strong>P3:</strong> d(4) for 1/r² → matches d(4) = 5,914 for 1/r (modular rank, Jul 2026; also 1/r³)</div>
         </div>
       </div>
     </div>

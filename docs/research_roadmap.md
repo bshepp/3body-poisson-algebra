@@ -14,7 +14,7 @@ by estimated value per compute-hour.
 | Exact symbolic engine | Dimension sequence [3, 6, 17, 116] via SymPy + polynomial u_ij representation |
 | Mass invariance | Sequence independent of mass ratios for generic masses (tested 20+ configs including Tsygvintsev; proved symbolically over ℚ(m₁,m₂,m₃) for generic masses, proper exceptional subvariety not excluded) |
 | Potential comparison | Harmonic (r^2) closes at dim 15; Calogero-Moser (1/r^2) matches Newton (1/r) at [3,6,17,116] |
-| Level 4 lower bound | d(4) ≥ 5,604 (200,000 float64 samples; boundary gap only ≈1.2×, NOT definitive) — up from 4,501 at 30K samples; d(4) ≥ 3,112 at Lagrange (20K samples) |
+| Level 4 dimension | d(4) = 5,914, proved by Robert P. P. McKone (OEIS A395423, Nov 2026; equal masses, planar, 1/r), supported by our mod-p runs. Earlier float64 bound: 5,604 at 200K samples; d(4) ≥ 3,112 at Lagrange (20K samples) |
 | High-res atlas (eps=5e-3) | 100x100 grid, all 3 potentials, full SV spectra |
 | S3 symmetry discovery | Gap ratio valleys trace the three isosceles curves; Lagrange point is S3 fixed point |
 | SV landscape analysis | SV #116 varies 4000x across shape sphere; spectral fingerprints differ between 1/r and 1/r^2 |
@@ -176,6 +176,9 @@ there is 2D ring structure to resolve.
 current dimension) varies with configuration.
 
 **Current state**: Level 4 computed at multiple configurations:
+- **Exact value (Nov 2026)**: d(4) = 5,914, proved by Robert P. P. McKone
+  (OEIS A395423) for equal masses, planar, 1/r. The float64 figures below
+  are the earlier, sample-limited bounds.
 - **Generic (global)**: d(4) >= 5,604 (200,000 float64 samples; boundary
   gap only ≈1.2×, NOT definitive) — up from 4,501 at 30K samples (gap
   ratio 2,225 in full SVD spectrum). Dimension sequence:
@@ -273,9 +276,9 @@ sequence [3, 3, 11, 99]) to the On-Line Encyclopedia of Integer Sequences.
 - A clear mathematical definition
 - References or a preprint
 
-**Status**: **A395423 PROPOSED**, under editorial review (submitted Apr 21, 2026; proposed Jul 11, 2026).
-Level 4 lower bound now at d(4) >= 5,604 (200,000
-samples; boundary gap ≈1.2×, not definitive) — up from 4,501 at 30K samples.
+**Status**: **A395423 PUBLISHED** (submitted Apr 21, 2026; approved Jul 29, 2026).
+Extended in November 2026 by Robert P. P. McKone, who proved a(4) = 5,914
+(equal masses, planar, 1/r) and bounded a(5).
 
 **Next steps**:
 1. Finalize preprint.tex with multi-epsilon atlas results

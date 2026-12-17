@@ -127,15 +127,17 @@ To make sure the answer is *exact* we ran the computation two ways:
 
 Both methods agree, on $1/r$ and on $1/r^2$.
 
-### a(4) = ? — open
+### a(4) = 5914
 
-$a(4)$ is not yet known exactly. The best current bound is
-$a(4) \ge 5{,}604$ (200,000 float64 samples; the boundary gap there is
-only $\approx 1.2\times$, not a definitive rank gap). An exact rank
-computation is blocked: the mod-$p$ approach (Lane C) stalls on
-symbolic bracket generation at level 4, having produced only 26 of the
-11,937 brackets required. No compute job is currently running toward
-$a(4)$.
+Proved by Robert P. P. McKone (OEIS A395423, November 2026) for three
+equal masses in the plane with $V = 1/r$. A family of 6,650 functions
+spans level 4, and 736 independent exact relations among them give
+$a(4) \le 5914$. Exact ranks modulo two primes, added up over bracket
+length, give $a(4) \ge 5914$.
+
+Our own mod-$p$ computations support this: they give 5,914 for $1/r$,
+and the same value for $1/r^2$ and $1/r^3$, where no proof is known yet.
+McKone also bounds the next term: $561134 \le a(5) \le 17483832$.
 
 ---
 
@@ -202,7 +204,7 @@ Two adjacent A-numbers are worth knowing about:
   for any $N \ge 3$.
 
 After level 1 the sequence stops being a polynomial in any obvious
-parameter. Whether $a(2) = 17$, $a(3) = 116$, $a(4) = ?$ have a closed
+parameter. Whether $a(2) = 17$, $a(3) = 116$, $a(4) = 5914$ have a closed
 form is an open question.
 
 ---
@@ -223,10 +225,10 @@ Three reasons.
    (SageMath, FLINT-backed rank over GF(2^31-1)). This is more than the
    bar OEIS sets and is recorded in our submission as evidence.
 
-3. **An open question with a definite first answer.** $a(4)$ is not
-   yet known exactly. OEIS has the keyword `more` for exactly this
-   case, and the entry can be amended once an exact $a(4)$ is
-   eventually obtained.
+3. **An open question that others can move.** When the entry was
+   published $a(4)$ was open, which is what the OEIS keyword `more` is
+   for. Robert P. P. McKone settled it four months later; $a(5)$ is
+   now the open term.
 
 ---
 

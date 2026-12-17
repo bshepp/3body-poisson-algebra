@@ -1,6 +1,6 @@
 # Three-Body Poisson Algebra — Project Status & Roadmap
 
-*Last updated: November 1, 2026 (website lockdown; deploy note corrected)*
+*Last updated: December 16, 2026 (a(4) = 5,914 proved by Robert P. P. McKone, OEIS A395423)*
 
 ---
 
@@ -105,7 +105,7 @@ below and results/symbolic_rank/rank_N5_d1_1r_L3_modp.json.
 
 | # | Task | Progress | Status |
 |---|---|---|---|
-| 1 | **Level-4 mpmath rank computation** | 667/15,000 rows (4.4%) | Superseded 2026-07-30 by the mod-p jet-evaluation census (a(4) = 5,914, five-fold verified by 2026-11-01); checkpoint left on S3, no relaunch planned. |
+| 1 | **Level-4 mpmath rank computation** | 667/15,000 rows (4.4%) | Superseded. a(4) = 5,914 is proved by Robert P. P. McKone (OEIS A395423, Nov 2026; equal masses, planar, 1/r) and supported by our mod-p jet-evaluation runs; checkpoint left on S3, no relaunch planned. |
 
 ### Completed — GUE Log-Gas / Prime Distribution (April 11, 2026)
 
@@ -761,4 +761,4 @@ Topbar updated across all 6 pages: `Data Explorer` → `Figures`, plus a new `Da
 
 About-page rewrite: tier names changed from "For Everyone / High School / Undergraduate / Graduate" to neutral "Overview / Concepts / Methods / Formalism". Tier-4 N=4 result updated to current `[6, 14, 62, 1260]` exact-L3 plus the closed-form L0/L1/L2 formulas; stale Dirac-constraints bullet replaced with the BGS spectral-statistics result; quantum/neural/GUE one-liners added. See `docs/session_log.md` Phase 11 for the full rendering-bug iteration log (gap_score_map vs gap_map mismatch, validity masking, axis aspect ratios, and 5 other root-cause fixes).
 
-Deployment status: **deployed.** The live site at `https://nbody.briansheppard.com` carries the current `main` (Datasets, Figures, `figures_v2/`, favicon set and 404 page verified live 2026-11-01). Since 2026-11-01 the bucket `nbody-briansheppard-com` is private behind CloudFront `E3AHN5BEM2KUCH` with an Origin Access Control; see `CLAUDE.md` for the deploy command and the directory-index caveat.
+Deployment status: **partly behind `main`** (corrected 2026-12-16). The live site at `https://nbody.briansheppard.com` has the Datasets and Figures pages, `figures_v2/`, the favicon set and the 404 page, but the July 2026 wording corrections to the about, datasets, home and tracker pages were never published; commit `92ceb0d` records them as held for review. On 2026-12-16 only the a(4) = 5914 updates were applied to the live copies of `index.html` and `tracker.html`. **Do not run a full `aws s3 sync website/` yet:** besides publishing the held edits, it would replace `data/figures/manifest.json` with a local version that lacks the `systems` and `analyses` fields `figures.html` reads. Since 2026-11-01 the bucket `nbody-briansheppard-com` is private behind CloudFront `E3AHN5BEM2KUCH` with an Origin Access Control; see `CLAUDE.md` for the deploy command and the directory-index caveat.

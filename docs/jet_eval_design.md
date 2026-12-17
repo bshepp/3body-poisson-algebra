@@ -86,6 +86,11 @@ match the symbolic engine's kept-generator histograms exactly.
    [3,6,17,116] reproduced in both runs, ~7 min per run on the
    48 GB desktop. Consistent with (and explaining) the sample-limited
    float64 bound d(4) ≥ 5,625. Artifacts: results/jet_eval/.
+   **Proved Nov 2026** by Robert P. P. McKone (OEIS A395423) for equal
+   masses, planar, 1/r; these runs are supporting evidence. They treat
+   u_ij as free variables, so on their own they do not bound the
+   physical problem from below; runs on real phase-space points
+   (2026-09-25, 2026-12-16) do, and agree.
 2. **N=6 L3** (the L3(6) = 17,979 vs 18,249 hypothesis test): ~25.6M
    trees over 27 variables. The L2-jet stage dominates; estimated
    jaga-hours to low-days, vs "OOM during generation" before. Needs

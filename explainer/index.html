@@ -353,7 +353,7 @@
 </section>
 
 <section id="s10">
-  <h2><span class="num">§10</span> The frontier: $a(4) \geq 5604$</h2>
+  <h2><span class="num">§10</span> The frontier: $a(4) = 5914$, and then $a(5)$</h2>
   <p>
     Level 4 is simply the next term of A395423 itself, not a different
     physical system. (A genuinely different four-body problem exists
@@ -361,35 +361,40 @@
     question, four bodies is another, and the four-body case is already
     solved exactly through level 3 for $1/r$,
     <code>[6, 14, 62, 1260]</code>.)
-    Bracketing the 116 level-3 generators against the original seed
-    produces 11,937 candidate brackets before any rank reduction, far
-    beyond what the symbolic pipeline that handled levels 0 through 3
-    can chew through directly. The best evidence so
-    far comes from a 200,000-sample numerical SVD run on AWS spot
-    instances:
+    Level 4 produces 11,937 candidate brackets before any rank
+    reduction, far beyond what the symbolic pipeline that handled
+    levels 0 through 3 can work through directly. For a long time all
+    we had was a lower bound. In November 2026
+    <a href="https://oeis.org/wiki/User:Robert_P._P._McKone">Robert P. P. McKone</a>
+    settled it, for three equal masses in the plane with $V = 1/r$:
   </p>
-  $$ a(4) \;\geq\; 5604. $$
+  $$ a(4) \;=\; 5914. $$
+  <p>
+    His proof squeezes the answer from both sides. The brackets can be
+    cut down to a family of 6,650 functions, and 736 exact relations
+    among them leave at most 5,914. Sorting the brackets by how many
+    Hamiltonians they contain, then computing exact ranks modulo two
+    large primes, shows there are at least 5,914.
+  </p>
   <figure class="widget">
     <canvas id="front-canvas" width="720" height="320"></canvas>
     <figcaption>
-      Each bar is a step in the sampling climb toward $a(4)$: the bound
-      rises from 4,501 at 30,000 samples to 5,604 at 200,000. Even at
-      200,000 samples the boundary gap is only about 1.2&times;, so this
-      remains a lower bound, not a definitive rank. A parallel attempt
-      at the exact rank, computing modulo a large prime instead of over
-      the rationals, has stalled before it ever reached the rank step:
-      it cannot finish generating the symbolic level-4 brackets
-      themselves. Pushing the bound further needs either a faster
-      symbolic path or considerably more compute. If you would like to
-      help, the code is on
+      The lighter bars are our early numerical lower bounds, rising from
+      4,501 at 30,000 samples to 5,604 at 200,000 and never quite
+      arriving. The last bar is the proved value. Our later modular
+      computations agree with it, and give the same number for $1/r^2$
+      and $1/r^3$, where it is not yet proved. The new frontier is the
+      next term, which McKone bounds by
+      $561134 \leq a(5) \leq 17483832$. If you would like to help, the
+      code is on
       <a href="https://github.com/bshepp/3body-poisson-algebra">GitHub</a>
-      and the integer sequence
-      $\bigl[3, 6, 17, 116, \geq 5604, \ldots\bigr]$ has been submitted
-      to the OEIS as <strong>A395423</strong>.
+      and the sequence is
+      <a href="https://oeis.org/A395423"><strong>A395423</strong></a> in
+      the OEIS.
     </figcaption>
   </figure>
   <p class="closing">
-    Three bodies. One bracket. Four numbers. The rest is open.
+    Three bodies. One bracket. Five numbers. The rest is open.
   </p>
 </section>
 

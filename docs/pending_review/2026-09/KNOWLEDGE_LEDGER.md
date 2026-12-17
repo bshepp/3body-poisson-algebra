@@ -62,7 +62,8 @@
 | same for 1/r², 1/r³ (potential-universal one level further) | EXACT-p, 1 + 2 runs each **[2026-11-08]** | `results/jet_eval/a4_census_r{2,3}.json`, `a4_verify_r2_r3_library_2026-09-30.json` |
 | d(4) ≥ 5,914 planar, independent third method | ⚠ EXACT-p, 1 run (Sept review; different code path, word-length blocks) | `REVIEW_PENDING.md` B4, `scripts/d4.py` |
 | **d(4) ≥ 5,042 in 1D** | ⚠ EXACT-p lower bound, 2 runs agree | same |
-| d(4) exactly 5,914; 1D ≠ planar | **not proven**; needs an exact upper bound | B4 |
+| d(4) = 5,914 exactly, planar, equal masses, 1/r | **PROVED by Robert P. P. McKone** (OEIS A395423, 2026-11-19); both bounds reproduced here **[2026-12-16]** | OEIS A395423; `../2026-12/A4_PROOF_CHECK.md` |
+| d(4) = 5,914 for other masses, 1/r², 1/r³; 1D ≠ planar | **not proven**; needs an exact upper bound | B4 |
 | mpmath high-precision rank | STALLED at 665 of 15,000 rows; SUPERSEDED by jet evaluation **[2026-11-08]** | `results/level4_mpmath/` |
 | Lane C (mod-p streaming, April) | ABANDONED; 26 of 11,937 brackets; the sample count capped the rank at 120 | session log; "never resurrect as configured" |
 

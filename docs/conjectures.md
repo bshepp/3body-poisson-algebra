@@ -309,10 +309,14 @@ appear at non-symmetric points across a comprehensive scan.
 
 - Does d(4) for 1/r^2 match d(4) for 1/r? If yes, the sequences
   might be identical to all orders. If no, the singularity power
-  matters at higher levels.
+  matters at higher levels. **Computed: yes.** d(4) = 5,914 for 1/r is
+  proved by Robert P. P. McKone (OEIS A395423, Nov 2026; equal masses,
+  planar); mod-p ranks give 5,914 for 1/r^2 and 1/r^3 as well, without
+  a proof so far.
 
 - Is there a closed-form formula for d(n)? The sequence [3, 6, 17,
-  116] is now submitted as OEIS A395423 (proposed 2026-07-11). The growth differences
+  116, 5914] is OEIS A395423 (published 2026-07-29; a(4) by Robert P. P.
+  McKone). The first growth differences
   [3, 3, 11, 99] and second differences [0, 8, 88] hint at a
   pattern but don't pin one down.
 
@@ -385,8 +389,9 @@ singular central potential in d = 1, 2, or 3 spatial dimensions:
 - N=7: sequence [21, 56, 476] through Level 2
 - N=8: sequence [28, 76, 748] through Level 2
 
-All independent of spatial dimension. The N=3 algebra: d(4) ≥ 5,604
-(200K samples; infinite GK dimension conjectured).
+All independent of spatial dimension through the levels listed. The N=3
+algebra: d(4) = 5,914 (planar, equal masses, 1/r; proved by Robert P. P.
+McKone, OEIS A395423). In 1D the known lower bound is 5,042.
 
 **L2 scaling formula status (Apr 2026):** The cubic formula
 L2(N) = (13N³−42N²+83N−120)/6, fitted from N=3,4,5,6, has been

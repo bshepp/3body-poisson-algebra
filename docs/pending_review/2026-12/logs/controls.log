@@ -1,0 +1,17 @@
+1. engine vs the September script (V=-m m/r)
+   Lagrange, random masses   J = [52, 96, 112, 116]  expect 52, 96, ...
+   midpoint, equal masses    J = [38, 83]  expect 38, 83
+   midpoint, random masses   J = [40, 83]  expect 40, 83
+2. positive control: discriminant of the linearised flow (0 = boundary)
+   alpha=1/2  on beta*    disc zero: True
+   alpha=1/2  on beta*/2  disc zero: False
+   alpha=1/2  random      disc zero: False
+   alpha=1    on beta*    disc zero: True
+   alpha=1    on beta*/2  disc zero: False
+   alpha=1    random      disc zero: False
+   alpha=3/2  on beta*    disc zero: True
+   alpha=3/2  on beta*/2  disc zero: False
+   alpha=3/2  random      disc zero: False
+   log        equal       disc zero: True
+   log        random      disc zero: False
+[9s]

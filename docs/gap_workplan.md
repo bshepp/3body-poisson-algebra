@@ -155,7 +155,7 @@
 ### 4.2 Growth Rate Formula / Generating Function
 - **Status:** NOT STARTED (but new data available)
 - **Task:** With data points:
-  - N=3: d(k) = [3, 6, 17, 116, ≥5604]
+  - N=3: d(k) = [3, 6, 17, 116, 5914]
   - N=4: d(k) = [6, 14, 62, 1260] (exact over Q). new_L3(4) = 1198.
   - N=5: d(k) = [10, 25, 145, 5965] (L0–L2 exact over Q, d-independent; L3 mod-p triply verified 2026-07-29 on jaga — see results/symbolic_rank/rank_N5_d1_1r_L3_modp.json).
   - N=6: d(k) = [15, 39, 279] (exact over Q, d-independent)
@@ -171,8 +171,9 @@
 - **Question answered:** Is there a pattern, or is the sequence "wild"?
 
 ### 4.3 Level-4 Bound Improvement
-- **Status:** ✅ RESOLVED 2026-07-30 — **a(4) = 5,914** (mod-p, doubly verified at two prime/seed pairs, full corrected 11,937-tree census, S=8192, prefix [3,6,17,116] reproduced both runs). Computed via the new jet-evaluation route (docs/jet_eval_design.md) in ~7 min/run on the local desktop; artifacts in results/jet_eval/. Supersedes the float64 ladder (d(4) ≥ 5,625, consistent) and the abandoned mpmath route.
-- **Remaining:** potential-universality of a(4) (published universality covers L0–L3); decide on submitting the extension to A395423 (keyword `more`); optional exact-QQ or additional-prime strengthening for that submission.
+- **Status:** ✅ PROVED — **a(4) = 5,914**, by Robert P. P. McKone (OEIS A395423, added 2026-11-19) for equal masses, planar, 1/r. Both bounds were reproduced here on 2026-12-16 (docs/pending_review/2026-12/A4_PROOF_CHECK.md).
+- **Supporting computation (2026-07-30):** the same value (mod-p, doubly verified at two prime/seed pairs, full corrected 11,937-tree census, S=8192, prefix [3,6,17,116] reproduced both runs). Computed via the new jet-evaluation route (docs/jet_eval_design.md) in ~7 min/run on the local desktop; artifacts in results/jet_eval/. Supersedes the float64 ladder (d(4) ≥ 5,625, consistent) and the abandoned mpmath route.
+- **Remaining:** an upper bound for unequal masses and for 1/r², 1/r³ (mod-p runs give 5,914 there too); whether 1D differs (lower bound 5,042); a(5), bounded by McKone as 561,134 ≤ a(5) ≤ 17,483,832.
 
 ### 4.4 Symbolic Rank Over Q (Exact Algebraic Dimension)
 - **Status:** ✅ COMPLETED — Rank [3, 6, 17, 116] confirmed at 5 specific mass points (exact over Q) and with symbolic masses (exact over Q(m1,m2,m3)). Mass invariance is now proved symbolically for generic masses over ℚ(m₁,m₂,m₃) (rank 116 outside a possible proper subvariety, none found). See `symbolic_rank.py`, results in `results/symbolic_rank/`.

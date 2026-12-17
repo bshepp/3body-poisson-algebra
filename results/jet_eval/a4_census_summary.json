@@ -12,7 +12,7 @@
   ],
   "prefix_validation": "cumulative [3, 6, 17, 116] reproduced exactly in both runs before the L4 fold",
   "no_saturation": "5914 < 8192 samples (headroom 2278)",
-  "epistemic_status": "certified lower bound a(4) >= 5914 unconditionally; equality up to Schwartz-Zippel probability ~1e-4 per run at two independent primes/seeds — same rung as the L3(5) = 5965 result. One rung below exact QQ.",
+  "epistemic_status": "SUPPORTING EVIDENCE: a(4) = 5914 was proved by Robert P. P. McKone (OEIS A395423, 2026-11-19; equal masses, planar, 1/r). [Corrected 2026-12-16: this field used to say 'certified lower bound unconditionally'. These runs sample u_ij as free variables, so they bound the free-variable version; runs on real phase-space points agree, see docs/pending_review/2026-12/A4_PROOF_CHECK.md.] Equality up to Schwartz-Zippel probability ~1e-4 per run at two independent primes/seeds — same rung as the L3(5) = 5965 result. One rung below exact QQ.",
   "consistency": {
     "float64_bound": "d(4) >= 5,625 (2026-07-19 jaga, 200K samples, sample-limited) — consistent, and explains the non-definitive boundary gap: the true rank exceeds what 200K float64 samples resolved by 289",
     "new_per_level_4": 5798,

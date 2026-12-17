@@ -57,6 +57,6 @@ explainer/
 | §7      | Spatial dimension $d\in\{1,2,3\}$                              | ✅ |
 | §8      | Mass invariance                                                | ✅ |
 | §9      | SVD rank gap $>10^9$ (exact rank is proved over ℚ)             | ✅ |
-| §10     | The frontier: $a(4)\geq 5604$                                  | ✅ |
+| §10     | The frontier: $a(4)=5914$ (McKone), and $a(5)$                 | ✅ |
 
 Side-tracks (collapsibles) D1–D5 follow once the spine is up.

@@ -36,9 +36,9 @@
     },
     {
       label: 'L₄',
-      dim: '≥ 5604',
-      desc: 'level 4 frontier: lower bound from 200K-sample SVD on AWS',
-      items: ['(thousands more, exact dimension still open)']
+      dim: 5914,
+      desc: 'level 4: 5,798 new generators, proved by Robert P. P. McKone (2026)',
+      items: ['(equal masses, planar, V = 1/r; level 5 is open)']
     }
   ];
 

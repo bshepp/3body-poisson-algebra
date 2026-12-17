@@ -1,4 +1,4 @@
-// §10 The frontier: a(4) ≥ 5604, climbing-bar timeline of the lower bound
+// §10 The frontier: early numerical lower bounds on a(4), then the proved value 5914
 (function () {
   const cv = document.getElementById('front-canvas');
   if (!cv) return;
@@ -12,7 +12,8 @@
     { label: '50K samples', v: 5009, note: 'numerical SVD' },
     { label: '100K samples', v: 5449, note: 'numerical SVD' },
     { label: '150K samples', v: 5588, note: 'numerical SVD' },
-    { label: '200K samples (AWS)', v: 5604, note: 'current lower bound' }
+    { label: '200K samples', v: 5604, note: 'numerical SVD' },
+    { label: 'exact value', v: 5914, note: 'proved by McKone' }
   ];
 
   const padL = 70, padR = 30, padT = 30, padB = 60;
@@ -35,7 +36,7 @@
   }
   ctx.fillStyle = '#444'; ctx.font = '12px Georgia';
   ctx.save(); ctx.translate(16, padT + plotH / 2); ctx.rotate(-Math.PI / 2);
-  ctx.fillText('lower bound on a(4)', -60, 0); ctx.restore();
+  ctx.fillText('level-4 dimension', -55, 0); ctx.restore();
 
   MS.forEach((m, i) => {
     const x = padL + slot * i + (slot - barW) / 2;
@@ -43,9 +44,9 @@
     const y = padT + plotH - h;
     ctx.fillStyle = i === MS.length - 1 ? '#b8410e' : '#d8a274';
     ctx.fillRect(x, y, barW, h);
-    ctx.fillStyle = '#1a1a1a'; ctx.font = 'bold 12px Georgia';
+    ctx.fillStyle = i === MS.length - 1 ? '#fff' : '#1a1a1a'; ctx.font = 'bold 12px Georgia';
     ctx.textAlign = 'center';
-    ctx.fillText(m.v.toString(), x + barW / 2, y - 6);
+    ctx.fillText(m.v.toString(), x + barW / 2, y + 17);
     ctx.font = '11px Georgia'; ctx.fillStyle = '#444';
     // wrap label
     ctx.fillText(m.label, x + barW / 2, padT + plotH + 16);
@@ -54,11 +55,11 @@
     ctx.textAlign = 'start';
   });
 
-  // ceiling line (unknown true value)
-  const yC = padT + 10;
+  // the proved value
+  const yC = padT + plotH * (1 - 5914 / VMAX);
   ctx.strokeStyle = '#888'; ctx.setLineDash([6, 4]);
   ctx.beginPath(); ctx.moveTo(padL, yC); ctx.lineTo(padL + plotW, yC); ctx.stroke();
   ctx.setLineDash([]);
   ctx.fillStyle = '#555'; ctx.font = 'italic 11px Georgia';
-  ctx.fillText('a(4) = ?  (true value unknown)', padL + 10, yC - 6);
+  ctx.fillText('a(4) = 5914', padL + 10, yC - 6);
 })();

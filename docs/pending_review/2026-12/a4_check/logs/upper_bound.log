@@ -1,0 +1,7 @@
+coefficient bound B = 1.3e+20 (log2 = 66.8); primes needed: 3
+p=2147483579: relations failing 0/736; control (one coefficient off by 1) detected 736/736 (4s)
+p=2147483563: relations failing 0/736; control (one coefficient off by 1) detected 736/736 (6s)
+p=2147483549: relations failing 0/736; control (one coefficient off by 1) detected 736/736 (8s)
+product of fresh primes exceeds 2B: True
+relations with a private member: 736 of 736
+a(4) <= 5914
