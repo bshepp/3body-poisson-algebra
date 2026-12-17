@@ -420,10 +420,10 @@ body::before {
         <p style="margin-top:0.8rem;">This holds for Newton's gravity, Coulomb's law, Calogero-Moser, log-potentials, cubic interactions, and composites. It is invariant under changes of mass ratio, spatial dimension (d=1,2,3), and charge configuration.</p>
       </div>
       <div class="discovery-card">
-        <h3 style="color: var(--amber);">The Dichotomy</h3>
-        <p><span class="highlight">Singular potentials</span> (1/r, 1/r², log r, ...) all produce the universal sequence and generate an <span class="seq">infinite-dimensional</span> algebra (GK dim = ∞).</p>
-        <p style="margin-top:0.8rem;"><span class="highlight">Regular potentials</span> (r², harmonic oscillator) saturate: <span class="dim">[3, 6, 13, 15, 15, ...]</span>, a finite algebra of dimension 15.</p>
-        <p style="margin-top:0.8rem; font-size:0.78rem; color:var(--text-dim);">The mechanism: a universal cubic chain rule du/dq ~ u³ drives infinite growth when the potential is singular at r=0.</p>
+        <h3 style="color: var(--amber);">The Exception</h3>
+        <p><span class="highlight">Singular potentials</span> (1/r, 1/r², log r, ...) all produce the universal sequence and generate an <span class="seq">infinite-dimensional</span> algebra: the brackets never stop producing new functions.</p>
+        <p style="margin-top:0.8rem;">The <span class="highlight">harmonic oscillator</span> (r²) saturates: <span class="dim">[3, 6, 13, 15, 15, ...]</span>, a finite algebra of dimension 15. It is the only exception found in the plane: r, r³ and r⁴ through r¹⁰ all give the universal sequence through level 3.</p>
+        <p style="margin-top:0.8rem; font-size:0.78rem; color:var(--text-dim);">Why it never stops: bracketing H₁₂ into H₁₃ n times leaves a term with momentum to the n-th power, for every n, unless the potential is a polynomial in the positions.</p>
       </div>
       <div class="discovery-card">
         <h3 style="color: var(--cyan);">N-Body Scaling</h3>
@@ -443,7 +443,7 @@ body::before {
       <div class="discovery-card">
         <h3 style="color: var(--phosphor);">Not an Integrability Test</h3>
         <p>A critical finding: the 1D <span class="highlight">Calogero-Moser system</span> (an exactly integrable system with known action-angle variables) produces the <span class="seq">same [3, 6, 17, 116]</span> sequence.</p>
-        <p style="margin-top:0.8rem;">This means the sequence is <span class="highlight">not</span> a non-integrability certificate. It is a deeper algebraic invariant: a structural property of the <span class="highlight">singularity class</span> of the potential, independent of dynamical integrability.</p>
+        <p style="margin-top:0.8rem;">This means the sequence is <span class="highlight">not</span> a non-integrability certificate. It is a deeper algebraic invariant: <span class="highlight">shared by every potential tested in the plane except r²</span>, whether or not the system is integrable.</p>
       </div>
     </div>
 
@@ -455,8 +455,8 @@ body::before {
 
     <!-- Cross-CAS verification callout -->
     <div class="quantum-callout">
-      <h3>Independent Cross-CAS Verification (April 21, 2026)</h3>
-      <p>The headline result <span class="qseq">[3, 6, 17, 116]</span> has been reproduced end-to-end in a second computer algebra system: <span class="highlight">Wolfram Language 14.3</span>, using an independent rank algorithm (<code>MatrixRank</code> over <code>Rationals</code> on a <code>SparseArray</code>) for both 1/r and 1/r² potentials. The harmonic closure <span class="dim">[3, 6, 13, 15, 15]</span> is also confirmed through L=4 in the same oracle. The headline numbers now stand on two unrelated CAS implementations and two unrelated rank algorithms.</p>
+      <h3>Independent Cross-CAS Verification (April–May 2026)</h3>
+      <p>The headline result <span class="qseq">[3, 6, 17, 116]</span> has been reproduced end-to-end in a second computer algebra system: <span class="highlight">Wolfram Language 14.3</span>, using an independent rank algorithm (<code>MatrixRank</code> over <code>Rationals</code> on a <code>SparseArray</code>) for both 1/r and 1/r² potentials. The harmonic closure <span class="dim">[3, 6, 13, 15, 15]</span> is also confirmed through L=4 in the same oracle. <span class="highlight">SageMath</span> confirms both with ranks modulo a large prime. The headline numbers now stand on three separate systems: two exact rational ranks (SymPy and Wolfram) plus a modular one (SageMath).</p>
       <p style="margin-top:0.8rem; font-size:0.78rem; color:var(--text-dim);">Reproduction script: <a href="https://github.com/bshepp/3body-poisson-algebra/blob/main/mathematica/poisson_n3_d2.wl" target="_blank" rel="noopener" style="color:var(--cyan); text-decoration:none;">mathematica/poisson_n3_d2.wl</a> · CPU time ≈ 40 s in Mathematica 14.3.</p>
     </div>
 
@@ -473,7 +473,7 @@ body::before {
     <!-- Neural universality callout -->
     <div class="quantum-callout" style="border-left-color: var(--cyan);">
       <h3 style="color: var(--cyan);">Neural-Network Universality (April 2026)</h3>
-      <p>Treating SGD-with-momentum on a 3-layer linear network as a Hamiltonian system, the pairwise gradient-product algebra produces <span class="qseq" style="color:var(--cyan);">[3, 6, 17, 119]</span>, matching physics through level 2, then diverging by exactly 3 generators at level 3. Sweeping the coupling operator (gradient, Fisher, Hessian, gradient·sum, …) reveals <span class="highlight">seven distinct universality classes</span> at L=3: 119, 116, 115, 111, 104, 87, 47.</p>
+      <p>Treating SGD-with-momentum on a 3-layer linear network as a Hamiltonian system, the pairwise gradient-product algebra produces <span class="qseq" style="color:var(--cyan);">[3, 6, 17, 119]</span>, matching physics through level 2, then diverging by exactly 3 generators at level 3. Sweeping the coupling operator (gradient, Fisher, Hessian, gradient·sum, …) reveals <span class="highlight">seven distinct universality classes</span> at L=3: 119, 115, 111, 104, 87, 62, 47.</p>
       <p style="margin-top:0.8rem;">The physical class <span class="qseq">116</span> sits inside this neural ladder (between Class A (119) and Class B (115)), making the three-body algebra a literal benchmark inside the broader landscape of pairwise-Hamiltonian algebras. <span class="highlight">MSE and L1 collapse to the same class</span>; cross-entropy's quartic term breaks it down to dim 62.</p>
       <p style="margin-top:0.8rem; font-size:0.78rem; color:var(--text-dim);">Empirical depth-scaling formula (extras at level 1, exact for L=3,4,5): <code>extras<sub>L,1</sub> = C(L,2)·(L−3)</code>. Full write-up: <a href="article.html" style="color:var(--cyan); text-decoration:none;">read the article →</a></p>
     </div>
@@ -492,7 +492,7 @@ body::before {
       <a href="interactive.html" class="explore-card">
         <div class="icon">◉</div>
         <h3>Interactive Atlas</h3>
-        <p>Explore singular value landscapes across the shape sphere. 27 configurations with Plotly heatmaps, spectral overlays, and Lagrange zoom.</p>
+        <p>Explore singular value landscapes across the shape sphere. 29 configurations with Plotly heatmaps, spectral overlays, and Lagrange zoom.</p>
         <div class="arrow">Launch atlas →</div>
       </a>
       <a href="figures.html" class="explore-card">

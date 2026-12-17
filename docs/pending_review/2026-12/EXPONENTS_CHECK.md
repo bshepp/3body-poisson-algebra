@@ -26,5 +26,8 @@ Also found: at level 4 on a line (1/r, all orders) the dimension depends on the 
 masses, 5037 for 1:1:5, 5042 for 2:3:7. In the plane it is 5914 for all three. So invariance under
 dimension, and under mass on a line, stops at level 3.
 
+The named systems on the tracker (Li+, H2+, He, Sun-Earth-Moon, Sun-Jupiter-Asteroid, LISA) all give
+3, 6, 17, 116 at their listed masses (`exponents/site_facts.py`).
+
 Limits: ranks mod p at random points. They are certain as lower bounds and, as exact values, right with
 overwhelming probability. "Only exception" means among the potentials listed here and log r.

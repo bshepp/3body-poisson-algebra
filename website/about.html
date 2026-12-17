@@ -229,7 +229,7 @@ body {
       <p>We identified a <strong>hidden pattern</strong> in the mathematics of this system. When you write down all the ways the stars' positions and momenta can interact through their gravitational forces, those interactions generate a kind of "algebraic language." The words in this language combine to form new words, and the number of independent words at each level of complexity follows a specific sequence:</p>
       <p class="seq"><strong>3 → 6 → 17 → 116</strong></p>
       <p>What makes this remarkable is its <strong>universality</strong>. Whether you use Newton's gravity, an inverse-square force, or an entirely different force law: the same numbers appear. Whether the stars live in 1D, 2D, or 3D: the same numbers. Whether the masses are equal or wildly different: still the same numbers.</p>
-      <p>There is one striking exception: a <strong>spring-like</strong> force (the simple harmonic oscillator) gives a different, much smaller sequence (<em>3 → 6 → 13 → 15</em>) that stops growing. Every other force we tested produces the universal pattern. This singular-vs-regular dichotomy is itself part of the discovery.</p>
+      <p>There is one striking exception: a <strong>spring-like</strong> force (the simple harmonic oscillator) gives a different, much smaller sequence (<em>3 → 6 → 13 → 15</em>) that stops growing. Every other force we tested in two dimensions produces the universal pattern.</p>
       <p>This suggests there is a deep structural fingerprint of the three-body problem that nobody knew about before.</p>
     </div>
   </div>
@@ -244,11 +244,11 @@ body {
     </div>
     <div class="tier-body">
       <p>In physics, a <strong>force</strong> between two objects depends on the distance between them. For gravity, the force goes as <code>1/r²</code>, where <code>r</code> is the distance. The <strong>potential energy</strong> tells you how much stored energy the pair has; for gravity it is proportional to <code>1/r</code>.</p>
-      <p>With three bodies, there are three pairs, so three pairwise potentials: <code>H₁₂</code>, <code>H₁₃</code>, and <code>H₂₃</code>. These are our starting "words" (<strong>3 of them</strong>).</p>
+      <p>With three bodies, there are three pairs, so three pair energies, each adding the motion of two bodies to the potential between them: <code>H₁₂</code>, <code>H₁₃</code>, and <code>H₂₃</code>. These are our starting "words" (<strong>3 of them</strong>).</p>
       <p>There is an operation in physics called the <strong>Poisson bracket</strong>. It's like a rule for combining two quantities to get a new one. When you apply this rule to every pair of our 3 starting words, you get new expressions. After simplifying and removing duplicates, you end up with <strong>6 independent words</strong> at level 1.</p>
-      <p>Bracket the level-1 words with the originals and you get <strong>17</strong> at level 2; bracket again and you get <strong>116</strong> at level 3. The number of truly independent expressions at each level is what we call the <strong>dimension sequence</strong>:</p>
+      <p>Bracket all 6 of these with each other and you get <strong>17</strong> at level 2; bracket all 17 with each other and you get <strong>116</strong> at level 3. The number of truly independent expressions at each level is what we call the <strong>dimension sequence</strong>:</p>
       <p class="seq">dim = [3, 6, 17, 116]</p>
-      <p>We checked this by representing each expression as a vector of numbers, then using a technique from linear algebra (the <strong>SVD</strong>, or singular value decomposition) to count how many vectors are linearly independent. The gap between the "real" singular values and the numerical noise is enormous (ratios above 10¹⁰), so the count is rock solid.</p>
+      <p>We checked this by representing each expression as a vector of numbers, then using a technique from linear algebra (the <strong>SVD</strong>, or singular value decomposition) to count how many vectors are linearly independent. The gap between the "real" singular values and the numerical noise is enormous (ratios above 10⁹), and exact arithmetic gives the same counts.</p>
     </div>
   </div>
 
@@ -269,12 +269,12 @@ body {
       <ul>
         <li>Level 0: {H₁₂, H₁₃, H₂₃}, dimension 3</li>
         <li>Level 1: span of all {Hᵢⱼ, Hₖₗ}, dimension 6</li>
-        <li>Level 2: brackets of level-1 with level-0, dimension 17</li>
-        <li>Level 3: next bracket layer, dimension 116</li>
+        <li>Level 2: level 1 plus all brackets within it, dimension 17</li>
+        <li>Level 3: level 2 plus all brackets within it, dimension 116</li>
       </ul>
-      <p>The dimension is computed numerically. We <strong>substitute random phase-space points</strong> into the symbolic expressions, building a matrix where each row is a generator evaluated at a sample point. The <strong>SVD</strong> of this matrix reveals the numerical rank: singular values above 10⁻⁶ count as "real," and the gap ratio σₖ/σₖ₊₁ exceeds 10¹⁰ at the transition, giving an unambiguous rank determination.</p>
+      <p>The dimension is computed two ways. The exact way writes every expression as a polynomial and finds the rank over the rational numbers. As a numerical cross-check, we <strong>substitute random phase-space points</strong> into the expressions, building a matrix where each row is a generator evaluated at a sample point, and take its <strong>SVD</strong>. Singular values above 10⁻⁶ count as "real," and the gap ratio σₖ/σₖ₊₁ exceeds 10⁹ at the transition, which agrees with the exact rank.</p>
       <p>A key technical trick: we introduce auxiliary variables <code>uᵢⱼ = 1/rᵢⱼ</code> so that Poisson brackets of potentials like 1/r produce <strong>polynomial</strong> expressions (via chain rule), avoiding messy radicals.</p>
-      <p>The universality result (the same [3, 6, 17, 116] for 1/r, 1/r², 1/r³, log(r), all masses, and all dimensions d = 1, 2, 3) is checked by running the computation across thousands of parameter configurations in the <strong>Interactive Atlas</strong> on this site.</p>
+      <p>The universality result (the same [3, 6, 17, 116] for 1/r, 1/r², 1/r³, log(r), generic masses, and dimensions d = 1, 2, 3) is checked by running the computation across thousands of parameter configurations in the <strong>Interactive Atlas</strong> on this site.</p>
     </div>
   </div>
 
@@ -287,22 +287,22 @@ body {
       <div class="tier-chevron">▶</div>
     </div>
     <div class="tier-body">
-      <p>The configuration space is <code>(ℝᵈ)ᴺ \ Δ</code> (collision set removed) with the canonical symplectic structure on <code>T*((ℝᵈ)ᴺ \ Δ)</code>. The pairwise Hamiltonians <code>Hᵢⱼ = mᵢmⱼ V(rᵢⱼ)</code> are elements of the <strong>Poisson algebra</strong> C∞(T*M).</p>
+      <p>The configuration space is <code>(ℝᵈ)ᴺ \ Δ</code> (collision set removed) with the canonical symplectic structure on <code>T*((ℝᵈ)ᴺ \ Δ)</code>. The pairwise Hamiltonians <code>Hᵢⱼ = |pᵢ|²/2mᵢ + |pⱼ|²/2mⱼ + mᵢmⱼ V(rᵢⱼ)</code> are elements of the <strong>Poisson algebra</strong> C∞(T*M).</p>
       <p>We compute the Lie subalgebra <code>𝔤 = Lie({Hᵢⱼ})</code> generated under the Poisson bracket, with the natural filtration:</p>
       <p><code>𝔤₀ ⊂ 𝔤₁ ⊂ 𝔤₂ ⊂ 𝔤₃ ⊂ ⋯</code></p>
-      <p>where <code>𝔤ₖ = 𝔤ₖ₋₁ + [𝔤ₖ₋₁, 𝔤₀]</code>. The dimension sequence <code>dim(𝔤ₖ)</code> = [3, 6, 17, 116] is the central result.</p>
+      <p>where <code>𝔤ₖ = 𝔤ₖ₋₁ + [𝔤ₖ₋₁, 𝔤ₖ₋₁]</code>. The dimension sequence <code>dim(𝔤ₖ)</code> = [3, 6, 17, 116] is the central result.</p>
       <p>Key observations and open questions:</p>
       <ul>
-        <li><strong>Universality:</strong> The sequence is independent of the potential V(r) (for non-degenerate potentials), the spatial dimension d, mass ratios, and charge configurations. This suggests a purely combinatorial or representation-theoretic origin tied to the S₃ symmetry of the pair graph.</li>
+        <li><strong>Universality:</strong> Through level 3, the sequence is independent of the potential V(r) (for non-degenerate potentials), the spatial dimension d, mass ratios, and charge configurations. This suggests a purely combinatorial or representation-theoretic origin tied to the S₃ symmetry of the pair graph.</li>
         <li><strong>Degenerate case:</strong> The harmonic potential V(r) = r² causes the algebra to <strong>close</strong> at dimension 15. This is the only known closure and corresponds to the well-known superintegrability of the harmonic oscillator.</li>
-        <li><strong>N-body scaling:</strong> For N = 4 bodies the sequence is now exact through level 3: <code>[6, 14, 62, 1260]</code> (Apr 2026). Closed-form formulas are known for the lower levels: <code>L₀(N) = N(N−1)/2</code> (verified through N = 50), <code>L₁(N) = N(3N−5)/2</code> (verified through N = 26), and <code>L₂(N) = N(4N²−9N+3)/2</code> for N ≥ 4 (the original cubic conjecture was falsified at N = 7 and superseded). Level-3 growth remains super-exponential and lacks a closed form.</li>
+        <li><strong>N-body scaling:</strong> For N = 4 bodies the sequence is now exact through level 3: <code>[6, 14, 62, 1260]</code> (Apr 2026). Closed-form formulas are known for the lower levels: <code>L₀(N) = N(N−1)/2</code> (verified through N = 50), <code>L₁(N) = N(3N−5)/2</code> (verified through N = 26), and <code>L₂(N) = N(4N²−9N+3)/2</code> for N ≥ 4 (the original cubic conjecture was falsified at N = 7 and superseded). Level 3 has no closed form yet.</li>
         <li><strong>S₃ filtration:</strong> The generators at each level decompose into irreducible representations of S₃ (permutation of body labels). This decomposition is detailed in Paper 2.</li>
-        <li><strong>Bracket-tensor spectral statistics:</strong> Eigenvalues of the level-2 structure-constant tensor follow <strong>GUE-to-GSE</strong> level repulsion for the 1/r algebra and <strong>Poisson</strong> statistics for the harmonic r² algebra: the Bohigas–Giannoni–Schmit conjecture manifested in the algebra itself. The Jacobi identity also fails on the truncated 1/r structure constants, confirming the algebra is genuinely infinite-dimensional.</li>
-        <li><strong>Calogero–Moser connection:</strong> The 1/r² (Calogero–Moser) potential is exactly integrable yet produces the same sequence as Newtonian gravity. The dimension sequence is therefore <em>not</em> a non-integrability certificate; it is an algebraic invariant of the singularity class. Paper 4 develops this.</li>
+        <li><strong>Bracket-tensor spectral statistics:</strong> Eigenvalues of the level-2 structure-constant tensor follow <strong>GUE-to-GSE</strong> level repulsion for the 1/r algebra and <strong>Poisson</strong> statistics for the harmonic r² algebra: the Bohigas–Giannoni–Schmit conjecture manifested in the algebra itself.</li>
+        <li><strong>Calogero–Moser connection:</strong> The 1/r² (Calogero–Moser) potential is exactly integrable yet produces the same sequence as Newtonian gravity. The dimension sequence is therefore <em>not</em> a non-integrability certificate; it is shared by every potential tested in the plane except r². Paper 4 develops this.</li>
         <li><strong>Quantum and machine-learning extensions:</strong> Replacing the Poisson bracket with the Moyal bracket adds exactly <em>one</em> generator at level 3 for every singular potential, giving <code>[3, 6, 17, 117]</code>. SGD-with-momentum on a 3-layer linear network defines a Hamiltonian whose pairwise gradient-product algebra gives <code>[3, 6, 17, 119]</code>; varying the coupling produces seven distinct universality classes. The GUE log-gas (Dyson model for Riemann-zeta-zero spacings) lands on the universal <code>[3, 6, 17, 116]</code>.</li>
       </ul>
       <p>The computational pipeline uses SymPy for symbolic Poisson brackets, auxiliary variable substitution <code>uᵢⱼ = 1/rᵢⱼ</code> for polynomiality, NumPy/SciPy for high-precision SVD, and mpmath for extended-precision verification. All code is open source in the linked GitHub repository.</p>
-      <p><strong>Independent cross-CAS verification (April 21, 2026):</strong> The headline <code>[3, 6, 17, 116]</code> for both 1/r and 1/r² has been reproduced end-to-end in <strong>Wolfram Language 14.3</strong>, using an independent rank algorithm (<code>MatrixRank</code> over <code>Rationals</code> on a <code>SparseArray</code>) operating on independently constructed bracket matrices. The harmonic closure <code>[3, 6, 13, 15, 15]</code> is also confirmed through L=4 in the same oracle. The result therefore stands on two unrelated CAS implementations and two unrelated rank algorithms.</p>
+      <p><strong>Independent cross-CAS verification (April–May 2026):</strong> The headline <code>[3, 6, 17, 116]</code> for both 1/r and 1/r² has been reproduced end-to-end in <strong>Wolfram Language 14.3</strong>, using an independent rank algorithm (<code>MatrixRank</code> over <code>Rationals</code> on a <code>SparseArray</code>) operating on independently constructed bracket matrices. The harmonic closure <code>[3, 6, 13, 15, 15]</code> is also confirmed through L=4 in the same oracle. SageMath confirms both with ranks modulo a large prime. The result therefore stands on three separate systems: two exact rational ranks (SymPy and Wolfram) plus a modular one (SageMath).</p>
     </div>
   </div>
 
