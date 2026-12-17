@@ -391,7 +391,8 @@ singular central potential in d = 1, 2, or 3 spatial dimensions:
 
 All independent of spatial dimension through the levels listed. The N=3
 algebra: d(4) = 5,914 (planar, equal masses, 1/r; proved by Robert P. P.
-McKone, OEIS A395423). In 1D the known lower bound is 5,042.
+McKone, OEIS A395423). On a line, mod-p ranks give 5,026
+for equal masses and 5,042 for generic masses.
 
 **L2 scaling formula status (Apr 2026):** The cubic formula
 L2(N) = (13N³−42N²+83N−120)/6, fitted from N=3,4,5,6, has been
