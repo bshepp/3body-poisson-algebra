@@ -1,0 +1,25 @@
+I2  scans 29 | [('1/r', 14), ('1/r2', 14), ('harmonic', 1)] | levels [('3', 29)]
+D7  N=5 d=1 1/r     [10, 25, 145] ok
+D7  N=5 d=2 1/r     [10, 25, 145] ok
+D7  N=5 d=1 1/r^2   [10, 25, 145] ok
+D7  N=5 d=2 1/r^2   [10, 25, 145] ok
+D7  N=5 d=1 log r   [10, 25, 145] ok
+D7  N=5 d=2 log r   [10, 25, 145] ok
+D7  N=5 d=1 Yukawa  [10, 25, 145] ok
+D7  N=5 d=2 Yukawa  [10, 25, 145] ok
+D7  N=5 d=1 r^4     [10, 25, 145] ok
+D7  N=5 d=2 r^4     [10, 25, 145] ok
+D7  N=5 d=1 r^2     [10, 25, 44] *** differs from [10, 25, 145]
+D7  N=5 d=2 r^2     [10, 25, 44] *** differs from [10, 25, 145]
+D7  N=5 d=1 1/r unequal masses [10, 25, 145]
+D7  N=6 d=1 1/r     [15, 39, 279] ok
+D7  N=6 d=1 1/r^2   [15, 39, 279] ok
+D7  N=6 d=1 log r   [15, 39, 274] *** differs from [15, 39, 279]
+D7  N=6 d=1 Yukawa  [15, 39, 279] ok
+D7  N=6 d=1 r^4     [15, 39, 279] ok
+D7  N=6 d=1 r^2     [15, 39, 65] *** differs from [15, 39, 279]
+D7  N=6 d=1 1/r unequal masses [15, 39, 279]
+
+real	0m15.769s
+user	0m0.000s
+sys	0m0.045s

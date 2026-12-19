@@ -1,0 +1,15 @@
+gradient           [3, 6, 17, 119] [0 s]
+directional        [3, 6, 17, 117] [0 s]
+gradient_sum       [3, 6, 17, 117] [0 s]
+gradient_cubic     [3, 6, 17, 119] [0 s]
+natural_gradient   [3, 6, 17, 119] [0 s]
+hessian            [3, 5, 11, 47] [0 s]
+symmetric          [3, 5, 11, 47] [0 s]
+cross-entropy      [3, 6, 17, 119] [1 s]
+tanh / relu        [3, 6, 17, 119] [3, 6, 17, 119] [9 s]
+L=4                [6, 20, 175] [9 s]
+L=5                [10, 45, 811] [10 s]
+
+real	0m11.708s
+user	0m0.000s
+sys	0m0.000s

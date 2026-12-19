@@ -1,0 +1,12 @@
+control 1/r plane [3, 6, 17, 116] [0 s]
+control r^2 plane [3, 6, 13, 15] [0 s]
+control N=4 1/r line (1260) [6, 14, 62, 1260] [2 s]
+N=4 log r line, equal (1043) [6, 14, 62, 1043] [3 s]
+N=4 r^4 line, equal (971) [6, 14, 62, 971] [6 s]
+N=4 log r plane, equal (1186) [6, 14, 62, 1186] [16 s]
+N=4 log r plane, 1:1:1:5 (1248) [6, 14, 62, 1248] [26 s]
+N=4 log r plane, 2:3:7:11 (1260) [6, 14, 62, 1260] [37 s]
+
+real	0m36.851s
+user	0m0.046s
+sys	0m0.000s

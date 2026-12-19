@@ -1,0 +1,11 @@
+=== repository code as it is
+polynomial Moyal routine
+  pass  q^3 with p^3 gives 9 q^2 p^2 - (3/2) hbar^2  [0 s]
+  FAIL  agrees with brute force on 12 pairs  [1 s]
+  FAIL  Jacobi identity on 4 triples  [5 s]
+
+=== with moyal_fixes.patch applied (a copy outside the repository)
+polynomial Moyal routine
+  pass  q^3 with p^3 gives 9 q^2 p^2 - (3/2) hbar^2  [0 s]
+  pass  agrees with brute force on 12 pairs  [110 s]
+  pass  Jacobi identity on 4 triples  [390 s]

@@ -1,0 +1,9 @@
+(1) Jacobi identity, this engine:      1/r (0, 19)  log (0, 19)  r^4 (0, 19)  1/r plane (0, 19)  (failures, tests)
+    same with the cut-off rule put in: 1/r (0, 19)  log (0, 19)  r^4 (0, 19)  1/r plane (0, 19)
+(2) level 3 with the cut-off rule put in (line, fixed order): {'1/r': 117, '1/r^2': 117, '1/r^3': 117, '1/r^4': 117, 'log': 117, '1/r+1/r^2': 117, 'r^4': 117, 'r^6': 116}
+(3) project routine for singular potentials, as it is  (0, 18) None [28 s]
+(3) project routine for singular potentials, corrected (0, 18) None [65 s]
+
+real	1m5.346s
+user	0m0.015s
+sys	0m0.030s

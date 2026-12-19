@@ -1,0 +1,5 @@
+N3_d1_r1 entry type str | as the test counts: 0 | zero rows in the table: 7 of 10 | zero rows among first 6: 7
+N3_d2_1r entry type str | as the test counts: 0 | zero rows in the table: 121 of 136 | zero rows among first 6: 0
+N3_d1_r3 entry type str | as the test counts: 0 | zero rows in the table: 5738 of 5886 | zero rows among first 6: 0
+N3_d2_r2 entry type str | as the test counts: 0 | zero rows in the table: 2 of 105 | zero rows among first 6: 0
+1/r plane: basis size 17 | pairs that really commute: 0 of 136 []

@@ -1,0 +1,11 @@
+=== repository code as it is
+singular Moyal routine (1/r on a line)
+  FAIL  Jacobi identity: 4 of 18 triples hold  [917 s]
+1 test(s) failed
+exit 1
+
+=== with moyal_fixes.patch applied (a copy outside the repository)
+singular Moyal routine (1/r on a line)
+  pass  Jacobi identity: 18 of 18 triples hold  [1776 s]
+all passed
+exit 0

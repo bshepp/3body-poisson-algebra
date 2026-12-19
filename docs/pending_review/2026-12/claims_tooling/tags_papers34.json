@@ -1,0 +1,2812 @@
+[
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 56,
+  "quote": "d_4(0) = 6, \\quad d_4(1) = 14, \\quad d_4(2) = 62",
+  "claim_id": "D4",
+  "value": "N=4: 6,14,62 (levels 0-2 only)",
+  "setting": "several",
+  "strength": "numerical",
+  "note": "abstract; 'computed for the first time'"
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 58,
+  "quote": "is computed for the first time, with an SVD gap ratio of",
+  "claim_id": "D4",
+  "value": "N=4 sequence computed first time; gap 3.4e11 at level 2",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 59,
+  "quote": "$3.4 \\times 10^{11}$ at level~2.  This sequence is",
+  "claim_id": "A10",
+  "value": "SVD gap ratio 3.4e11 at N=4 level 2",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 60,
+  "quote": "mass-invariant (verified at three mass configurations",
+  "claim_id": "D7",
+  "value": "N=4 mass invariance, 3 configs",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 62,
+  "quote": "spatial dimension~$d$ (verified at $d = 1, 2, 3$).",
+  "claim_id": "D7",
+  "value": "N=4 independent of d (d=1,2,3)",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 62,
+  "quote": "spatial dimension~$d$ (verified at $d = 1, 2, 3$).",
+  "claim_id": "C3",
+  "value": "independence of spatial dimension d=1,2,3",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 64,
+  "quote": "For $N{=}3$, the known sequence $[3, 6, 17, 116]$ is",
+  "claim_id": "A1",
+  "value": "3,6,17,116",
+  "setting": "plane",
+  "strength": "flat",
+  "note": "stated as known"
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 65,
+  "quote": "shown to be independent of the pole order of the",
+  "claim_id": "B1",
+  "value": "1/r,1/r^2,1/r^3 give identical sequence",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 67,
+  "quote": "all yield the identical sequence.  Charge-sign invariance",
+  "claim_id": "B1",
+  "value": "1/r, 1/r^2, 1/r^3 identical",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 67,
+  "quote": "all yield the identical sequence.  Charge-sign invariance",
+  "claim_id": "C4",
+  "value": "charge-sign invariance established",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 69,
+  "quote": "helium-like ($q = {+}2, {-}1, {-}1$) charge",
+  "claim_id": "C7",
+  "value": "helium-like charges (+2,-1,-1) give same sequence",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 72,
+  "quote": "These results support the \\textbf{Universality",
+  "claim_id": "B11",
+  "value": "Universality Conjecture: depends only on N and exceptional set",
+  "setting": "unstated",
+  "strength": "conjecture",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 75,
+  "quote": "potential's exponent lies in the exceptional set",
+  "claim_id": "B11",
+  "value": "exceptional set {r^1,r^2,r^3}",
+  "setting": "unstated",
+  "strength": "conjecture",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 76,
+  "quote": "$\\{r^1, r^2, r^3\\}$, rather than on a singular-versus-regular",
+  "claim_id": "B12",
+  "value": "not a singular-vs-regular dichotomy",
+  "setting": "unstated",
+  "strength": "conjecture",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 77,
+  "quote": "dichotomy, and is independent of the spatial dimension, mass ratios,",
+  "claim_id": "C3",
+  "value": "independent of spatial dimension",
+  "setting": "unstated",
+  "strength": "conjecture",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 77,
+  "quote": "dichotomy, and is independent of the spatial dimension, mass ratios,",
+  "claim_id": "C2",
+  "value": "independent of mass ratios",
+  "setting": "unstated",
+  "strength": "conjecture",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 79,
+  "quote": "alone does not imply finiteness: among integer-power",
+  "claim_id": "B12",
+  "value": "regularity alone does not imply finiteness",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 80,
+  "quote": "polynomial potentials, only $r^1$, $r^2$, and $r^3$ are",
+  "claim_id": "B11",
+  "value": "only r^1,r^2,r^3 exceptional among integer powers",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 81,
+  "quote": "exceptional (closing at dimension~5 and~15 respectively,",
+  "claim_id": "B8",
+  "value": "r^1 closes at dimension 5",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 81,
+  "quote": "exceptional (closing at dimension~5 and~15 respectively,",
+  "claim_id": "B6",
+  "value": "r^2 closes at dimension 15",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 82,
+  "quote": "or departing non-nilpotently at dimension~109), while",
+  "claim_id": "B9",
+  "value": "r^3 departs at dimension 109 non-nilpotently",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 83,
+  "quote": "$r^4$ through $r^{10}$ reproduce the singular sequence",
+  "claim_id": "B10",
+  "value": "r^4..r^10 give 116",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 85,
+  "quote": "an enhanced dynamical symmetry, not regularity \\emph{per",
+  "claim_id": "B7",
+  "value": "harmonic closure explained by enhanced dynamical symmetry",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 86,
+  "quote": "se}.  Evidence is presented at two values",
+  "claim_id": "D4",
+  "value": "evidence at N=3 and N=4",
+  "setting": "several",
+  "strength": "hedged",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 89,
+  "quote": "$1/r^2$, $1/r^3$), and three charge configurations.",
+  "claim_id": "B16",
+  "value": "three singular potentials, three charge configs tested",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 103,
+  "quote": "d_3(0) = 3, \\quad d_3(1) = 6, \\quad",
+  "claim_id": "A1",
+  "value": "3,6,17,116 (planar three-body)",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 106,
+  "quote": "grows super-exponentially, consistent with conjectured",
+  "claim_id": "A15",
+  "value": "grows super-exponentially",
+  "setting": "plane",
+  "strength": "hedged",
+  "note": "as recalled from paper1"
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 107,
+  "quote": "infinite Gelfand--Kirillov dimension.  The sequence is",
+  "claim_id": "A14",
+  "value": "conjectured infinite GK dimension",
+  "setting": "plane",
+  "strength": "conjecture",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 108,
+  "quote": "mass-invariant, and identical for the Newtonian ($1/r$)",
+  "claim_id": "C2",
+  "value": "sequence mass-invariant",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 109,
+  "quote": "and Calogero--Moser ($1/r^2$) potentials, while the",
+  "claim_id": "B1",
+  "value": "1/r and 1/r^2 identical",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 110,
+  "quote": "integrable harmonic potential ($r^2$) produces a",
+  "claim_id": "B6",
+  "value": "harmonic r^2 finite algebra stabilising at 15",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 114,
+  "quote": "$52 + 44 + 16 + 4 = 116$ explained by $S_3$",
+  "claim_id": "G1",
+  "value": "tier structure 52+44+16+4",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 116,
+  "quote": "integer-quantized scaling exponents.",
+  "claim_id": "G4",
+  "value": "integer-quantized scaling exponents",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 124,
+  "quote": "dimension sequence $[6, 14, 62]$ is computed for the",
+  "claim_id": "D4",
+  "value": "N=4 [6,14,62] computed first time",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 127,
+  "quote": "sequence is verified at three mass configurations",
+  "claim_id": "D7",
+  "value": "N=4 mass invariance",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 131,
+  "quote": "both $N{=}3$ and $N{=}4$, the sequences are identical",
+  "claim_id": "C3",
+  "value": "identical at d=1,2,3 for N=3 and N=4",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 134,
+  "quote": "$1/r$, $1/r^2$, and $1/r^3$ potentials all produce",
+  "claim_id": "B1",
+  "value": "1/r,1/r^2,1/r^3 give [3,6,17,116] at N=3",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 138,
+  "quote": "interaction signs (attractive $\\leftrightarrow$",
+  "claim_id": "C4",
+  "value": "flipping interaction signs does not change sequence",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 146,
+  "quote": "the exceptional set $\\{r^1, r^2, r^3\\}$, and nothing else.",
+  "claim_id": "B11",
+  "value": "exceptional set {r^1,r^2,r^3}",
+  "setting": "unstated",
+  "strength": "conjecture",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 162,
+  "quote": "H_{ij} = T_i + T_j + V(r_{ij}), \\qquad",
+  "claim_id": "NEW",
+  "value": "DEFINITION: pair Hamiltonian H_ij = T_i + T_j + V(r_ij), full kinetic energy of both bodies, d dims",
+  "setting": "several",
+  "strength": "exact",
+  "note": "DEFINITION"
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 168,
+  "quote": "$V(r) = -c_{ij}\\, r^{-p}$ for some power $p > 0$ and",
+  "claim_id": "NEW",
+  "value": "DEFINITION: V(r)=-c_ij r^{-p}, p>0 (engine defined for singular family only)",
+  "setting": "several",
+  "strength": "exact",
+  "note": "DEFINITION"
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 177,
+  "quote": "This identity is independent of $d$: the same algebraic",
+  "claim_id": "C3",
+  "value": "chain rule independent of d",
+  "setting": "several",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 182,
+  "quote": "The \\emph{$N$-body pairwise Poisson algebra}",
+  "claim_id": "NEW",
+  "value": "DEFINITION: level filtration A_0=span{H_ij}; A_n = A_{n-1} + span{ {f,g}: f,g in A_{n-1} } (cumulative; brackets of all of A_{n-1}), d_N(n)=dim A_n",
+  "setting": "several",
+  "strength": "exact",
+  "note": "DEFINITION of level filtration (differs from paper4's additive-level definition)"
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 199,
+  "quote": "All brackets through the target level are computed",
+  "claim_id": "NEW",
+  "value": "brackets computed symbolically in exact rational arithmetic in SymPy; rank by numeric SVD at random phase-space points",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 204,
+  "quote": "$\\sigma_k / \\sigma_{k+1} > 10^4$ is required for a",
+  "claim_id": "A10",
+  "value": "SVD gap ratio >10^4 required for rank determination",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 207,
+  "quote": "The engine is validated by reproducing the known $N{=}3$",
+  "claim_id": "A1",
+  "value": "N=3 sequence [3,6,17,116] reproduced",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 208,
+  "quote": "sequence $[3, 6, 17, 116]$ with SVD gaps exceeding",
+  "claim_id": "A10",
+  "value": "SVD gaps exceed 1e9 at every level",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 209,
+  "quote": "$10^{9}$ at every level (above $10^{10}$ at levels 0--2;",
+  "claim_id": "A10",
+  "value": "gaps >1e10 at levels 0-2",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 210,
+  "quote": "the level-3 gap tops out at $\\approx 5 \\times 10^9$).  The",
+  "claim_id": "A10",
+  "value": "level-3 gap about 5e9",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 211,
+  "quote": "dimension values themselves are exact ranks over~$\\Q$; the",
+  "claim_id": "A11",
+  "value": "dimension values are exact ranks over Q; SVD only a cross-check",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": "tension with lines 199-205 describing numeric SVD"
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 222,
+  "quote": "For four bodies in the plane ($N{=}4$, $d{=}2$) with",
+  "claim_id": "D4",
+  "value": "Theorem: N=4 plane, 1/r: 6,14,62",
+  "setting": "plane",
+  "strength": "proved",
+  "note": "labelled Theorem with 'Proof (computational)'"
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 227,
+  "quote": "Level & $d_4(n)$ & New & Candidates",
+  "claim_id": "D4",
+  "value": "level0 =6",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 232,
+  "quote": "1 & 14 & 8  & 15 & $> 10^{10}$",
+  "claim_id": "D4",
+  "value": "level1 =14, 8 new, 15 candidates, gap >1e10",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 235,
+  "quote": "& $3.4 \\times 10^{11}$ & exact \\\\",
+  "claim_id": "D4",
+  "value": "level2 = 62, 48 new, gap 3.4e11, status 'exact'",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 242,
+  "quote": "Level~0 has $\\binom{4}{2} = 6$ pairwise Hamiltonians.",
+  "claim_id": "D4",
+  "value": "6 pairwise Hamiltonians",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 244,
+  "quote": "brackets $\\pb{H_{ij}}{H_{k\\ell}}$.  Three of these",
+  "claim_id": "D4",
+  "value": "15 candidate brackets, 3 vanish (disjoint pairs)",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 249,
+  "quote": "variables.  Of the remaining 12 nonzero brackets, one",
+  "claim_id": "D4",
+  "value": "12 nonzero brackets, one more linear dependence, d_4(1)=14",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 251,
+  "quote": "$d_4(1) = 14$.  At level~2, SVD analysis with 500",
+  "claim_id": "D4",
+  "value": "d_4(1)=14; level 2 SVD with 500 samples",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 253,
+  "quote": "$3.4 \\times 10^{11}$, establishing $d_4(2) = 62$.",
+  "claim_id": "D4",
+  "value": "d_4(2)=62 established, gap 3.4e11",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": "proof relies on SVD though table says 'exact'"
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 257,
+  "quote": "The growth ratios for $N{=}4$ exceed those for $N{=}3$",
+  "claim_id": "D4",
+  "value": "growth ratios N=4 exceed N=3",
+  "setting": "several",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 264,
+  "quote": "$d(1)/d(0)$ & 2.00 & 2.33 \\\\",
+  "claim_id": "D4",
+  "value": "ratios d(1)/d(0): 2.00 (N=3), 2.33 (N=4)",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 265,
+  "quote": "$d(2)/d(1)$ & 2.83 & 4.43 \\\\",
+  "claim_id": "D4",
+  "value": "ratios d(2)/d(1): 2.83, 4.43",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 269,
+  "quote": "The acceleration of growth with~$N$ is consistent with",
+  "claim_id": "D4",
+  "value": "growth acceleration with N attributed to larger interaction graph",
+  "setting": "several",
+  "strength": "hedged",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 275,
+  "quote": "\\begin{remark}[Disjoint-pair vanishing]",
+  "claim_id": "NEW",
+  "value": "{H_12,H_34}=0 for disjoint pairs (no shared canonical variables)",
+  "setting": "several",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 283,
+  "quote": "prevalent for larger~$N$: $K_N$ has $\\binom{N}{2}$",
+  "claim_id": "NEW",
+  "value": "number of disjoint-edge pairs in K_N is C(N,2)C(N-2,2)/2",
+  "setting": "several",
+  "strength": "exact",
+  "note": "formula worth checking"
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 294,
+  "quote": "\\begin{theorem}[Mass invariance, $N{=}4$]",
+  "claim_id": "D7",
+  "value": "Theorem: N=4 [6,14,62] mass-invariant",
+  "setting": "unstated",
+  "strength": "proved",
+  "note": "verified numerically at 3 configs; proof is Zariski argument"
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 304,
+  "quote": "Equal ($S_4$) & $(1, 1, 1, 1)$ & $6, 14, 62$ \\\\",
+  "claim_id": "D7",
+  "value": "equal masses 6,14,62",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 305,
+  "quote": "Hierarchical & $(100, 10, 1, 1)$ & $6, 14, 62$ \\\\",
+  "claim_id": "D7",
+  "value": "masses (100,10,1,1) 6,14,62",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 306,
+  "quote": "Mixed (no symmetry) & $(3, 7, 11, 2)$ & $6, 14, 62$ \\\\",
+  "claim_id": "D7",
+  "value": "masses (3,7,11,2) 6,14,62",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 312,
+  "quote": "The proof follows the same Zariski argument as for",
+  "claim_id": "C1",
+  "value": "mass invariance via Zariski-open argument, as for N=3",
+  "setting": "unstated",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 316,
+  "quote": "evaluation matrix is constant on a Zariski-open dense",
+  "claim_id": "C1",
+  "value": "rank constant on Zariski-open dense subset of mass cone, can drop only on proper subvariety",
+  "setting": "unstated",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 318,
+  "quote": "proper algebraic subvariety.  The three tested",
+  "claim_id": "C2",
+  "value": "three tested configs show no rank drop; said to span all symmetry types",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": "'span all symmetry types' is strong phrasing"
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 332,
+  "quote": "For both $N{=}3$ and $N{=}4$, the dimension sequence is",
+  "claim_id": "C3",
+  "value": "Theorem: independent of d for N=3,4",
+  "setting": "several",
+  "strength": "proved",
+  "note": "table numerical"
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 340,
+  "quote": "& 1 & $\\R^{6} + 3\\text{ aux}$ & $3, 6, 17, 116$ \\\\",
+  "claim_id": "A2",
+  "value": "N=3 d=1: 3,6,17,116",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 341,
+  "quote": "& 2 & $\\R^{12} + 3\\text{ aux}$ & $3, 6, 17, 116$ \\\\",
+  "claim_id": "A1",
+  "value": "N=3 d=2: 3,6,17,116",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 342,
+  "quote": "& 3 & $\\R^{18} + 3\\text{ aux}$ & $3, 6, 17, 116$ \\\\",
+  "claim_id": "A3",
+  "value": "N=3 d=3: 3,6,17,116",
+  "setting": "3D",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 345,
+  "quote": "& 1 & $\\R^{8} + 6\\text{ aux}$ & $6, 14, 62$ \\\\",
+  "claim_id": "D7",
+  "value": "N=4 d=1: 6,14,62",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 346,
+  "quote": "& 2 & $\\R^{16} + 6\\text{ aux}$ & $6, 14, 62$ \\\\",
+  "claim_id": "D7",
+  "value": "N=4 d=2: 6,14,62",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 347,
+  "quote": "& 3 & $\\R^{24} + 6\\text{ aux}$ & $6, 14, 62$ \\\\",
+  "claim_id": "D7",
+  "value": "N=4 d=3: 6,14,62",
+  "setting": "3D",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 351,
+  "quote": "All gap ratios exceed $10^{9}$, with ratios above $10^{10}$",
+  "claim_id": "A10",
+  "value": "all gap ratios >1e9, >1e10 at levels 0-2",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 356,
+  "quote": "This result was unexpected.  The original conjecture",
+  "claim_id": "C3",
+  "value": "original conjecture predicted dependence on d; found independent",
+  "setting": "several",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 369,
+  "quote": "graph}~$K_N$ rather than the ambient geometry.  The",
+  "claim_id": "H4",
+  "value": "algebra detects combinatorial topology of K_N (interpretation)",
+  "setting": "several",
+  "strength": "hedged",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 393,
+  "quote": "\\begin{theorem}[Pole-order invariance]",
+  "claim_id": "B1",
+  "value": "Theorem: N=3,d=2, p=1,2,3 identical sequence",
+  "setting": "plane",
+  "strength": "proved",
+  "note": "computational"
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 403,
+  "quote": "$1/r$   (Newton)          & 3 & 6 & 17 & 116 \\\\",
+  "claim_id": "A1",
+  "value": "1/r: 3,6,17,116",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 404,
+  "quote": "$1/r^2$ (Calogero--Moser) & 3 & 6 & 17 & 116 \\\\",
+  "claim_id": "B1",
+  "value": "1/r^2: 3,6,17,116",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 405,
+  "quote": "$1/r^3$                   & 3 & 6 & 17 & 116 \\\\",
+  "claim_id": "B1",
+  "value": "1/r^3: 3,6,17,116",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 407,
+  "quote": "$r^2$ (harmonic)          & 3 & 6 & 13 & 15 \\\\",
+  "claim_id": "B6",
+  "value": "r^2: 3,6,13,15",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 412,
+  "quote": "algebra stabilises at dimension~15 with zero new",
+  "claim_id": "B6",
+  "value": "harmonic stabilises at 15, zero new generators at level 4",
+  "setting": "plane",
+  "strength": "flat",
+  "note": "cites paper1"
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 416,
+  "quote": "\\begin{remark}[The singular/regular dichotomy]",
+  "claim_id": "B12",
+  "value": "singular/regular dichotomy discussion",
+  "setting": "unstated",
+  "strength": "hedged",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 418,
+  "quote": "$V_{ij} = -c_{ij}\\, u_{ij}^p$ is a monomial of degree~$p$",
+  "claim_id": "B13",
+  "value": "potential is monomial u^p; chain rule introduces u^3 regardless of p",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 421,
+  "quote": "-(q_i^\\alpha - q_j^\\alpha)\\, u_{ij}^3$ introduces",
+  "claim_id": "B13",
+  "value": "du/dq ~ u^3 mechanism for growth",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 431,
+  "quote": "The algebra closes not because polynomial rings are",
+  "claim_id": "B7",
+  "value": "harmonic closes due to enhanced dynamical symmetry (Fradkin / SU(d)), not polynomiality",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 433,
+  "quote": "$r^{10}$ are equally polynomial and do not close --- but",
+  "claim_id": "B10",
+  "value": "r^4..r^10 polynomial and do not close",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 435,
+  "quote": "dynamical symmetry (a Fradkin-tensor / $SU(d)$ structure)",
+  "claim_id": "B7",
+  "value": "Fradkin tensor / SU(d) symmetry",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 440,
+  "quote": "\\item \\textbf{Singular potentials} ($V \\propto r^{-p}$,",
+  "claim_id": "B12",
+  "value": "singular potentials: infinite-dim, same sequence regardless of p",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 444,
+  "quote": "polynomial in~$r$): finiteness is the exception, not",
+  "claim_id": "B12",
+  "value": "regular potentials: finiteness the exception",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 445,
+  "quote": "the rule.  Only $r^1$, $r^2$, and $r^3$ are exceptional",
+  "claim_id": "B11",
+  "value": "only r^1,r^2,r^3 exceptional",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 446,
+  "quote": "(closing at dimension~5 and~15 respectively, or",
+  "claim_id": "B8",
+  "value": "r^1 closes at 5",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 447,
+  "quote": "departing non-nilpotently at dimension~109); $r^4$",
+  "claim_id": "B9",
+  "value": "r^3 departs at dimension 109",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 448,
+  "quote": "through $r^{10}$ instead reproduce the singular",
+  "claim_id": "B10",
+  "value": "r^4..r^10 give 116",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 463,
+  "quote": "For $N{=}3$, $d{=}3$, $V = 1/r$, the dimension sequence",
+  "claim_id": "C4",
+  "value": "Theorem: N=3,d=3,1/r charge-sign/magnitude independence",
+  "setting": "3D",
+  "strength": "proved",
+  "note": "computational"
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 464,
+  "quote": "is independent of the sign and magnitude of the pairwise",
+  "claim_id": "C5",
+  "value": "independent of magnitude of couplings",
+  "setting": "3D",
+  "strength": "proved",
+  "note": "no q=1..20 range stated here"
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 472,
+  "quote": "All-attractive (gravity) & ---",
+  "claim_id": "C4",
+  "value": "all-attractive gives 3,6,17,116",
+  "setting": "3D",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 474,
+  "quote": "Full helium & $(+2, -1, -1)$",
+  "claim_id": "C7",
+  "value": "helium (+2,-1,-1) gives 3,6,17,116",
+  "setting": "3D",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 476,
+  "quote": "All-repulsive & $(+1, +1, +1)$",
+  "claim_id": "C4",
+  "value": "all-repulsive gives 3,6,17,116",
+  "setting": "3D",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 481,
+  "quote": "In the helium configuration, $H_{12}$ and $H_{13}$",
+  "claim_id": "C7",
+  "value": "helium interaction signs",
+  "setting": "3D",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 486,
+  "quote": "\\begin{proof}[Proof sketch]",
+  "claim_id": "C4",
+  "value": "proof sketch: rank invariant under nonzero rescaling of couplings incl. sign",
+  "setting": "unstated",
+  "strength": "proved",
+  "note": "sketch"
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 500,
+  "quote": "condition is independent of the~$c_{ij}$.  The rank of",
+  "claim_id": "C5",
+  "value": "rank invariant under arbitrary nonzero rescaling of couplings",
+  "setting": "unstated",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 510,
+  "quote": "space does depend on charges.  For $N{=}3$ with the",
+  "claim_id": "C4",
+  "value": "SVD gap-ratio landscape depends on charges",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 512,
+  "quote": "charged and uncharged gap maps is $r \\approx 0.85$.",
+  "claim_id": "NEW",
+  "value": "Pearson correlation of charged vs uncharged gap maps r~0.85 for 1/r, N=3",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 513,
+  "quote": "For $1/r^2$, the correlation drops to $r \\approx 0.76$.",
+  "claim_id": "NEW",
+  "value": "Pearson correlation r~0.76 for 1/r^2",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 515,
+  "quote": "$d_3(3) = 116$-dimensional subspace separates from the",
+  "claim_id": "A1",
+  "value": "d_3(3)=116",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 531,
+  "quote": "The five independence results of this paper, combined",
+  "claim_id": "C2",
+  "value": "mass invariance and potential comparison from paper1",
+  "setting": "unstated",
+  "strength": "hedged",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 535,
+  "quote": "\\begin{conjecture}[Universality]",
+  "claim_id": "B11",
+  "value": "Universality conjecture statement",
+  "setting": "several",
+  "strength": "conjecture",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 542,
+  "quote": "\\item The pairwise Poisson algebra $\\cA^{(N,d)}$ has",
+  "claim_id": "A14",
+  "value": "conjecture: infinite GK dimension for singular potentials",
+  "setting": "several",
+  "strength": "conjecture",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 544,
+  "quote": "\\item The cumulative dimension sequence $d_N(n)$",
+  "claim_id": "C3",
+  "value": "depends only on N, not d, masses, p, couplings",
+  "setting": "several",
+  "strength": "conjecture",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 548,
+  "quote": "For regular potentials ($V$ polynomial in~$r$), finiteness",
+  "claim_id": "B12",
+  "value": "finiteness not generic for regular potentials",
+  "setting": "unstated",
+  "strength": "conjecture",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 549,
+  "quote": "is not generic: only $r^1$ and $r^2$ close to a",
+  "claim_id": "B8",
+  "value": "r^1 and r^2 close",
+  "setting": "unstated",
+  "strength": "conjecture",
+  "note": "here r^3 does not close"
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 550,
+  "quote": "finite-dimensional algebra (at dimension~5 and~15",
+  "claim_id": "B8",
+  "value": "r^1 closes at dimension 5",
+  "setting": "unstated",
+  "strength": "conjecture",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 551,
+  "quote": "respectively).  The exponent $r^3$ is also exceptional ---",
+  "claim_id": "B9",
+  "value": "r^3 exceptional",
+  "setting": "unstated",
+  "strength": "conjecture",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 552,
+  "quote": "it departs from the universal sequence at dimension~109 ---",
+  "claim_id": "B9",
+  "value": "r^3 departs at dimension 109",
+  "setting": "unstated",
+  "strength": "conjecture",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 553,
+  "quote": "but does not close; $r^4$ through $r^{10}$ are not",
+  "claim_id": "B10",
+  "value": "r^4..r^10 not exceptional, reproduce universal sequence",
+  "setting": "unstated",
+  "strength": "conjecture",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 569,
+  "quote": "Masses & 3 & 4 configs incl.\\ Tsygvintsev",
+  "claim_id": "C8",
+  "value": "4 mass configs incl. Tsygvintsev, N=3, invariant",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 572,
+  "quote": "  (equal, hierarchical, mixed)",
+  "claim_id": "D7",
+  "value": "N=4: 3 mass configs invariant",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 574,
+  "quote": "Spatial dim.\\ $d$ & 3 & $d = 1, 2, 3$",
+  "claim_id": "C3",
+  "value": "N=3 d=1,2,3 invariant",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 576,
+  "quote": "Spatial dim.\\ $d$ & 4 & $d = 1, 2, 3$",
+  "claim_id": "C3",
+  "value": "N=4 d=1,2,3 invariant",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 578,
+  "quote": "Pole order $p$ & 3 & $p = 1, 2, 3$",
+  "claim_id": "B1",
+  "value": "p=1,2,3 invariant",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 580,
+  "quote": "Charge signs & 3 & attractive, repulsive, mixed",
+  "claim_id": "C4",
+  "value": "charge signs invariant",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 583,
+  "quote": "Exceptional exponents & 3 & $r^1, r^2, r^3$ vs.\\ all others",
+  "claim_id": "B11",
+  "value": "exceptional r^1,r^2,r^3 vs all others",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 585,
+  "quote": "$N$ & 3, 4 & --- & different sequences \\\\",
+  "claim_id": "D4",
+  "value": "N=3,4 give different sequences",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 602,
+  "quote": "\\item It is \\textbf{not} a non-integrability",
+  "claim_id": "H4",
+  "value": "not a non-integrability certificate",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 604,
+  "quote": "completely integrable Calogero--Moser system ($1/r^2$,",
+  "claim_id": "H4",
+  "value": "CM (1/r^2, 1D) gives same sequence as non-integrable gravity",
+  "setting": "line",
+  "strength": "flat",
+  "note": "cites paper1"
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 607,
+  "quote": "\\item The dimension sequence does not distinguish",
+  "claim_id": "H4",
+  "value": "sequence does not distinguish integrable from non-integrable in singular class",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 622,
+  "quote": "$H_{ij}$ and $H_{k\\ell}$ bracket nontrivially if and",
+  "claim_id": "NEW",
+  "value": "H_ij,H_kl bracket nontrivially iff edges share a vertex",
+  "setting": "several",
+  "strength": "exact",
+  "note": "'if and only if' stated"
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 628,
+  "quote": "that the dimension sequence $d_N(n)$ is a",
+  "claim_id": "B12",
+  "value": "conjecture reformulated: dimension sequence graph invariant of K_N with exceptional-exponent label",
+  "setting": "unstated",
+  "strength": "conjecture",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 643,
+  "quote": "\\item \\textbf{$N{=}5$, $d{=}2$, $1/r$:}",
+  "claim_id": "D5",
+  "value": "N=5 d=2 1/r prediction",
+  "setting": "plane",
+  "strength": "conjecture",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 644,
+  "quote": "$d_5(0) = \\binom{5}{2} = 10$.  The conjecture",
+  "claim_id": "D5",
+  "value": "d_5(0)=10",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 649,
+  "quote": "\\item \\textbf{$N{=}4$, $d{=}2$, $1/r^2$:} \\emph{Resolved",
+  "claim_id": "D7",
+  "value": "N=4 1/r^2 reproduces [6,14,62] through level 2",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 652,
+  "quote": "level-3 value $d_4(3) = 1{,}260$ has been established",
+  "claim_id": "D4",
+  "value": "d_4(3)=1260 established for 1/r only",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 655,
+  "quote": "\\item \\textbf{$N{=}3$, level~4:}",
+  "claim_id": "A8",
+  "value": "level 4 open question for 1/r vs 1/r^2",
+  "setting": "plane",
+  "strength": "hedged",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 657,
+  "quote": "The lower bound $d_3(4) \\ge 5{,}604$ (200{,}000 samples,",
+  "claim_id": "A8",
+  "value": "lower bound d_3(4)>=5604 (200000 samples, not definitive)",
+  "setting": "plane",
+  "strength": "hedged",
+  "note": "superseded by 5914 elsewhere"
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 673,
+  "quote": "This paper completes a trilogy.  Paper~1~\\cite{paper1}",
+  "claim_id": "A1",
+  "value": "paper1 established [3,6,17,116] and mass invariance N=3",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 674,
+  "quote": "established the dimension sequence $[3, 6, 17, 116]$ and",
+  "claim_id": "A1",
+  "value": "3,6,17,116",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 676,
+  "quote": "Paper~2~\\cite{paper2} revealed the internal organisation",
+  "claim_id": "G1",
+  "value": "paper2 internal organisation of 116-dim algebra",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 680,
+  "quote": "it is independent of every tested parameter except~$N$",
+  "claim_id": "B16",
+  "value": "sequence independent of every tested parameter except N and exceptional exponent",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 687,
+  "quote": "explains the tier structure $52 + 44 + 16 + 4 = 116$",
+  "claim_id": "G1",
+  "value": "S3 explains tier structure 52+44+16+4",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 690,
+  "quote": "of dimensions $1, 1, 2, 3, 3$ (corresponding to the",
+  "claim_id": "NEW",
+  "value": "S4 irreps have dimensions 1,1,2,3,3",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 692,
+  "quote": "62-dimensional level-2 algebra for $N{=}4$ exhibits an",
+  "claim_id": "G12",
+  "value": "S4 tier decomposition of 62-dim level 2 is open",
+  "setting": "unstated",
+  "strength": "hedged",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 696,
+  "quote": "\\subsection{Cosmological perspective}",
+  "claim_id": "H2",
+  "value": "cosmological perspective",
+  "setting": "unstated",
+  "strength": "hedged",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 706,
+  "quote": "critical locus conjecture of~\\cite{paper1} predicts a",
+  "claim_id": "G8",
+  "value": "critical locus conjecture predicts rank drop at S_N-symmetric configs",
+  "setting": "unstated",
+  "strength": "conjecture",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 709,
+  "quote": "For the universe ($N \\sim 10^{80}$ baryonic particles",
+  "claim_id": "H2",
+  "value": "universe as N~1e80 S_N-symmetric fixed point; Friedmann reduction consistent with rank drop",
+  "setting": "unstated",
+  "strength": "hedged",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 717,
+  "quote": "We emphasise the caveats: general relativity replaces",
+  "claim_id": "H2",
+  "value": "caveats; motivation only, not physical claim",
+  "setting": "unstated",
+  "strength": "hedged",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 719,
+  "quote": "is unproved for $N > 4$, and the identification of",
+  "claim_id": "H5",
+  "value": "conjecture unproved for N>4",
+  "setting": "unstated",
+  "strength": "hedged",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 731,
+  "quote": "through level~2: $d_5(0) = 10$, $d_5(1) = 25$,",
+  "claim_id": "D5",
+  "value": "N=5: 10, 25",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 732,
+  "quote": "$d_5(2) = 145$, extending the evidence to a third",
+  "claim_id": "D5",
+  "value": "N=5 level 2 = 145",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 733,
+  "quote": "value of~$N$ (mass invariance at $N{=}5$ has not been",
+  "claim_id": "D5",
+  "value": "N=5 mass invariance not verified",
+  "setting": "unstated",
+  "strength": "hedged",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 736,
+  "quote": "$N{=}5$ remains an open computational target.",
+  "claim_id": "D5",
+  "value": "N=5 level 3 open",
+  "setting": "plane",
+  "strength": "hedged",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 739,
+  "quote": "$d_4(3) = 1{,}260$ exactly, giving growth ratio",
+  "claim_id": "D4",
+  "value": "d_4(3)=1260 exact",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 740,
+  "quote": "$d_4(3)/d_4(2) \\approx 20.3$, exceeding the",
+  "claim_id": "D4",
+  "value": "growth ratio 1260/62 ~20.3",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 742,
+  "quote": "($d_3(3)/d_3(2) = 6.82$).  Whether other potentials",
+  "claim_id": "A1",
+  "value": "116/17=6.82",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 743,
+  "quote": "(e.g.\\ $1/r^2$) match this exact value at level~3",
+  "claim_id": "D7",
+  "value": "N=4 1/r^2 level 3 untested",
+  "setting": "plane",
+  "strength": "hedged",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 747,
+  "quote": "\\item \\textbf{Higher-level divergence.}  The sequences",
+  "claim_id": "A8",
+  "value": "level-4 agreement across pole orders unverified",
+  "setting": "plane",
+  "strength": "hedged",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 754,
+  "quote": "\\emph{Resolved.}  The $1/r^p$ family does not exhaust",
+  "claim_id": "B2",
+  "value": "log potential reproduces [3,6,17,116]",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": "'since been tested'"
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 756,
+  "quote": "($V \\propto \\log r$, relevant for 2D gravity and",
+  "claim_id": "B2",
+  "value": "logarithmic potential tested, gives universal sequence",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 756,
+  "quote": "($V \\propto \\log r$, relevant for 2D gravity and",
+  "claim_id": "B3",
+  "value": "Yukawa potential gives universal sequence",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 759,
+  "quote": "potentials have since been tested and both reproduce",
+  "claim_id": "B3",
+  "value": "both reproduce [3,6,17,116]",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 760,
+  "quote": "the universal sequence $[3, 6, 17, 116]$.",
+  "claim_id": "B3",
+  "value": "[3,6,17,116]",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper3_universality.tex",
+  "line": 781,
+  "quote": "independent runs with different random seeds and sample",
+  "claim_id": "A11",
+  "value": "results verified by independent runs with different seeds and sample counts",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": "not CAS confirmation"
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 31,
+  "quote": "$d(k)$ is a structural invariant.  For Newtonian gravity and all other",
+  "claim_id": "A1",
+  "value": "universal value [3,6,17,116] for gravity and all other singular pair potentials tested",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 33,
+  "quote": "universal value $[3, 6, 17, 116, \\ldots]$, while the",
+  "claim_id": "A1",
+  "value": "[3,6,17,116,...]",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 34,
+  "quote": "oscillator gives a finite algebra with $d(k) = 15$ for $k \\geq 3$.",
+  "claim_id": "B6",
+  "value": "harmonic: d(k)=15 for k>=3",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 36,
+  "quote": "$d(k)$ for the one-dimensional Calogero-Moser system with $1/r^2$",
+  "claim_id": "H4",
+  "value": "test of integrability via 1D Calogero-Moser",
+  "setting": "line",
+  "strength": "hedged",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 39,
+  "quote": "$d(k) = [3, 6, 17, 116]$ for the integrable Calogero-Moser model,",
+  "claim_id": "A2",
+  "value": "1D CM (1/r^2) gives 3,6,17,116",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 41,
+  "quote": "superintegrable mass ratios.  The Poisson algebra dimension sequence",
+  "claim_id": "C2",
+  "value": "invariant across all Galperin superintegrable mass ratios",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 42,
+  "quote": "is insensitive to integrability, departing from the universal value",
+  "claim_id": "H4",
+  "value": "sequence insensitive to integrability",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 43,
+  "quote": "only for the exceptional exponents $r^1$, $r^2$, and $r^3$---not for",
+  "claim_id": "B11",
+  "value": "departs only for r^1,r^2,r^3",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 44,
+  "quote": "singular versus regular potentials as a class---and reflecting",
+  "claim_id": "B12",
+  "value": "not singular vs regular",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 45,
+  "quote": "instead the combinatorial structure of the pairwise interaction graph",
+  "claim_id": "H4",
+  "value": "dimension reflects combinatorial structure of interaction graph, not conservation laws",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 58,
+  "quote": "Galperin~\\cite{Galperin2003} showed that",
+  "claim_id": "H5",
+  "value": "Galperin billiard counts collisions to give digits of pi",
+  "setting": "line",
+  "strength": "exact",
+  "note": "background-ish"
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 63,
+  "quote": "the billiard dynamics map exactly onto the Calogero-Moser model with",
+  "claim_id": "H5",
+  "value": "billiard maps exactly onto Calogero-Moser",
+  "setting": "line",
+  "strength": "exact",
+  "note": "background"
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 67,
+  "quote": "$m/M = \\tan^2(\\pi/q)$ for integer $q$, a third independent integral",
+  "claim_id": "H4",
+  "value": "superintegrable at m/M = tan^2(pi/q)",
+  "setting": "line",
+  "strength": "exact",
+  "note": "background"
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 80,
+  "quote": "For Newtonian gravity ($V \\propto 1/r$) with $N = 3$ bodies, this",
+  "claim_id": "A1",
+  "value": "[3,6,17,116] for Newtonian N=3",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 82,
+  "quote": "under changes in spatial dimension ($d = 1, 2, 3$), mass ratios, and",
+  "claim_id": "C3",
+  "value": "invariant under spatial dimension d=1,2,3",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 82,
+  "quote": "under changes in spatial dimension ($d = 1, 2, 3$), mass ratios, and",
+  "claim_id": "C2",
+  "value": "invariant under mass ratios",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 83,
+  "quote": "coupling constants.  Strikingly, \\emph{every} singular pair potential",
+  "claim_id": "B16",
+  "value": "every singular potential tested gives identical sequence",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 84,
+  "quote": "tested---$1/r^2$, $1/r^3$, $\\log r$, Yukawa, and",
+  "claim_id": "B1",
+  "value": "1/r^2,1/r^3 give the sequence",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 84,
+  "quote": "tested---$1/r^2$, $1/r^3$, $\\log r$, Yukawa, and",
+  "claim_id": "B2",
+  "value": "log r gives the sequence",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 84,
+  "quote": "tested---$1/r^2$, $1/r^3$, $\\log r$, Yukawa, and",
+  "claim_id": "B3",
+  "value": "Yukawa gives the sequence",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 85,
+  "quote": "Coulomb~\\cite{paper1,paper3}---produces the identical sequence.",
+  "claim_id": "B17",
+  "value": "Coulomb gives identical sequence",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 86,
+  "quote": "($V \\propto r^2$) generates a finite algebra with $d(k) = [3, 6, 13,",
+  "claim_id": "B6",
+  "value": "harmonic d(k)=[3,6,13,15,15]",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 87,
+  "quote": "15, 15]$, saturating by level 3.",
+  "claim_id": "B6",
+  "value": "saturates by level 3 at 15",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 89,
+  "quote": "This dichotomy raises a natural question: does the Poisson algebra",
+  "claim_id": "B12",
+  "value": "dichotomy singular vs harmonic as framing",
+  "setting": "unstated",
+  "strength": "hedged",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 97,
+  "quote": "something else entirely: the exceptional-exponent classification of",
+  "claim_id": "B11",
+  "value": "exceptional-exponent classification",
+  "setting": "unstated",
+  "strength": "hedged",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 100,
+  "quote": "In this paper, we report the computation of $d(k)$ for the",
+  "claim_id": "A2",
+  "value": "1D CM three-body through level 3",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 102,
+  "quote": "level $k = 3$.  We find $d(k) = [3, 6, 17, 116]$---identical to every",
+  "claim_id": "A2",
+  "value": "1D CM [3,6,17,116] identical to every other singular potential",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 103,
+  "quote": "other singular potential.  The result is invariant across all Galperin",
+  "claim_id": "C2",
+  "value": "invariant across all Galperin superintegrable mass ratios q=3,4,5,6",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 104,
+  "quote": "superintegrable mass ratios ($q = 3, 4, 5, 6$) and generic",
+  "claim_id": "C2",
+  "value": "q=3,4,5,6 and generic masses",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 116,
+  "quote": "momenta $\\bm{p}_i$ ($i = 1, 2, 3$), interacting through",
+  "claim_id": "NEW",
+  "value": "N=3 in d dimensions with pair potential",
+  "setting": "several",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 119,
+  "quote": "H_{ij} = T_i + T_j + V(r_{ij}),",
+  "claim_id": "NEW",
+  "value": "DEFINITION: H_ij = T_i + T_j + V(r_ij), T_i = |p_i|^2/(2m_i) (full kinetic of both bodies)",
+  "setting": "several",
+  "strength": "exact",
+  "note": "DEFINITION"
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 136,
+  "quote": "$V_{ij} = -g \\, m_i m_j \\, u_{ij}^n$ and all Poisson brackets reduce to",
+  "claim_id": "NEW",
+  "value": "DEFINITION: V_ij = -g m_i m_j u^n, coupling proportional to mass product",
+  "setting": "several",
+  "strength": "exact",
+  "note": "DEFINITION; paper3 uses general c_ij"
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 141,
+  "quote": "The \\emph{filtration level} of a generator is defined recursively:",
+  "claim_id": "NEW",
+  "value": "DEFINITION: level filtration: H_ij has level 0; {f,g} has level l(f)+l(g)+1; A_k = span{g: l(g)<=k}, d(k)=dim A_k",
+  "setting": "several",
+  "strength": "exact",
+  "note": "DEFINITION of level filtration (additive level; differs from paper3 A_n=A_{n-1}+[A_{n-1},A_{n-1}])"
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 142,
+  "quote": "$H_{ij}$ has level 0, and $\\PB{f}{g}$ has level",
+  "claim_id": "NEW",
+  "value": "DEFINITION: {f,g} has level l(f)+l(g)+1",
+  "setting": "several",
+  "strength": "exact",
+  "note": "DEFINITION"
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 154,
+  "quote": "At each level $k$, we compute all Poisson brackets between generators",
+  "claim_id": "NEW",
+  "value": "DEFINITION: level k brackets between generators at levels k1,k2 with k1+k2+1=k",
+  "setting": "several",
+  "strength": "exact",
+  "note": "DEFINITION"
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 166,
+  "quote": "from a compact domain.  The dimension $d(k) = \\mathrm{rank}(M)$ is",
+  "claim_id": "NEW",
+  "value": "rank by SVD of evaluation matrix at random phase-space points",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 168,
+  "quote": "identified by a gap in the singular value spectrum exceeding",
+  "claim_id": "A10",
+  "value": "SVD gap threshold exceeds 1e7",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 169,
+  "quote": "$10^7$ between adjacent values.  This numerical rank determination has",
+  "claim_id": "A10",
+  "value": "gap exceeding 1e7 (differs from paper3 1e4/1e9 statements)",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 170,
+  "quote": "been validated against exact symbolic rank computation",
+  "claim_id": "A11",
+  "value": "numerical rank validated against exact echelon form over Q where tractable",
+  "setting": "unstated",
+  "strength": "hedged",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 181,
+  "quote": "NumPy/SciPy for numerical SVD, with $N_\\text{samples} = 500$",
+  "claim_id": "NEW",
+  "value": "500 phase-space samples used",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 192,
+  "quote": "The one-dimensional Calogero-Moser system with $N = 3$ equal-mass",
+  "claim_id": "A2",
+  "value": "1D CM equal-mass N=3 exactly integrable",
+  "setting": "line",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 196,
+  "quote": "  d(k) = [3, 6, 17, 116].",
+  "claim_id": "A2",
+  "value": "1D CM 3,6,17,116 through level 3",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 199,
+  "quote": "This is \\emph{identical} to the sequence obtained for one-dimensional",
+  "claim_id": "A2",
+  "value": "identical to 1D Newtonian gravity",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 200,
+  "quote": "Newtonian gravity ($V = -1/r$), which is not integrable.  The SVD gap",
+  "claim_id": "H4",
+  "value": "1D Newtonian gravity (1/r) not integrable",
+  "setting": "line",
+  "strength": "flat",
+  "note": "integrability status asserted"
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 201,
+  "quote": "ratios exceed $10^7$ at each level, confirming the rank determination",
+  "claim_id": "A10",
+  "value": "SVD gap ratios exceed 1e7 at each level",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 212,
+  "quote": "0 & 3  & $\\infty$       & rank 3 of 3 \\\\",
+  "claim_id": "A10",
+  "value": "level 0 gap infinite",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 214,
+  "quote": "2 & 17 & $2.7 \\times 10^{14}$ & $1.4 \\times 10^{-1}$ / $5.3 \\times 10^{-16}$ \\\\",
+  "claim_id": "A10",
+  "value": "level 2 gap 2.7e14",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 215,
+  "quote": "3 & 116 & $6.9 \\times 10^{7}$ & $3.0 \\times 10^{-4}$ / $4.3 \\times 10^{-12}$ \\\\",
+  "claim_id": "A10",
+  "value": "level 3 gap 6.9e7 (1D CM)",
+  "setting": "line",
+  "strength": "numerical",
+  "note": "compare paper3 'above 1e9 at every level' for N=3"
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 223,
+  "quote": "all tested potential types and spatial dimensions.  Every singular",
+  "claim_id": "B16",
+  "value": "every singular potential 1/r,1/r^2,1/r^3 gives sequence in 1D and 2D",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 224,
+  "quote": "potential---$1/r$, $1/r^2$, and $1/r^3$---produces the identical",
+  "claim_id": "B1",
+  "value": "1/r,1/r^2,1/r^3 identical in 1D and 2D",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 226,
+  "quote": "Companion computations~\\cite{paper1,paper3} for $\\log r$, Yukawa",
+  "claim_id": "B2",
+  "value": "log r gives sequence (2D, companion, not recomputed)",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 226,
+  "quote": "Companion computations~\\cite{paper1,paper3} for $\\log r$, Yukawa",
+  "claim_id": "B3",
+  "value": "Yukawa gives sequence (2D)",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 227,
+  "quote": "($e^{-\\mu r}/r$), and Coulomb potentials in two dimensions also yield",
+  "claim_id": "B17",
+  "value": "Coulomb in 2D yields the sequence",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 229,
+  "quote": "exception among the potentials in Table~\\ref{tab:comparison},",
+  "claim_id": "B6",
+  "value": "harmonic sole exception in Table",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 230,
+  "quote": "generating a finite algebra that saturates at $d(3) = 15$.",
+  "claim_id": "B6",
+  "value": "harmonic saturates at d(3)=15",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 240,
+  "quote": "1 & $1/r$       & No  & 3 & 6 & 17 & 116 \\\\",
+  "claim_id": "A2",
+  "value": "d=1 1/r: 3,6,17,116",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 241,
+  "quote": "1 & $1/r^2$     & Yes & 3 & 6 & 17 & 116 \\\\",
+  "claim_id": "A2",
+  "value": "d=1 1/r^2 integrable: 3,6,17,116",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 242,
+  "quote": "1 & $1/r^3$     & No  & 3 & 6 & 17 & 116 \\\\",
+  "claim_id": "B1",
+  "value": "d=1 1/r^3: 3,6,17,116",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 244,
+  "quote": "2 & $1/r$       & No  & 3 & 6 & 17 & 116 \\\\",
+  "claim_id": "A1",
+  "value": "d=2 1/r",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 245,
+  "quote": "2 & $1/r^2$     & No$^\\dagger$  & 3 & 6 & 17 & 116 \\\\",
+  "claim_id": "B1",
+  "value": "d=2 1/r^2: 3,6,17,116",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 246,
+  "quote": "2 & $\\log r$$^\\S$    & No  & 3 & 6 & 17 & 116 \\\\",
+  "claim_id": "B2",
+  "value": "d=2 log r: 116",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": "footnote: from companion, not recomputed"
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 247,
+  "quote": "2 & Yukawa$^\\S$      & No  & 3 & 6 & 17 & 116 \\\\",
+  "claim_id": "B3",
+  "value": "d=2 Yukawa: 116",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": "footnote: from companion, not recomputed"
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 249,
+  "quote": "2 & $r^2$       & Yes & 3 & 6 & 13 & 15  \\\\",
+  "claim_id": "B6",
+  "value": "d=2 r^2: 3,6,13,15, integrable",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 252,
+  "quote": "\\footnotetext{$^\\dagger$The $1/r^2$ potential is integrable in 1D",
+  "claim_id": "H4",
+  "value": "1/r^2 integrable in 1D but not in 2D for scalar particles",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 254,
+  "quote": "\\footnotetext{$^\\S$From companion computations~\\cite{paper1,paper3};",
+  "claim_id": "B2",
+  "value": "log r and Yukawa not recomputed here",
+  "setting": "plane",
+  "strength": "hedged",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 261,
+  "quote": "Galperin's billiard system becomes superintegrable when the mass",
+  "claim_id": "H4",
+  "value": "superintegrable at m/M=tan^2(pi/q)",
+  "setting": "line",
+  "strength": "exact",
+  "note": "background"
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 267,
+  "quote": "Table~\\ref{tab:masses} shows that the dimension sequence is invariant",
+  "claim_id": "C2",
+  "value": "invariant across all tested mass ratios incl. q=3,4,5,6 and generic",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 269,
+  "quote": "($q = 3, 4, 5, 6$) and a generic non-superintegrable configuration.",
+  "claim_id": "C2",
+  "value": "q=3,4,5,6 plus generic",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 270,
+  "quote": "In every case, $d(k) = [3, 6, 17, 116]$.",
+  "claim_id": "A2",
+  "value": "every mass ratio gives 3,6,17,116",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 280,
+  "quote": "3       & 3 & Yes & 3 & 6 & 17 & 116 \\\\",
+  "claim_id": "C2",
+  "value": "m/M=3 q=3: 116",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 281,
+  "quote": "1$^\\ddagger$  & 4 & Yes & 3 & 6 & 17 & 116 \\\\",
+  "claim_id": "C2",
+  "value": "m/M=1 q=4: 116",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 282,
+  "quote": "$\\approx 0.53$ & 5 & Yes & 3 & 6 & 17 & 116 \\\\",
+  "claim_id": "C2",
+  "value": "m/M~0.53 q=5: 116",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 283,
+  "quote": "$1/3$   & 6 & Yes & 3 & 6 & 17 & 116 \\\\",
+  "claim_id": "C2",
+  "value": "m/M=1/3 q=6: 116",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 284,
+  "quote": "$(1, 2.7, 0.4)$ & --- & No & 3 & 6 & 17 & 116 \\\\",
+  "claim_id": "C2",
+  "value": "generic masses (1,2.7,0.4): 116",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 299,
+  "quote": "Our results establish a clear classification principle: the Poisson",
+  "claim_id": "H4",
+  "value": "dimension sequence insensitive to integrability",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 302,
+  "quote": "universal growth pattern only for the exceptional exponents $r^1$,",
+  "claim_id": "B11",
+  "value": "departs only for r^1,r^2,r^3",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 307,
+  "quote": "\\item \\textbf{Singular potentials} ($V \\sim r^{-n}$, $\\log r$,",
+  "claim_id": "B12",
+  "value": "singular potentials: infinite-dim algebra, universal sequence",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 308,
+  "quote": "Yukawa): The algebra is infinite-dimensional with the universal",
+  "claim_id": "A13",
+  "value": "algebra infinite-dimensional for singular potentials",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 310,
+  "quote": "regardless of the exponent $n$, spatial dimension $d$, particle",
+  "claim_id": "C3",
+  "value": "regardless of exponent, spatial dimension, masses, couplings",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 313,
+  "quote": "\\item \\textbf{The harmonic potential} ($V \\sim r^2$): The algebra is",
+  "claim_id": "B6",
+  "value": "harmonic finite-dim, saturating at 15 by level 3",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 316,
+  "quote": "possesses an enhanced dynamical symmetry (the Fradkin tensor,",
+  "claim_id": "B7",
+  "value": "harmonic enhanced symmetry Fradkin tensor generating SU(d)",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 322,
+  "quote": "is \\emph{not} the singular/analytic divide: analytic potentials $r^4$",
+  "claim_id": "B10",
+  "value": "r^4..r^10 reproduce universal sequence",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 326,
+  "quote": "the universality extends to transcendental cases: $\\log r = -\\log u$",
+  "claim_id": "B2",
+  "value": "log r gives same sequence",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 327,
+  "quote": "and the Yukawa potential $e^{-\\mu r}/r = u\\,e^{-\\mu/u}$ are not",
+  "claim_id": "B3",
+  "value": "Yukawa same sequence",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 330,
+  "quote": "(\\ref{eq:chainrule})---the cubic relation $\\partial u/\\partial q",
+  "claim_id": "B13",
+  "value": "cubic chain rule du/dq ~ u^3 determines shared structure",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 333,
+  "quote": "potential $V = r^2$ requires no auxiliary variables and generates a",
+  "claim_id": "B6",
+  "value": "harmonic algebra finite because brackets close after finitely many iterations",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 335,
+  "quote": "iterations.  Since the chain rule is shared, the dimension sequence",
+  "claim_id": "B13",
+  "value": "dimension sequence determined by combinatorial structure of interaction graph",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 342,
+  "quote": "The Calogero-Moser model possesses two functionally independent",
+  "claim_id": "H4",
+  "value": "CM has two independent conserved quantities beyond energy: L^2 and Chevalley J",
+  "setting": "line",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 349,
+  "quote": "The answer lies in the nature of these conserved quantities.  The",
+  "claim_id": "H4",
+  "value": "integrals are global, not pairwise, hence invisible",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 358,
+  "quote": "In the language of algebraic geometry, the pairwise Poisson algebra",
+  "claim_id": "H4",
+  "value": "pairwise algebra generated by subvariety; integrals lie outside it",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": "heuristic"
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 365,
+  "quote": "This explains the universality.  The chain rule",
+  "claim_id": "B13",
+  "value": "chain rule identical for every potential explains universality",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 371,
+  "quote": "For the harmonic potential $V = r^2$, no auxiliary variables enter,",
+  "claim_id": "B7",
+  "value": "harmonic closes due to degree-2 enhanced symmetry (Fradkin tensor, SU(d))",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 374,
+  "quote": "dynamical symmetry (the Fradkin tensor, generating $SU(d)$); regular",
+  "claim_id": "B7",
+  "value": "Fradkin tensor SU(d)",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 375,
+  "quote": "potentials are not finite in general, as $r^4$ through $r^{10}$",
+  "claim_id": "B10",
+  "value": "r^4..r^10 polynomial yet do not close",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 377,
+  "quote": "any potential singular at $r = 0$, the $u$-substitution introduces",
+  "claim_id": "B13",
+  "value": "u-substitution introduces universal cubic chain rule; iterated brackets produce new independent expressions each level",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 379,
+  "quote": "functionally independent expressions at each level.  The dimension",
+  "claim_id": "A13",
+  "value": "new independent expressions at each level (never closes)",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 387,
+  "quote": "Galperin's billiard system~\\cite{Galperin2003} computes $\\pi$ through",
+  "claim_id": "H5",
+  "value": "Galperin billiard computes pi via L^2 conservation",
+  "setting": "line",
+  "strength": "exact",
+  "note": "background"
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 390,
+  "quote": "showed that this conservation law makes the system integrable and,",
+  "claim_id": "H4",
+  "value": "conservation law makes system integrable/superintegrable",
+  "setting": "line",
+  "strength": "exact",
+  "note": "background"
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 392,
+  "quote": "that these powerful conservation laws leave no imprint on the pairwise",
+  "claim_id": "H4",
+  "value": "conservation laws leave no imprint on pairwise algebra",
+  "setting": "line",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 393,
+  "quote": "Poisson algebra: the billiard system generates the same algebraic",
+  "claim_id": "H4",
+  "value": "billiard generates same algebraic structure as non-integrable gravity",
+  "setting": "line",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 408,
+  "quote": "We have computed the Poisson algebra dimension sequence for the",
+  "claim_id": "A2",
+  "value": "1D CM [3,6,17,116]",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 411,
+  "quote": "found $d(k) = [3, 6, 17, 116]$, identical to every other singular",
+  "claim_id": "A2",
+  "value": "identical to every other singular potential tested",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 412,
+  "quote": "pair potential tested.  This result holds at all Galperin",
+  "claim_id": "C2",
+  "value": "holds at all Galperin superintegrable mass ratios q=3,4,5,6",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 413,
+  "quote": "superintegrable mass ratios ($q = 3, 4, 5, 6$) and for generic mass",
+  "claim_id": "C2",
+  "value": "q=3,4,5,6 and generic",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 417,
+  "quote": "($d(k) \\to 15$), this establishes that the Poisson algebra dimension",
+  "claim_id": "B6",
+  "value": "harmonic d(k)->15",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 418,
+  "quote": "sequence distinguishes a narrow exceptional set of potentials---$r^1$,",
+  "claim_id": "B11",
+  "value": "narrow exceptional set r^1,r^2,r^3",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 420,
+  "quote": "other potential tested; regularity is not the criterion, and the",
+  "claim_id": "B12",
+  "value": "regularity not the criterion",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 420,
+  "quote": "other potential tested; regularity is not the criterion, and the",
+  "claim_id": "H4",
+  "value": "sequence blind to integrability",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 424,
+  "quote": "The universal sequence $[3, 6, 17, 116, \\ldots]$ for singular",
+  "claim_id": "A1",
+  "value": "[3,6,17,116,...]",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 427,
+  "quote": "further investigation.  In particular, the sequence's relationship to",
+  "claim_id": "A17",
+  "value": "relationship to known integer sequences open",
+  "setting": "unstated",
+  "strength": "hedged",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 429,
+  "quote": "($k \\geq 4$, where computational costs become substantial) remain",
+  "claim_id": "A8",
+  "value": "behaviour at k>=4 open question",
+  "setting": "unstated",
+  "strength": "hedged",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 431,
+  "quote": "established here holds through level~3; whether the sequences for",
+  "claim_id": "A8",
+  "value": "universality holds through level 3; level 4 agreement open",
+  "setting": "unstated",
+  "strength": "hedged",
+  "note": ""
+ },
+ {
+  "file": "papers/paper4_calogero_integrability.tex",
+  "line": 433,
+  "quote": "or eventually diverge, is the most important open computational test",
+  "claim_id": "A8",
+  "value": "level 4 divergence open",
+  "setting": "unstated",
+  "strength": "hedged",
+  "note": ""
+ }
+]

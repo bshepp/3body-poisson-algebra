@@ -1,0 +1,2100 @@
+[
+ {
+  "file": "papers/preprint.tex",
+  "line": 51,
+  "quote": "d(0)=3,\\quad d(1)=6,\\quad d(2)=17,\\quad d(3)=116",
+  "claim_id": "A1",
+  "value": "3,6,17,116",
+  "setting": "plane",
+  "strength": "proved",
+  "note": "abstract"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 53,
+  "quote": "is proved exactly for levels~0--3, and a lower bound",
+  "claim_id": "A1",
+  "value": "levels 0-3 proved exactly",
+  "setting": "plane",
+  "strength": "proved"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 54,
+  "quote": "$d(4) \\ge 5{,}604$ is established numerically (200{,}000",
+  "claim_id": "A8",
+  "value": "d(4)>=5604 lower bound, not definitive",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 56,
+  "quote": "The growth is super-exponential, consistent with",
+  "claim_id": "A15",
+  "value": "super-exponential growth",
+  "setting": "unstated",
+  "strength": "hedged"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 57,
+  "quote": "conjectured infinite Gelfand--Kirillov dimension.  The sequence",
+  "claim_id": "A14",
+  "value": "conjectured infinite GK dimension",
+  "setting": "unstated",
+  "strength": "conjecture"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 58,
+  "quote": "is mass-invariant for generic masses: proved symbolically,",
+  "claim_id": "C1",
+  "value": "mass-invariant for generic masses, proved symbolically",
+  "setting": "plane",
+  "strength": "proved"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 59,
+  "quote": "and verified numerically at ratios including the exceptional",
+  "claim_id": "C2",
+  "value": "verified numerically at ratios incl. Tsygvintsev cases",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 60,
+  "quote": "Tsygvintsev cases where first-order Morales--Ramis obstructions",
+  "claim_id": "C8",
+  "value": "Tsygvintsev exceptional cases give same sequence",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 63,
+  "quote": "potential ($V \\propto r^2$) produces a finite-dimensional",
+  "claim_id": "B6",
+  "value": "harmonic potential finite-dimensional, stabilises at 15",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 64,
+  "quote": "algebra (stabilising at dimension~15), while both the",
+  "claim_id": "B6",
+  "value": "stabilising at dimension 15",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 65,
+  "quote": "Newtonian ($1/r$) and Calogero--Moser ($1/r^2$) potentials",
+  "claim_id": "B1",
+  "value": "Calogero-Moser 1/r^2 gives same sequence as Newton",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 66,
+  "quote": "yield the identical sequence $3, 6, 17, 116$.  The dimension",
+  "claim_id": "B1",
+  "value": "identical sequence 3,6,17,116",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 69,
+  "quote": "is one of the exceptional exponents $r^1$, $r^2$, $r^3$ (the",
+  "claim_id": "B11",
+  "value": "exceptional exponents r^1,r^2,r^3",
+  "setting": "unstated",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 70,
+  "quote": "harmonic case, tested here) rather than by the coupling",
+  "claim_id": "B12",
+  "value": "determined not by singular-versus-regular dichotomy",
+  "setting": "unstated",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 71,
+  "quote": "constants, integrability properties, or a singular-versus-regular",
+  "claim_id": "H4",
+  "value": "not determined by integrability properties",
+  "setting": "unstated",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 194,
+  "quote": "At level~4, there are 11,937 candidate brackets and the symbolic",
+  "claim_id": "NEW",
+  "value": "11,937 candidate brackets at level 4",
+  "setting": "plane",
+  "strength": "flat",
+  "note": "level-4 candidate count"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 196,
+  "quote": "evaluated 11,523 of them: an enumeration slip omitted the 414",
+  "claim_id": "NEW",
+  "value": "11,523 evaluated, 414 omitted by enumeration slip",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 185,
+  "quote": "The SVD gap criterion is: if $\\sigma_k / \\sigma_{k+1} > 10^4$,",
+  "claim_id": "NEW",
+  "value": "SVD gap criterion sigma_k/sigma_{k+1}>10^4 is definitive",
+  "setting": "unstated",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 188,
+  "quote": "generic points, produce singular value gaps of order $10^{6}$",
+  "claim_id": "A10",
+  "value": "gaps of order 10^6 or larger, noise ~1e-16",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 213,
+  "quote": "approximately 40~minutes on a single \\texttt{r6i.4xlarge}",
+  "claim_id": "NEW",
+  "value": "level-4 run about 40 minutes on r6i.4xlarge",
+  "setting": "plane",
+  "strength": "flat",
+  "note": "runtime claim"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 232,
+  "quote": "$d(n)$ & 3 & 6 & 17 & 116 \\\\",
+  "claim_id": "A1",
+  "value": "3,6,17,116",
+  "setting": "plane",
+  "strength": "proved",
+  "note": "Theorem table"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 233,
+  "quote": "New generators & 3 & 3 & 11 & 99 \\\\",
+  "claim_id": "A4",
+  "value": "new per level 3,3,11,99",
+  "setting": "plane",
+  "strength": "proved"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 237,
+  "quote": "At level 4, an early lower bound $d(4) \\ge 4{,}501$ was",
+  "claim_id": "A8",
+  "value": "early lower bound 4501 with 30,000 points",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 238,
+  "quote": "established with 30,000 sample points.  A gap ratio of $2{,}225$",
+  "claim_id": "A10",
+  "value": "gap ratio 2225 at index 11,673 of 11,679",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 241,
+  "quote": "($1.2\\times$), suggesting the true dimension may be higher.",
+  "claim_id": "A10",
+  "value": "boundary gap 1.2x, true dimension may be higher",
+  "setting": "plane",
+  "strength": "hedged"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 242,
+  "quote": "Extending the sampling to 200,000 points raises the bound to",
+  "claim_id": "A8",
+  "value": "200,000 points raise bound to 5604",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 243,
+  "quote": "$d(4) \\ge 5{,}604$; the boundary gap remains modest",
+  "claim_id": "A8",
+  "value": "d(4)>=5604, neither bound definitive",
+  "setting": "plane",
+  "strength": "hedged"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 260,
+  "quote": "2 & 12 & 17 & 11 & 2.83 \\\\",
+  "claim_id": "A4",
+  "value": "level 2: 12 candidates, d=17, 11 new",
+  "setting": "plane",
+  "strength": "exact"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 261,
+  "quote": "3 & 138 & 116 & 99 & 6.82 \\\\",
+  "claim_id": "A4",
+  "value": "level 3: 138 candidates, d=116, 99 new",
+  "setting": "plane",
+  "strength": "exact"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 262,
+  "quote": "4 & $\\ge$11,523 & $\\ge$5,604 & $\\ge$5,488 & $\\ge$48.3 \\\\",
+  "claim_id": "A8",
+  "value": "level 4: >=11,523 candidates, >=5604, >=5488 new",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 266,
+  "quote": "The ratio $d(n)/d(n{-}1)$ is itself increasing, indicating",
+  "claim_id": "A15",
+  "value": "ratio d(n)/d(n-1) increasing indicates super-exponential growth",
+  "setting": "unstated",
+  "strength": "hedged"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 267,
+  "quote": "super-exponential growth consistent with conjectured infinite",
+  "claim_id": "A14",
+  "value": "consistent with conjectured infinite GK dimension",
+  "setting": "unstated",
+  "strength": "conjecture"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 275,
+  "quote": "$d(3) = 116$ implies at least 104~nonlinear functional relations",
+  "claim_id": "NEW",
+  "value": "d(3)=116 implies at least 104 nonlinear functional relations among level-3 generators",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 285,
+  "quote": "algebra takes the values $d(0)=3$, $d(1)=6$, $d(2)=17$, $d(3)=116$",
+  "claim_id": "A1",
+  "value": "3,6,17,116 for generic masses",
+  "setting": "plane",
+  "strength": "proved"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 286,
+  "quote": "for generic positive masses (all $(m_1, m_2, m_3) \\in \\R_{>0}^3$",
+  "claim_id": "C1",
+  "value": "generic positive masses outside possible proper subvariety",
+  "setting": "plane",
+  "strength": "proved"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 308,
+  "quote": "the 128{,}925 distinct monomials appearing through level~3, and whose",
+  "claim_id": "NEW",
+  "value": "128,925 distinct monomials through level 3",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 315,
+  "quote": "The computation (3.2~hours on a 32-core machine) yields",
+  "claim_id": "NEW",
+  "value": "exact elimination over Q(m1,m2,m3) took 3.2 hours on 32-core machine",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 316,
+  "quote": "$\\rank M = 116$, with cumulative ranks $[3,6,17,116]$ at levels",
+  "claim_id": "A1",
+  "value": "rank M = 116, cumulative [3,6,17,116]",
+  "setting": "plane",
+  "strength": "exact"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 324,
+  "quote": "However, five explicit evaluations at",
+  "claim_id": "C2",
+  "value": "five explicit mass evaluations (1,1,1),(1,2,3),(1,1,5/2),(1,1,1/100),(1,1,1/10000)",
+  "setting": "plane",
+  "strength": "exact"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 341,
+  "quote": "confirms that the 40~dependencies among the 156~candidates are",
+  "claim_id": "A4",
+  "value": "40 dependencies among the 156 candidates are structural",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 345,
+  "quote": "We verified the theorem computationally at five specific mass",
+  "claim_id": "C2",
+  "value": "verified at five specific mass configurations exact rank over Q",
+  "setting": "plane",
+  "strength": "exact"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 354,
+  "quote": "Equal masses ($S_3$) & $(1,1,1)$ & $1/3$ & $3,6,17,116$",
+  "claim_id": "C2",
+  "value": "(1,1,1) gives 3,6,17,116",
+  "setting": "plane",
+  "strength": "exact"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 355,
+  "quote": "Generic unequal & $(1,2,3)$ & $11/36$ & $3,6,17,116$",
+  "claim_id": "C2",
+  "value": "(1,2,3) gives 3,6,17,116",
+  "setting": "plane",
+  "strength": "exact"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 356,
+  "quote": "Tsygvintsev case~2 ($\\mathbb{Z}_2$) & $(1,1,5/2)$ & $8/27$",
+  "claim_id": "C8",
+  "value": "Tsygvintsev case 2, masses (1,1,5/2), mu=8/27",
+  "setting": "plane",
+  "strength": "exact"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 357,
+  "quote": "Moderate ratio (100:1) & $(1,1,1/100)$ & -- & $3,6,17,116$",
+  "claim_id": "C2",
+  "value": "(1,1,1/100) gives 3,6,17,116",
+  "setting": "plane",
+  "strength": "exact"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 358,
+  "quote": "Extreme ratio (10000:1) & $(1,1,1/10000)$ & -- & $3,6,17,116$",
+  "claim_id": "C2",
+  "value": "(1,1,1/10000) gives 3,6,17,116",
+  "setting": "plane",
+  "strength": "exact"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 360,
+  "quote": "Symbolic masses & $(m_1,m_2,m_3)$ & -- & $3,6,17,116$",
+  "claim_id": "C1",
+  "value": "symbolic masses exact over Q(m1,m2,m3) gives 3,6,17,116",
+  "setting": "plane",
+  "strength": "proved"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 365,
+  "quote": "$\\Q(m_1,m_2,m_3)$, proving the result for \\emph{generic} masses:",
+  "claim_id": "C1",
+  "value": "proves result for generic masses",
+  "setting": "plane",
+  "strength": "proved"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 368,
+  "quote": "at 25+ mass ratios from $10^{-3}$ to $10^6$).}",
+  "claim_id": "C2",
+  "value": "confirmed at 25+ mass ratios from 1e-3 to 1e6",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 372,
+  "quote": "The Tsygvintsev parameter $\\mu = \\sum_{i<j} m_i m_j / (\\sum_k m_k)^2$",
+  "claim_id": "C8",
+  "value": "Tsygvintsev parameter mu definition",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 375,
+  "quote": "values $\\mu = 1/3$, $8/27$, and $2/9$ are the only cases where",
+  "claim_id": "C8",
+  "value": "mu=1/3, 8/27, 2/9 are the only cases where first-order MR obstruction vanishes",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 378,
+  "quote": "confirms that the dimension sequence is an \\emph{algebraic invariant}",
+  "claim_id": "C2",
+  "value": "sequence is algebraic invariant of 1/r potential, independent of masses and coupling",
+  "setting": "plane",
+  "strength": "exact"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 379,
+  "quote": "of the $1/r$ potential type, independent of masses and",
+  "claim_id": "C2",
+  "value": "independent of masses and coupling constants",
+  "setting": "plane",
+  "strength": "exact"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 390,
+  "quote": "have a natural physical interpretation as \\emph{tidal competition",
+  "claim_id": "H5",
+  "value": "level-1 generators interpreted as tidal competition operators",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 419,
+  "quote": "The super-exponential growth of $\\cA$ is \\emph{consistent with}",
+  "claim_id": "A15",
+  "value": "super-exponential growth consistent with non-integrability",
+  "setting": "unstated",
+  "strength": "hedged"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 423,
+  "quote": "Liouville-integrable~\\cite{moser-1975}, produces the",
+  "claim_id": "B1",
+  "value": "Calogero-Moser gives identical sequence",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 424,
+  "quote": "\\emph{identical} dimension sequence $3, 6, 17, 116$.  The",
+  "claim_id": "B1",
+  "value": "identical 3,6,17,116",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 426,
+  "quote": "by itself distinguish integrable from non-integrable systems.",
+  "claim_id": "H4",
+  "value": "growth rate does not distinguish integrable from non-integrable systems",
+  "setting": "unstated",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 431,
+  "quote": "narrow exceptional-exponent set $\\{r^1, r^2, r^3\\}$ rather than",
+  "claim_id": "B11",
+  "value": "determined by exceptional set {r^1,r^2,r^3}",
+  "setting": "unstated",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 432,
+  "quote": "by a singular-versus-regular dichotomy",
+  "claim_id": "B12",
+  "value": "not a singular-versus-regular dichotomy",
+  "setting": "unstated",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 436,
+  "quote": "discriminate integrability remains an open question.",
+  "claim_id": "H4",
+  "value": "whether finer data discriminate integrability is open",
+  "setting": "unstated",
+  "strength": "hedged"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 445,
+  "quote": "The growth rate of our Poisson algebra generators may be related",
+  "claim_id": "NEW",
+  "value": "growth may be related to growth of Combot obstruction space dimensions",
+  "setting": "unstated",
+  "strength": "hedged"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 460,
+  "quote": "$V_{ij} = r_{ij}^2$ (harmonic) & integrable & 3 & 6 & 13 & 15",
+  "claim_id": "B6",
+  "value": "harmonic r^2: 3,6,13,15, finite d(4)=15",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 461,
+  "quote": "$V_{ij} = -1/r_{ij}$ (Newton) & non-integrable & 3 & 6 & 17 & 116",
+  "claim_id": "A1",
+  "value": "Newton 3,6,17,116 growing",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 462,
+  "quote": "$V_{ij} = -1/r_{ij}^2$ (Calogero--Moser) & 1D integrable & 3 & 6 & 17 & 116",
+  "claim_id": "B1",
+  "value": "1/r^2: 3,6,17,116 growing",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 468,
+  "quote": "its Poisson algebra stabilises at dimension~15 with \\emph{zero}",
+  "claim_id": "B6",
+  "value": "harmonic algebra stabilises at 15 with zero new generators at level 4",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 471,
+  "quote": "finiteness is attributable to an enhanced dynamical symmetry",
+  "claim_id": "B7",
+  "value": "finiteness attributed to enhanced dynamical symmetry, Fradkin tensor / SU(d)",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 476,
+  "quote": "The Calogero--Moser ($1/r^2$) potential gives the \\emph{identical}",
+  "claim_id": "B1",
+  "value": "CM gives identical sequence to Newton",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 477,
+  "quote": "sequence $3, 6, 17, 116$ as Newton.  This identity is",
+  "claim_id": "B1",
+  "value": "3,6,17,116 as Newton",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 484,
+  "quote": "(Newton and Calogero--Moser both lie outside the exceptional",
+  "claim_id": "B11",
+  "value": "Newton and CM lie outside exceptional set {r^1,r^2,r^3}",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 491,
+  "quote": "no closure at any computed level, super-exponential growth",
+  "claim_id": "A13",
+  "value": "no closure at any computed level, conjectured infinite-dimensional",
+  "setting": "unstated",
+  "strength": "hedged"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 493,
+  "quote": "with \\emph{identical} dimension sequences regardless of the",
+  "claim_id": "B1",
+  "value": "identical dimension sequences regardless of the power of the singularity",
+  "setting": "unstated",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 495,
+  "quote": "\\item \\textbf{The harmonic potential} ($r^2$): finite-dimensional",
+  "claim_id": "B6",
+  "value": "harmonic r^2 finite-dimensional, growth terminates",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 496,
+  "quote": "algebra, growth terminates, attributable to its enhanced",
+  "claim_id": "B7",
+  "value": "attributable to enhanced dynamical symmetry",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 498,
+  "quote": "polynomial potentials are not finite-dimensional in general.",
+  "claim_id": "NEW",
+  "value": "polynomial potentials are not finite-dimensional in general",
+  "setting": "unstated",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 502,
+  "quote": "the sequence $3, 6, 17, 116$ depends only on the number of",
+  "claim_id": "C3",
+  "value": "sequence 3,6,17,116 depends only on number of bodies",
+  "setting": "several",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 503,
+  "quote": "bodies: it is unchanged by the spatial dimension, the power of",
+  "claim_id": "C3",
+  "value": "unchanged by spatial dimension and power of singularity",
+  "setting": "several",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 504,
+  "quote": "the singularity, the coupling constants, and the",
+  "claim_id": "C2",
+  "value": "unchanged by coupling constants",
+  "setting": "unstated",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 505,
+  "quote": "singular-versus-regular divide, departing only for the",
+  "claim_id": "B12",
+  "value": "unchanged by singular-versus-regular divide",
+  "setting": "unstated",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 507,
+  "quote": "$r^2$, $r^3$.  Whether this structural invariant can be refined to",
+  "claim_id": "B11",
+  "value": "departs only at exceptional exponents r^1,r^2,r^3",
+  "setting": "unstated",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 514,
+  "quote": "The sequence $3, 6, 17, 116$ (and the new-per-level sequence",
+  "claim_id": "A17",
+  "value": "3,6,17,116 not in OEIS",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 515,
+  "quote": "$3, 3, 11, 99$) do not appear in the On-Line Encyclopedia of",
+  "claim_id": "A17",
+  "value": "3,3,11,99 not in OEIS",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 521,
+  "quote": "Based on the four exactly computed values $d(0)$ through $d(3)$",
+  "claim_id": "A1",
+  "value": "four exactly computed values d(0)..d(3)",
+  "setting": "plane",
+  "strength": "exact"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 522,
+  "quote": "and the lower bound $d(4) \\ge 5{,}604$ (200{,}000 samples, not",
+  "claim_id": "A8",
+  "value": "d(4)>=5604 (200,000 samples, not definitive)",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 524,
+  "quote": "consistent with $\\log d(n) = \\Theta(n^2)$, which would",
+  "claim_id": "A15",
+  "value": "growth consistent with log d(n) = Theta(n^2)",
+  "setting": "unstated",
+  "strength": "hedged"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 525,
+  "quote": "correspond to $\\GKdim(\\cA) = +\\infty$.  Confirming this",
+  "claim_id": "A14",
+  "value": "would correspond to GKdim = +infinity",
+  "setting": "unstated",
+  "strength": "hedged"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 536,
+  "quote": "or sparse linear algebra, it may be possible to compute $d(4)$",
+  "claim_id": "A8",
+  "value": "d(4) may be computable exactly with better methods",
+  "setting": "plane",
+  "strength": "hedged"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 537,
+  "quote": "exactly and extend to level~5.",
+  "claim_id": "A9",
+  "value": "extend to level 5 possible",
+  "setting": "plane",
+  "strength": "hedged"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 541,
+  "quote": "Logarithmic potentials ($V \\propto \\log r$) and Yukawa",
+  "claim_id": "B2",
+  "value": "logarithmic potential tested, yields 3,6,17,116",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 542,
+  "quote": "potentials ($V \\propto e^{-\\alpha r}/r$) have since been",
+  "claim_id": "B3",
+  "value": "Yukawa tested, yields 3,6,17,116",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 543,
+  "quote": "tested and also yield the universal sequence",
+  "claim_id": "B2",
+  "value": "log and Yukawa yield the universal sequence",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 554,
+  "quote": "spatial dimension ($d = 1, 2, 3$), so the growth rate is",
+  "claim_id": "C3",
+  "value": "verified independent of spatial dimension d=1,2,3",
+  "setting": "3D",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 553,
+  "quote": "sequence has since been verified to be independent of the",
+  "claim_id": "A3",
+  "value": "sequence verified in d=3",
+  "setting": "3D",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 558,
+  "quote": "Theorem~\\ref{thm:mass-inv} provides a proof sketch based on",
+  "claim_id": "C1",
+  "value": "mass invariance only a proof sketch",
+  "setting": "plane",
+  "strength": "hedged"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 562,
+  "quote": "\\emph{no} proper algebraic subvariety of mass space admits",
+  "claim_id": "C1",
+  "value": "full proof needs no proper subvariety admits extra dependencies",
+  "setting": "plane",
+  "strength": "hedged"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 574,
+  "quote": "where the local rank drops below the generic value may contain",
+  "claim_id": "G7",
+  "value": "local rank drops may contain approximate conservation laws",
+  "setting": "plane",
+  "strength": "hedged"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 575,
+  "quote": "approximate local conservation laws and near-integrable dynamics.",
+  "claim_id": "H4",
+  "value": "near-integrable dynamics in rank-drop regions",
+  "setting": "plane",
+  "strength": "hedged"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 577,
+  "quote": "Preliminary computations (Figure~\\ref{fig:atlas}) map the SVD",
+  "claim_id": "G6",
+  "value": "atlas of SVD gap ratio over shape sphere at level 3",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 580,
+  "quote": "problem: rank drops occur at the Lagrange equilateral point,",
+  "claim_id": "G5",
+  "value": "rank drops at Lagrange point, Euler configurations",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 581,
+  "quote": "the Euler collinear configurations, and along the three",
+  "claim_id": "G6",
+  "value": "rank drops along three isosceles curves",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 585,
+  "quote": "encoding stability boundaries from purely algebraic data.",
+  "claim_id": "G7",
+  "value": "local landscape encodes stability boundaries from algebraic data",
+  "setting": "plane",
+  "strength": "hedged"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 593,
+  "quote": "overlaid.  Rank drops at the Lagrange equilateral and Euler",
+  "claim_id": "G5",
+  "value": "rank drops at Lagrange and Euler configurations",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": "figure caption"
+ },
+ {
+  "file": "papers/preprint.tex",
+  "line": 594,
+  "quote": "collinear configurations indicate local algebraic",
+  "claim_id": "G5",
+  "value": "collinear configurations indicate local algebraic constraints",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 56,
+  "quote": "$d(0)=3$, $d(1)=6$, $d(2)=17$, $d(3)=116$,",
+  "claim_id": "A1",
+  "value": "3,6,17,116",
+  "setting": "plane",
+  "strength": "proved"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 57,
+  "quote": "with 156 candidate generators at level~3 of which 116",
+  "claim_id": "A4",
+  "value": "156 candidates at level 3, 116 independent",
+  "setting": "plane",
+  "strength": "proved",
+  "note": "says 156 at level 3 (elsewhere 156 is total through level 3)"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 60,
+  "quote": "spectrum at each configuration exhibits a four-tier",
+  "claim_id": "G1",
+  "value": "four-tier staircase 52+44+16+4=116",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 65,
+  "quote": "with inter-tier gaps spanning factors of $10^{2}$--$10^{4}$",
+  "claim_id": "G1",
+  "value": "inter-tier gaps 10^2-10^4",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 66,
+  "quote": "We prove that the tier sizes are determined",
+  "claim_id": "G2",
+  "value": "tier sizes determined by S3 isotypic decomposition",
+  "setting": "plane",
+  "strength": "proved"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 68,
+  "quote": "the 156 generators carry exactly 24~copies of the",
+  "claim_id": "G2",
+  "value": "156 generators carry 24 A, 28 A', 52 E",
+  "setting": "plane",
+  "strength": "proved"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 71,
+  "quote": "representation~$E$, and the number $n_E = 52$ equals",
+  "claim_id": "G1",
+  "value": "n_E = 52 equals first tier size exactly",
+  "setting": "plane",
+  "strength": "proved"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 73,
+  "quote": "of $\\SG$ predict the multiplicities at every bracket level.",
+  "claim_id": "G2",
+  "value": "Clebsch-Gordan rules predict multiplicities at every level",
+  "setting": "plane",
+  "strength": "proved"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 78,
+  "quote": "integer-quantized scaling exponents",
+  "claim_id": "G4",
+  "value": "integer-quantized scaling exponents",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 79,
+  "quote": "$\\alpha = 0, 1, 2, 3$ for tiers 1--4 respectively,",
+  "claim_id": "G4",
+  "value": "alpha = 0,1,2,3 for tiers 1-4",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 84,
+  "quote": "$\\sim\\!\\varepsilon^2$, from $5.5\\times$ at",
+  "claim_id": "A10",
+  "value": "gap grows ~eps^2 from 5.5x at 1e-4",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 85,
+  "quote": "$\\varepsilon=10^{-4}$ to $67{,}472\\times$ at",
+  "claim_id": "A10",
+  "value": "to 67,472x at eps=2e-3",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 88,
+  "quote": "The 40 null directions in the SV spectrum are not",
+  "claim_id": "G3",
+  "value": "40 null directions are syzygies not Dirac constraints",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 91,
+  "quote": "null space decomposes into 8~universal identities",
+  "claim_id": "G3",
+  "value": "null space = 8 universal identities + 32 soft syzygies",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 93,
+  "quote": "which break at the collinear submanifold (raising the",
+  "claim_id": "NEW",
+  "value": "8 of 32 soft syzygies break at collinear submanifold, rank 116 to 124",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 94,
+  "quote": "rank from 116 to~124), with an atlas-wide maximum of 125",
+  "claim_id": "NEW",
+  "value": "atlas-wide max rank 125 (9 awake) at a single grid cell",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 97,
+  "quote": "potential-independent: the $1/r$ and $1/r^2$ systems",
+  "claim_id": "B1",
+  "value": "all results potential-independent; 1/r and 1/r^2 share tiers, exponents, null counts",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 98,
+  "quote": "share the same tier sizes, scaling exponents, and null",
+  "claim_id": "G1",
+  "value": "same tier sizes, scaling exponents, null counts for 1/r and 1/r^2",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 115,
+  "quote": "grows super-exponentially, consistent with conjectured",
+  "claim_id": "A15",
+  "value": "grows super-exponentially, consistent with conjectured infinite GK dimension",
+  "setting": "plane",
+  "strength": "hedged"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 116,
+  "quote": "infinite Gelfand--Kirillov dimension.  The sequence is invariant",
+  "claim_id": "A14",
+  "value": "infinite GK dimension",
+  "setting": "plane",
+  "strength": "conjecture"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 117,
+  "quote": "under changes of mass ratios and identical for the",
+  "claim_id": "C2",
+  "value": "sequence invariant under mass ratios",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 118,
+  "quote": "Newtonian ($1/r$) and Calogero--Moser ($1/r^2$) potentials,",
+  "claim_id": "B1",
+  "value": "identical for Newtonian and Calogero-Moser",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 120,
+  "quote": "exceptional-exponent classification.",
+  "claim_id": "B11",
+  "value": "algebraic invariant of exceptional-exponent classification",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 129,
+  "quote": "$52 + 44 + 16 + 4 = 116$, visible as shelves in the",
+  "claim_id": "G1",
+  "value": "52+44+16+4=116 shelves",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 130,
+  "quote": "singular value spectrum separated by gaps of",
+  "claim_id": "G1",
+  "value": "gaps of 10^2-10^4",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 132,
+  "quote": "\\item An \\textbf{$\\SG$ isotypic decomposition} that",
+  "claim_id": "G2",
+  "value": "S3 isotypic decomposition explains tier sizes exactly",
+  "setting": "plane",
+  "strength": "proved"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 136,
+  "quote": "correspond to orders $0,1,2,3$ of the local Taylor",
+  "claim_id": "G4",
+  "value": "tiers correspond to Taylor orders 0,1,2,3, integer-quantized exponents",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 142,
+  "quote": "the SV spectrum: they are syzygies among iterated Poisson",
+  "claim_id": "G3",
+  "value": "40 null directions are syzygies not Dirac constraints",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 145,
+  "quote": "universal across singular potentials and configurations.",
+  "claim_id": "B12",
+  "value": "all structures universal across singular potentials",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 184,
+  "quote": "2 & $\\pb{\\cA_1}{\\cA_0} + \\Lambda^2\\cA_1$ & 12 & 11 \\\\",
+  "claim_id": "A4",
+  "value": "level 2: 12 candidates, 11 new",
+  "setting": "plane",
+  "strength": "exact"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 186,
+  "quote": "+ \\Lambda^2\\cA_2$ & 138 & 99 \\\\",
+  "claim_id": "A4",
+  "value": "level 3: 138 candidates, 99 new",
+  "setting": "plane",
+  "strength": "exact"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 188,
+  "quote": "\\multicolumn{2}{c}{Total} & 156 & 116 \\\\",
+  "claim_id": "A4",
+  "value": "total 156 candidates, 116",
+  "setting": "plane",
+  "strength": "exact"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 192,
+  "quote": "Of the 156 candidate generators, 116 are linearly",
+  "claim_id": "A4",
+  "value": "of 156 candidates, 116 linearly independent",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 193,
+  "quote": "independent at generic phase-space points and 40 satisfy",
+  "claim_id": "G3",
+  "value": "40 satisfy algebraic relations",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 214,
+  "quote": "departure from collinear alignment.  A $100 \\times 100$",
+  "claim_id": "I2",
+  "value": "100x100 grid",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 216,
+  "quote": "177^\\circ]$ provides 10{,}000 configurations, each",
+  "claim_id": "I2",
+  "value": "10,000 configurations, five sampling radii",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 236,
+  "quote": "For both the $1/r$ and $1/r^2$ potentials, at every",
+  "claim_id": "B1",
+  "value": "tier structure holds for both 1/r and 1/r^2 at phi>10 deg",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 245,
+  "quote": "1 & $0$--$51$ & 52 & $1$ to $10^{-1}$ \\\\",
+  "claim_id": "G1",
+  "value": "tier 1: indices 0-51, size 52, sigma ratio 1 to 1e-1",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 246,
+  "quote": "2 & $52$--$95$ & 44 & $10^{-3}$ to $10^{-4}$ \\\\",
+  "claim_id": "G1",
+  "value": "tier 2: 52-95, size 44, 1e-3 to 1e-4",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 247,
+  "quote": "3 & $96$--$111$ & 16 & $10^{-7}$ to $10^{-8}$ \\\\",
+  "claim_id": "G1",
+  "value": "tier 3: 96-111, size 16, 1e-7 to 1e-8",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 248,
+  "quote": "4 & $112$--$115$ & 4 & $10^{-11}$ to $10^{-13}$ \\\\",
+  "claim_id": "G1",
+  "value": "tier 4: 112-115, size 4, 1e-11 to 1e-13",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 250,
+  "quote": "Noise & $116$--$155$ & 40 & $< 10^{-15}$ \\\\",
+  "claim_id": "G3",
+  "value": "noise indices 116-155, size 40, below 1e-15",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 254,
+  "quote": "The inter-tier gaps span $10^{2}$--$10^{4}$ in the SV",
+  "claim_id": "G1",
+  "value": "inter-tier gaps span 10^2-10^4",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 260,
+  "quote": "first three boundaries (positions 52, 96, 112) are",
+  "claim_id": "G1",
+  "value": "first three boundaries 52,96,112 stable",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 261,
+  "quote": "remarkably stable: they agree between $1/r$ and $1/r^2$",
+  "claim_id": "B1",
+  "value": "boundaries agree between 1/r and 1/r^2 at every tested configuration",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": "contradicted by table at Lagrange (96 vs 94)"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 271,
+  "quote": "Lagrange ($\\mu{=}1, \\phi{=}60^\\circ$)",
+  "claim_id": "G5",
+  "value": "Lagrange point tier positions 52,96,110,115 (1/r)",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 272,
+  "quote": "& $1/r$   & 52, 96, 110, 115 & 52, 44, 14, 5 \\\\",
+  "claim_id": "G5",
+  "value": "1/r at Lagrange: 52,96,110,115; sizes 52,44,14,5",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 273,
+  "quote": "& $1/r^2$ & 52, 94, 110, 115 & 52, 42, 16, 5 \\\\",
+  "claim_id": "B1",
+  "value": "1/r^2 at Lagrange: 52,94,110,115; sizes 52,42,16,5",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": "differs from 1/r"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 275,
+  "quote": "& $1/r$   & 52, 96, 112, 115 & 52, 44, 16, 3 \\\\",
+  "claim_id": "G6",
+  "value": "isosceles phi=90 1/r: 52,96,112,115; 52,44,16,3",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 276,
+  "quote": "& $1/r^2$ & 52, 96, 112, 114 & 52, 44, 16, 2 \\\\",
+  "claim_id": "B1",
+  "value": "isosceles 1/r^2: 52,96,112,114; 52,44,16,2",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": "differs from 1/r"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 278,
+  "quote": "& $1/r$   & 52, 96, 112, 116 & 52, 44, 16, 4 \\\\",
+  "claim_id": "G1",
+  "value": "large-mu Lagrange 1/r: 52,96,112,116",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 280,
+  "quote": "Collinear ($\\phi \\approx 0^\\circ$)",
+  "claim_id": "G6",
+  "value": "collinear phi~0: 151 significant for both potentials",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 287,
+  "quote": "$52 + 44 + 16 + 4$ emerges cleanly at large-$\\mu$",
+  "claim_id": "G1",
+  "value": "ideal 52+44+16+4 emerges at large-mu Lagrange",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 290,
+  "quote": "is anomalous: all 151 candidate generators become",
+  "claim_id": "NEW",
+  "value": "at collinear configuration all 151 candidate generators become significant",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": "compare 'rank 124/125 at collinear' in abstract"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 297,
+  "quote": "Across the full $100 \\times 100$ atlas (10{,}000 grid",
+  "claim_id": "I2",
+  "value": "100x100 atlas, 10,000 grid points",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 298,
+  "quote": "points, both potentials, 48{,}318 total tier detections),",
+  "claim_id": "I2",
+  "value": "48,318 total tier detections",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 299,
+  "quote": "the preferred tier positions cluster sharply at indices",
+  "claim_id": "NEW",
+  "value": "preferred tier positions cluster at 52, 96, 116, 129",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 301,
+  "quote": "against a uniform distribution gives $D = 0.667$,",
+  "claim_id": "NEW",
+  "value": "KS test D=0.667, p<1e-4",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 305,
+  "quote": "(one minus normalised entropy) $c = 0.254$.  In",
+  "claim_id": "NEW",
+  "value": "concentration index c=0.254",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 308,
+  "quote": "$c \\approx 0.18$.  The observed quantization of tier",
+  "claim_id": "NEW",
+  "value": "Monte Carlo max concentration about 0.18",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 309,
+  "quote": "sizes is statistically extreme ($p < 10^{-4}$).",
+  "claim_id": "NEW",
+  "value": "tier-size quantization statistically extreme p<1e-4",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 320,
+  "quote": "116 & 13{,}758 & 28.5\\% \\\\",
+  "claim_id": "NEW",
+  "value": "size 116 occurs 13,758 times (28.5%)",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 343,
+  "quote": "of the Hamiltonian; for unequal masses it is a symmetry",
+  "claim_id": "NEW",
+  "value": "for unequal masses S3 is a symmetry of the algebraic structure",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 379,
+  "quote": "decomposes as $A \\oplus E$.  At level~1, the three tidal",
+  "claim_id": "G2",
+  "value": "level-1 tidal operators form A+E",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 389,
+  "quote": "24\\,A \\;\\oplus\\; 28\\,A' \\;\\oplus\\; 52\\,E",
+  "claim_id": "G2",
+  "value": "24 A + 28 A' + 52 E",
+  "setting": "plane",
+  "strength": "proved"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 390,
+  "quote": "(\\text{total dimension } 24 + 28 + 104 = 156).",
+  "claim_id": "G2",
+  "value": "total dimension 24+28+104=156",
+  "setting": "plane",
+  "strength": "proved"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 401,
+  "quote": "2 & 2 & 2 & 4 & 12 & 66.7\\% \\\\",
+  "claim_id": "G2",
+  "value": "level 2: 2A,2A',4E, dim 12",
+  "setting": "plane",
+  "strength": "proved"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 402,
+  "quote": "3 & 20 & 26 & 46 & 138 & 66.7\\% \\\\",
+  "claim_id": "G2",
+  "value": "level 3: 20A,26A',46E, dim 138",
+  "setting": "plane",
+  "strength": "proved"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 404,
+  "quote": "Total & 24 & 28 & 52 & 156 & 66.7\\% \\\\",
+  "claim_id": "G2",
+  "value": "totals 24,28,52,156",
+  "setting": "plane",
+  "strength": "proved"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 408,
+  "quote": "The $E$-fraction is exactly $2/3$ at every bracket level.",
+  "claim_id": "G2",
+  "value": "E-fraction exactly 2/3 at every level",
+  "setting": "plane",
+  "strength": "proved"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 440,
+  "quote": "$\\Lambda^2(\\cA_2) = 8A + 14A' + 22E$ (dim~66),",
+  "claim_id": "G2",
+  "value": "Lambda^2(A_2)=8A+14A'+22E",
+  "setting": "plane",
+  "strength": "exact"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 441,
+  "quote": "total $20A + 26A' + 46E = 138$.",
+  "claim_id": "G2",
+  "value": "level 3 total 20A+26A'+46E=138",
+  "setting": "plane",
+  "strength": "exact"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 454,
+  "quote": "|\\text{Tier 1}| = n_E = 52.",
+  "claim_id": "G1",
+  "value": "|Tier 1| = n_E = 52",
+  "setting": "plane",
+  "strength": "proved"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 458,
+  "quote": "This identity is exact, not approximate.  The 52",
+  "claim_id": "G1",
+  "value": "identity exact: tier 1 size equals number of E copies",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 469,
+  "quote": "($\\mu = 0.992$, $\\phi = 60.2^\\circ$), the $\\SG$ symmetry",
+  "claim_id": "G5",
+  "value": "near-Lagrange mu=0.992, phi=60.2 deg: S3 approx restored, doublets detected",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 484,
+  "quote": "The high doublet count in Tier~1 confirms the",
+  "claim_id": "G2",
+  "value": "high doublet count in Tier 1 confirms E-doublet origin",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 506,
+  "quote": "44 of the 52 doublets.  The 8 missing partners have",
+  "claim_id": "G2",
+  "value": "tier 2 = partner components of 44 of 52 doublets; 8 displaced",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 513,
+  "quote": "$52 - 20 = 32$ generators from $A$/$A'$ irreps and",
+  "claim_id": "G3",
+  "value": "noise space = 32 A/A' generators + 8 displaced E partners",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 519,
+  "quote": "The decomposition $n_A + n_{A'} = 52 = n_E$ is not a",
+  "claim_id": "G2",
+  "value": "n_A + n_A' = 52 = n_E not coincidence",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 561,
+  "quote": "$\\alpha = \\alpha_k$ that are integer-quantized:",
+  "claim_id": "G4",
+  "value": "integer-quantized scaling exponents at Lagrange",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 568,
+  "quote": "Tier 1 & 52 & $-0.007 \\pm 0.014$ & 0",
+  "claim_id": "G4",
+  "value": "tier 1 alpha = -0.007 +- 0.014",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 570,
+  "quote": "Tier 2 & 44 & $\\phantom{-}1.002 \\pm 0.025$ & 1",
+  "claim_id": "G4",
+  "value": "tier 2 alpha = 1.002 +- 0.025",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 572,
+  "quote": "Tier 3 & 16 & $\\phantom{-}2.005 \\pm 0.165$ & 2",
+  "claim_id": "G4",
+  "value": "tier 3 alpha = 2.005 +- 0.165",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 574,
+  "quote": "Tier 4 & 4 & $\\phantom{-}2.824 \\pm 0.210$ & 3",
+  "claim_id": "G4",
+  "value": "tier 4 alpha = 2.824 +- 0.210, nearest integer 3",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 576,
+  "quote": "Noise  & 40 & flat at $\\sim\\!10^{-15}$",
+  "claim_id": "G3",
+  "value": "noise flat at 1e-15",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 581,
+  "quote": "The noise floor shows no $\\varepsilon$-dependence because",
+  "claim_id": "G3",
+  "value": "noise combinations are exactly zero",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 593,
+  "quote": "(the 116 significant directions), $R^2 > 0.99$ in all",
+  "claim_id": "NEW",
+  "value": "R^2>0.99 for all 116 significant directions",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 597,
+  "quote": "For the noise floor ($k \\ge 116$), the singular values",
+  "claim_id": "G3",
+  "value": "noise directions identically zero",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 619,
+  "quote": "The successive quotients have dimensions $52, 44, 16, 4$,",
+  "claim_id": "G1",
+  "value": "jet quotients 52,44,16,4 match tier sizes",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 629,
+  "quote": "The gap ratio at the rank boundary (SV index~116) grows",
+  "claim_id": "A10",
+  "value": "gap ratio sigma115/sigma116 grows with eps",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 641,
+  "quote": "$2 \\times 10^{-3}$ & $67{,}472$ \\\\",
+  "claim_id": "A10",
+  "value": "67,472 at eps 2e-3",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 646,
+  "quote": "The growth is approximately $\\propto \\varepsilon^2$,",
+  "claim_id": "A10",
+  "value": "gap growth ~eps^2",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 649,
+  "quote": "At $\\varepsilon \\ge 10^{-3}$ the rank determination is",
+  "claim_id": "A10",
+  "value": "rank definitive for eps>=1e-3, gap>1e3",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 658,
+  "quote": "$52, 96, 112, 116$ and depends on the \\emph{local}",
+  "claim_id": "G1",
+  "value": "jet filtration dimensions 52,96,112,116",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 661,
+  "quote": "Levels~0 and~1 (6~generators total) contribute only to",
+  "claim_id": "NEW",
+  "value": "levels 0 and 1 (6 generators) contribute only to tier 1",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 664,
+  "quote": "(11~new) appear in Tiers~1 and~2.  Level~3 generators",
+  "claim_id": "NEW",
+  "value": "level-2 new generators appear in tiers 1 and 2",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 665,
+  "quote": "(99~new) populate all four tiers.  The jet filtration thus",
+  "claim_id": "A4",
+  "value": "level 3: 99 new populate all four tiers",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 674,
+  "quote": "The 40 directions in the SV spectrum below the rank-116",
+  "claim_id": "G3",
+  "value": "40 directions below rank-116 cliff",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 685,
+  "quote": "All 156 candidate generators of $\\cA_3$ are individually",
+  "claim_id": "G3",
+  "value": "all 156 generators individually nonzero",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 690,
+  "quote": "RMS value of each generator exceeds $10^{-14}$.",
+  "claim_id": "G3",
+  "value": "RMS of each generator exceeds 1e-14",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 703,
+  "quote": "The 40 null directions in the SVD are therefore",
+  "claim_id": "G3",
+  "value": "40 null directions are syzygies",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 724,
+  "quote": "\\underbrace{8\\text{ deep syzygies}}_{\\text{universal",
+  "claim_id": "G3",
+  "value": "8 deep syzygies, universal identities",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 726,
+  "quote": "\\underbrace{32\\text{ soft syzygies}}_{\\text{Jacobi",
+  "claim_id": "G3",
+  "value": "32 soft syzygies, Jacobi consequences",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 730,
+  "quote": "\\item The 8 deep syzygies (SV indices 148--155) satisfy",
+  "claim_id": "G3",
+  "value": "8 deep syzygies SV indices 148-155",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 731,
+  "quote": "$\\sigma < 2.3 \\times 10^{-14}$ across all",
+  "claim_id": "A10",
+  "value": "sigma < 2.3e-14 across all configs",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 732,
+  "quote": "10{,}000 configurations and all 5 sampling radii.",
+  "claim_id": "I2",
+  "value": "10,000 configurations and 5 sampling radii",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 736,
+  "quote": "\\item The 32 soft syzygies (SV indices 116--147) hold",
+  "claim_id": "G3",
+  "value": "32 soft syzygies indices 116-147",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 738,
+  "quote": "collinear submanifold ($\\phi \\approx 6^\\circ$): 8 of",
+  "claim_id": "NEW",
+  "value": "8 soft syzygies wake near collinear phi~6 deg, rank 116 to 124",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 740,
+  "quote": "from 116 to~124.  The atlas-wide maximum reaches",
+  "claim_id": "NEW",
+  "value": "atlas-wide maximum rank 125 at mu=1.020, phi=5.7",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 747,
+  "quote": "The soft syzygies are consequences of the Jacobi",
+  "claim_id": "G3",
+  "value": "soft syzygies are consequences of Jacobi identity",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 761,
+  "quote": "\\textbf{Level concentration.}  96.4\\% of the",
+  "claim_id": "NEW",
+  "value": "96.4% of null-space weight in level-3 generators",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 767,
+  "quote": "\\textbf{Cross-level mixing.}  30--39 of the",
+  "claim_id": "NEW",
+  "value": "30-39 of 40 null vectors mix bracket levels",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 773,
+  "quote": "\\textbf{Potential independence.}  Both $1/r$ and",
+  "claim_id": "B1",
+  "value": "1/r and 1/r^2 both give exactly 40 null directions",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 774,
+  "quote": "$1/r^2$ give exactly 40 null directions at every",
+  "claim_id": "G3",
+  "value": "exactly 40 null directions at every configuration",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 801,
+  "quote": "The modal rank is 116 at all thresholds $\\ge 10^{-10}$.",
+  "claim_id": "A10",
+  "value": "modal rank 116 at thresholds >= 1e-10",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 809,
+  "quote": "$10^{-10}$ & 114 & 116 & 125 \\\\",
+  "claim_id": "NEW",
+  "value": "threshold 1e-10: min 114, modal 116, max 125",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 811,
+  "quote": "$10^{-13}$ & 116 & 116 & 148 \\\\",
+  "claim_id": "NEW",
+  "value": "threshold 1e-13: min 116, modal 116, max 148",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 815,
+  "quote": "Configurations with rank $> 116$ cluster near the",
+  "claim_id": "NEW",
+  "value": "rank>116 configurations cluster near collinear submanifold",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 827,
+  "quote": "The tier sizes 52, 44, 16, 4 do not correspond to any",
+  "claim_id": "NEW",
+  "value": "tier sizes do not match any known quantization scheme",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 833,
+  "quote": "mean matching error 0.153, Monte Carlo $p = 0.77$",
+  "claim_id": "NEW",
+  "value": "LQG area spectrum matching error 0.153, p=0.77",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 836,
+  "quote": "areas): mean matching error 0.093,",
+  "claim_id": "NEW",
+  "value": "Bekenstein matching error 0.093, p=0.18",
+  "setting": "plane",
+  "strength": "numerical"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 842,
+  "quote": "The quantization is intrinsic: it arises from the",
+  "claim_id": "NEW",
+  "value": "tier quantization is intrinsic, from S3 isotypic decomposition",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 848,
+  "quote": "The $E$-type generators are dynamically dominant because",
+  "claim_id": "H5",
+  "value": "E-type generators dynamically dominant because they sense relative geometry",
+  "setting": "plane",
+  "strength": "flat"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 869,
+  "quote": "$d(4) \\ge 5{,}604$ (200{,}000 samples, not definitive)",
+  "claim_id": "A8",
+  "value": "d(4)>=5604 (200,000 samples, not definitive)",
+  "setting": "plane",
+  "strength": "hedged"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 876,
+  "quote": "dimension sequence $[6, 14, 62]$ (through level~2)",
+  "claim_id": "D4",
+  "value": "four-body sequence [6,14,62] through level 2",
+  "setting": "several",
+  "strength": "exact"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 878,
+  "quote": "symmetry group is~$S_4$, with five irreps.  Whether",
+  "claim_id": "G12",
+  "value": "S4 with five irreps; tier decomposition for N=4 open question",
+  "setting": "several",
+  "strength": "hedged"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 892,
+  "quote": "\\textbf{Syzygy resolution.}  The 8 deep syzygies",
+  "claim_id": "G3",
+  "value": "8 deep syzygies likely from translational symmetry",
+  "setting": "plane",
+  "strength": "hedged"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 893,
+  "quote": "likely correspond to consequences of translational",
+  "claim_id": "G3",
+  "value": "likely consequences of total momentum conservation",
+  "setting": "plane",
+  "strength": "hedged"
+ },
+ {
+  "file": "papers/paper2_s3_filtration.tex",
+  "line": 903,
+  "quote": "reflect the reduction $\\SG \\to S_2$ and the",
+  "claim_id": "NEW",
+  "value": "syzygy-breaking may reflect S3 to S2 reduction",
+  "setting": "plane",
+  "strength": "hedged"
+ }
+]

@@ -1,0 +1,13 @@
+G3  156 brackets: identically zero 0 | rank 116 | other exact relations 40
+    distinct up to a factor: 151 | repeated: 5
+G1  1/r     one generic shape, running totals by Taylor order 0..3: [52, 96, 112, 116]  steps [52, 44, 16, 4]
+G1  1/r^2   one generic shape, running totals by Taylor order 0..3: [52, 96, 112, 116]  steps [52, 44, 16, 4]
+G1  log r   one generic shape, running totals by Taylor order 0..3: [52, 96, 112, 116]  steps [52, 44, 16, 4]
+G1  r^4     one generic shape, running totals by Taylor order 0..3: [52, 96, 112, 116]  steps [52, 44, 16, 4]
+G1  Yukawa  one generic shape, running totals by Taylor order 0..3: [52, 96, 112, 116]  steps [52, 44, 16, 4]
+E4  classical dim L_3 116 | elements commuting with the total energy: 1
+E4  quantum   dim L_3 116 | elements commuting with the total energy: 1
+
+real	2m20.806s
+user	0m0.015s
+sys	0m0.000s

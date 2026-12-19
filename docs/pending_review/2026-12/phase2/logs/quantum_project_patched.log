@@ -1,0 +1,6 @@
+nbody files from: <scratch copy of nbody with moyal_fixes.patch applied>
+1 3 [0 s]
+2 12 [1 s]
+3 138 [149 s]
+project code as it is: [3, 6, 17, 116] [182 s]
+module used: <scratch copy of nbody with moyal_fixes.patch applied>\quantum_algebra.py

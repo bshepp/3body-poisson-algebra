@@ -1,0 +1,19 @@
+1/r     line, fixed order, level 3:  classical 116  hbar a random number 116  hbar = 1 116  hbar a symbol 116
+1/r^2   line, fixed order, level 3:  classical 116  hbar a random number 116  hbar = 1 116  hbar a symbol 116
+1/r^3   line, fixed order, level 3:  classical 116  hbar a random number 116  hbar = 1 116  hbar a symbol 116
+1/r^4   line, fixed order, level 3:  classical 116  hbar a random number 116  hbar = 1 116  hbar a symbol 116
+log r   line, fixed order, level 3:  classical 116  hbar a random number 116  hbar = 1 116  hbar a symbol 116
+r^3     line, fixed order, level 3:  classical 109  hbar a random number 109  hbar = 1 109  hbar a symbol 109
+r^4     line, fixed order, level 3:  classical 116  hbar a random number 116  hbar = 1 116  hbar a symbol 116
+r^5     line, fixed order, level 3:  classical 116  hbar a random number 116  hbar = 1 116  hbar a symbol 116
+r^6     line, fixed order, level 3:  classical 116  hbar a random number 116  hbar = 1 116  hbar a symbol 116
+1/r     plane:  hbar a number 116  hbar a symbol 116
+log r   plane:  hbar a number 116  hbar a symbol 116
+r^4     plane:  hbar a number 116  hbar a symbol 116
+log r with trap, line: classical [3, 6, 17, 116]
+log r with trap, line: hbar a symbol [3, 6, 17, 116]
+brackets changed by hbar (of 156): 87
+
+real	0m45.529s
+user	0m0.015s
+sys	0m0.015s

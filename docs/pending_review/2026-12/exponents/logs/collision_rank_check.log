@@ -1,0 +1,16 @@
+(4,3) triangle eps 1/3  real rank 52  [A|B] rank 80
+(4,3) triangle eps 1/5  real rank 52  [A|B] rank 80
+(4,3) triangle 1/7 no sqrt mod p
+(4,3) triangle eps 1/10  real rank 52  [A|B] rank 80
+(4,3) triangle 1/25 no sqrt mod p
+(4,3) triangle eps 1/100  real rank 52  [A|B] rank 80
+(4,3) triangle 1/1000 no sqrt mod p
+(4,3) triangle 1/1003 no sqrt mod p
+(3,4) collinear eps 1/3  real rank 40  [A|B] rank 56
+(3,4) collinear eps 1/5  real rank 40  [A|B] rank 56
+(3,4) collinear eps 1/7  real rank 40  [A|B] rank 56
+(3,4) collinear eps 1/10  real rank 40  [A|B] rank 56
+(3,4) collinear eps 1/25  real rank 40  [A|B] rank 56
+(3,4) collinear eps 1/100  real rank 40  [A|B] rank 56
+(3,4) collinear eps 1/1000  real rank 40  [A|B] rank 56
+(3,4) collinear eps 1/1003  real rank 40  [A|B] rank 56

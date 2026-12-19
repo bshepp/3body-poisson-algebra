@@ -1,0 +1,89 @@
+diff --git a/nbody/quantum_algebra.py b/nbody/quantum_algebra.py
+index f1e5c3d..5e76ce1 100644
+--- a/nbody/quantum_algebra.py
++++ b/nbody/quantum_algebra.py
+@@ -75,25 +75,27 @@ class QuantumNBodyAlgebra(NBodyAlgebra):
+     def _max_derivative_order(self, f, g):
+         """Determine the maximum derivative order needed for the Moyal bracket.
+ 
+-        The Moyal series terminates when all higher p-derivatives vanish.
+-        For expressions polynomial in p, this is the sum of p-degrees.
+-        The q-derivatives (through chain rule with u) never terminate,
+-        but they only appear paired with p-derivatives in the Moyal formula,
+-        so the p-degree controls termination.
++        The n-th Moyal term puts k momentum derivatives on f and n - k on g,
++        spread over all the momenta. It can be nonzero only if k is at most
++        the total p-degree of f and n - k at most the total p-degree of g,
++        so the series stops at n = (total p-degree of f) + (total p-degree
++        of g). The q-derivatives (through the chain rule with u) never
++        terminate, but each comes paired with a p-derivative.
++
++        Corrected December 2026. The earlier rule took the degree in each
++        single momentum and kept the largest sum over one momentum. That is
++        too small when several momenta appear (for p1*p2*p3 it gave 1, not
++        3). It dropped third-order terms, which broke the Jacobi identity
++        and produced a spurious 117th dimension at level 3.
+         """
+-        max_p = 0
+-        for p in self.p_vars:
+-            try:
+-                df = sp.degree(expand(f), p)
+-            except Exception:
+-                df = 0
+-            try:
+-                dg = sp.degree(expand(g), p)
+-            except Exception:
+-                dg = 0
+-            max_p = max(max_p, df + dg)
+-
+-        return max_p
++        def total_p_degree(expr):
++            expr = expand(expr)
++            if expr == 0:
++                return 0
++            return max((sum(m) for m in sp.Poly(expr, *self.p_vars).monoms()),
++                       default=0)
++
++        return total_p_degree(f) + total_p_degree(g)
+ 
+     def _moyal_bracket_term(self, f, g, n):
+         """Compute the n-th order term of the Moyal star commutator.
+diff --git a/nbody/symbolic_rank_nbody.py b/nbody/symbolic_rank_nbody.py
+index 5797d3e..b660504 100644
+--- a/nbody/symbolic_rank_nbody.py
++++ b/nbody/symbolic_rank_nbody.py
+@@ -258,14 +258,20 @@ class NBodySymbolicRank:
+         f_exp = expand(f)
+         g_exp = expand(g)
+ 
+-        max_deg = 0
+-        for v in self.q_vars + self.p_vars:
+-            max_deg = max(max_deg, sp.degree(f_exp, v),
+-                          sp.degree(g_exp, v))
++        # Corrected December 2026: the series stops at the sum of the total
++        # p-degrees (it used the largest degree in any single variable), and
++        # each term carries the binomial factor C(order, k) (it was missing).
++        def _total_p_degree(expr):
++            if expr == 0:
++                return 0
++            return max((sum(m) for m in sp.Poly(expr, *self.p_vars).monoms()),
++                       default=0)
++
++        max_order = _total_p_degree(f_exp) + _total_p_degree(g_exp)
+ 
+         n_dof = len(self.q_vars)
+ 
+-        for n in range(1, max_deg // 2 + 1):
++        for n in range(1, (max_order - 1) // 2 + 1):
+             order = 2 * n + 1
+             coeff = Rational((-1)**n, factorial(order) * 2**(2*n))
+ 
+@@ -304,7 +310,7 @@ class NBodySymbolicRank:
+                         if dg == 0:
+                             continue
+ 
+-                        p_term += sign * mn_q * mn_p * df * dg
++                        p_term += sign * comb(order, k) * mn_q * mn_p * df * dg
+ 
+             if p_term != 0:
+                 result += hbar_sym**(2*n) * coeff * p_term

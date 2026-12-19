@@ -1,0 +1,6 @@
+prime 2147483647
+1/r          all orderings [3, 6, 17, 116, 5026]   one fixed order [3, 6, 17, 116, 2979] [177 s]
+1/r, 2:3:7   all orderings [3, 6, 17, 116, 5042]   one fixed order [3, 6, 17, 116, 2993] [324 s]
+1/r^2        all orderings [3, 6, 17, 116, 3482]   one fixed order [3, 6, 17, 116, 3482] [461 s]
+1/r^3        all orderings [3, 6, 17, 116, 5467]   one fixed order [3, 6, 17, 116, 3907] [595 s]
+log r        all orderings [3, 6, 17, 116, 2358]   one fixed order [3, 6, 17, 116, 2358] [703 s]

@@ -1,0 +1,9 @@
+1/r    line: correct rule (0, 27)   project's cut-off rule (21, 27, (0, 2, 0, 0))
+1/r^2  line: correct rule (0, 27)   project's cut-off rule (21, 27, (0, 2, 0, 0))
+log r  line: correct rule (0, 27)   project's cut-off rule (21, 27, (0, 2, 0, 0))
+r^4    line: correct rule (0, 27)   project's cut-off rule (21, 27, (0, 2, 0, 0))
+1/r plane: correct rule (0, 27)
+
+real	0m1.914s
+user	0m0.015s
+sys	0m0.000s

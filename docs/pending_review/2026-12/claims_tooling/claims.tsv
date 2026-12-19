@@ -1,0 +1,79 @@
+A1	N=3, 1/r, plane: levels 0-3 have dimension 3, 6, 17, 116
+A2	Same sequence on a line (1D)
+A3	Same sequence in 3D
+A4	New per level 3, 3, 11, 99; candidate counts 3, 3, 12, 138 (156 in all)
+A5	Level 4 = 5914 (plane, 1/r, equal masses)
+A6	Level 4 = 5914 for other potentials or masses in the plane
+A7	Level 4 on a line (5042, 5026)
+A8	Older level-4 bounds or estimates (2725, 4501, 5604, 5625) and text saying level 4 is unknown
+A9	Bounds or remarks on level 5
+A10	Size of the singular-value gap (10^9, 10^10 ...)
+A11	Confirmation in several computer algebra systems
+A12	Free Lie algebra count 3, 6, 17, 119, or the single extra relation
+A13	The algebra is infinite-dimensional / never closes
+A14	Infinite Gelfand-Kirillov dimension
+A15	Super-exponential growth, log d(n) ~ n^2, similar growth-rate claims
+A16	Closure test 116 -> 306, or failing Jacobi identity, as evidence of non-closure
+A17	OEIS status or novelty of the sequence
+B1	1/r^2, 1/r^3, 1/r^4 give 116
+B2	log r gives 116
+B3	Yukawa gives 116
+B4	Composite and post-Newtonian potentials give 116
+B5	1/r plus harmonic (Penning trap) gives 116
+B6	r^2 (harmonic) gives 3, 6, 13, 15 and closes at 15
+B7	The harmonic algebra is identified as sp(4,R) with Heisenberg part, sp(6,R), or explained by symmetry
+B8	r^1 closes at 5 (3, 4, 5, 5) or is exceptional
+B9	r^3 gives 109 or is exceptional
+B10	r^4 to r^10 give 116
+B11	The exceptional set is {r, r^2, r^3}
+B12	Singular versus regular dichotomy, singularity class
+B13	Stated mechanism for growth (du/dq ~ u^3 and similar)
+B14	Non-integer exponents give 116, sweeps of exponents, universality continuous in n
+B15	Rank dips near r^2 (116, 108, 87)
+B16	Counts of potentials or exponents tested (16 potentials, 576 exponents ...)
+B17	Any other potential (e^-r, Schwarzschild, pi/e/phi exponents ...)
+C1	Mass invariance proved for generic masses
+C2	Mass invariance claimed for all masses, or numerical mass sweeps and ranges
+C3	Independence of spatial dimension
+C4	Independence of charge sign
+C5	Independence of charge magnitude (q = 1..20)
+C6	Li+ gives 111, H2+ gives 115
+C7	Named physical systems and their ranks (helium, Sun-Earth-Moon, LISA ...)
+C8	Tsygvintsev or other special mass cases
+C9	The old 3, 5, 13, 69 result and the SymPy bug
+D1	L0(N) = N(N-1)/2
+D2	L1(N) = N(3N-5)/2
+D3	L2(N) = N(4N^2-9N+3)/2 for N >= 4
+D4	N=4: 6, 14, 62, 1260
+D5	N=5: 10, 25, 145, 5965 (or level 3 unknown / out of memory)
+D6	Predictions or fits for level 3 in N (1198 C(N,4), 17979, 5990 ...)
+D7	N=4 invariance under mass, dimension or potential
+D8	Values for N=6 to N=10
+E1	Quantum (Moyal) algebra gives 117 for singular potentials
+E2	No quantum growth for polynomial potentials
+E3	Properties of the 117th generator
+E4	Commutant dimensions 40 and 41, conservation law removed
+F1	Neural gradient-product algebra gives 3, 6, 17, 119
+F2	Seven neural universality classes and their values
+F3	Neural level-1 formula C(L,2)(L-3)
+F4	Loss-function comparison (MSE, L1, cross-entropy 62)
+F5	Combined physical and neural rank 235
+G1	Tier structure 52 + 44 + 16 + 4
+G2	S3 decomposition 24A + 28A' + 52E, E fraction 2/3
+G3	40 null combinations: 32 syzygies + 8 zeros
+G4	Integer scaling exponents 0, 1, 2, 3 in epsilon
+G5	Rank drop at the Lagrange point or the Euler points
+G6	Rank drop or gap feature along isosceles curves, beads, rings
+G7	The atlas encodes stability or dynamics
+G8	Critical locus conjecture
+G9	Collision-edge ranks 80 and 56, soft syzygies at collisions, KS reading
+G10	Structure constants, nilpotency class, center, isomorphism between potentials, Killing signature
+G11	Spectral statistics of structure constants (GUE, GSE, BGS)
+G12	S4 decomposition for N=4
+H1	Links to primes, Riemann zeros, GUE log-gas
+H2	Cosmology
+H3	Bell tests, contextuality
+H4	Integrability: not a non-integrability certificate, Calogero-Moser comparison
+H5	Claims of physical meaning or application
+I1	Dataset size and contents (993 or 997 rows, 13 tables)
+I2	Atlas and figure counts, grid sizes, data volume

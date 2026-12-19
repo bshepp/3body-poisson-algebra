@@ -1,0 +1,7 @@
+prime 2147483647
+r^-1  free symbol [3, 6, 17, 116, 5914]   as a function 5914 [254 s]
+r^-2  free symbol [3, 6, 17, 116, 5914]   as a function 5895 [490 s]
+r^1   free symbol [3, 6, 17, 116, 5881]   as a function 5826 [713 s]
+r^3   free symbol [3, 6, 17, 116, 5914]   as a function 5874 [871 s]
+r^4   free symbol [3, 6, 17, 116, 5914]   as a function 4892 [999 s]
+r^6   free symbol [3, 6, 17, 116, 5914]   as a function 5842 [1175 s]

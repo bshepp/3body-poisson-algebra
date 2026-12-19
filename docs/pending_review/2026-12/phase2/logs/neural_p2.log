@@ -1,0 +1,26 @@
+F2  L=3 gradient                                       [3, 6, 17, 119]        ok
+F2  L=3 hessian_plain                                  [3, 6, 17, 119]        ok
+F2  L=3 gradient_abs                                   [3, 6, 17, 119]        ok
+F2  L=3 fisher                                         [3, 6, 17, 119]        ok
+F2  L=3 directional                                    [3, 6, 17, 117]        *** stored [3, 6, 17, 115]
+F2  L=3 gradient_sum                                   [3, 6, 17, 117]        *** stored [3, 6, 17, 111]
+F2  L=3 gradient_cubic                                 [3, 6, 17, 119]        *** stored [3, 6, 17, 104]
+F2  L=3 natural_gradient                               [3, 6, 17, 119]        *** stored [3, 6, 17, 87]
+F2  L=3 hessian                                        [3, 5, 11, 47]         ok
+F2  L=3 hessian_full                                   [3, 5, 11, 47]         ok
+F2  L=3 symmetric                                      [3, 5, 11, 47]         ok
+F2  L=3 loss_power                                     [3, 5, 11, 47]         ok
+F4  L=3 gradient, 'L1' loss (coded as square)          [3, 6, 17, 119]        ok
+F4  L=3 gradient, cross-entropy (2-term series)        [3, 6, 17, 119]        *** stored [3, 6, 17, 62]
+J4  L=3 tanh (series), level 3 never stored            [3, 6, 17, 119]        *** stored [3, 6, 17]
+J4  L=3 relu (series), level 3 never stored            [3, 6, 17, 119]        *** stored [3, 6, 17]
+J4  width 2 as coded (first component only)            [3, 6, 17, 119]        ok
+J4  width 3 as coded (first component only)            [3, 6, 17, 119]        ok
+J4  width 2, all components used                       [3, 6, 17, 119]        *** stored None
+J4  width 3, all components used                       [3, 6, 17, 119]        *** stored None
+F3  L=2                                                [1, 1, 1, 1]           ok
+F3  L=4 gradient                                       [6, 20, 175]           *** stored [6, 20, 164]
+F3  L=5 gradient                                       [10, 45, 811]          *** stored [10, 45, 210]
+F3  L=6 gradient                                       [15, 84]               *** stored None
+F5  r^4 on a line: 116  neural: 119  together: 235  (stored text: 235)
+14 s

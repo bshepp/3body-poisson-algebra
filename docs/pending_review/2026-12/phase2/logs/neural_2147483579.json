@@ -1,0 +1,387 @@
+[
+{
+"claim": "F2",
+"name": "L=3 gradient",
+"dims": [
+3,
+6,
+17,
+119
+],
+"stored": [
+3,
+6,
+17,
+119
+],
+"prime": 2147483579
+},
+{
+"claim": "F2",
+"name": "L=3 hessian_plain",
+"dims": [
+3,
+6,
+17,
+119
+],
+"stored": [
+3,
+6,
+17,
+119
+],
+"prime": 2147483579
+},
+{
+"claim": "F2",
+"name": "L=3 gradient_abs",
+"dims": [
+3,
+6,
+17,
+119
+],
+"stored": [
+3,
+6,
+17,
+119
+],
+"prime": 2147483579
+},
+{
+"claim": "F2",
+"name": "L=3 fisher",
+"dims": [
+3,
+6,
+17,
+119
+],
+"stored": [
+3,
+6,
+17,
+119
+],
+"prime": 2147483579
+},
+{
+"claim": "F2",
+"name": "L=3 directional",
+"dims": [
+3,
+6,
+17,
+117
+],
+"stored": [
+3,
+6,
+17,
+115
+],
+"prime": 2147483579
+},
+{
+"claim": "F2",
+"name": "L=3 gradient_sum",
+"dims": [
+3,
+6,
+17,
+117
+],
+"stored": [
+3,
+6,
+17,
+111
+],
+"prime": 2147483579
+},
+{
+"claim": "F2",
+"name": "L=3 gradient_cubic",
+"dims": [
+3,
+6,
+17,
+119
+],
+"stored": [
+3,
+6,
+17,
+104
+],
+"prime": 2147483579
+},
+{
+"claim": "F2",
+"name": "L=3 natural_gradient",
+"dims": [
+3,
+6,
+17,
+119
+],
+"stored": [
+3,
+6,
+17,
+87
+],
+"prime": 2147483579
+},
+{
+"claim": "F2",
+"name": "L=3 hessian",
+"dims": [
+3,
+5,
+11,
+47
+],
+"stored": [
+3,
+5,
+11,
+47
+],
+"prime": 2147483579
+},
+{
+"claim": "F2",
+"name": "L=3 hessian_full",
+"dims": [
+3,
+5,
+11,
+47
+],
+"stored": [
+3,
+5,
+11,
+47
+],
+"prime": 2147483579
+},
+{
+"claim": "F2",
+"name": "L=3 symmetric",
+"dims": [
+3,
+5,
+11,
+47
+],
+"stored": [
+3,
+5,
+11,
+47
+],
+"prime": 2147483579
+},
+{
+"claim": "F2",
+"name": "L=3 loss_power",
+"dims": [
+3,
+5,
+11,
+47
+],
+"stored": [
+3,
+5,
+11,
+47
+],
+"prime": 2147483579
+},
+{
+"claim": "F4",
+"name": "L=3 gradient, 'L1' loss (coded as square)",
+"dims": [
+3,
+6,
+17,
+119
+],
+"stored": [
+3,
+6,
+17,
+119
+],
+"prime": 2147483579
+},
+{
+"claim": "F4",
+"name": "L=3 gradient, cross-entropy (2-term series)",
+"dims": [
+3,
+6,
+17,
+119
+],
+"stored": [
+3,
+6,
+17,
+62
+],
+"prime": 2147483579
+},
+{
+"claim": "J4",
+"name": "L=3 tanh (series), level 3 never stored",
+"dims": [
+3,
+6,
+17,
+119
+],
+"stored": [
+3,
+6,
+17
+],
+"prime": 2147483579
+},
+{
+"claim": "J4",
+"name": "L=3 relu (series), level 3 never stored",
+"dims": [
+3,
+6,
+17,
+119
+],
+"stored": [
+3,
+6,
+17
+],
+"prime": 2147483579
+},
+{
+"claim": "J4",
+"name": "width 2 as coded (first component only)",
+"dims": [
+3,
+6,
+17,
+119
+],
+"stored": [
+3,
+6,
+17,
+119
+],
+"prime": 2147483579
+},
+{
+"claim": "J4",
+"name": "width 3 as coded (first component only)",
+"dims": [
+3,
+6,
+17,
+119
+],
+"stored": [
+3,
+6,
+17,
+119
+],
+"prime": 2147483579
+},
+{
+"claim": "J4",
+"name": "width 2, all components used",
+"dims": [
+3,
+6,
+17,
+119
+],
+"stored": null,
+"prime": 2147483579
+},
+{
+"claim": "J4",
+"name": "width 3, all components used",
+"dims": [
+3,
+6,
+17,
+119
+],
+"stored": null,
+"prime": 2147483579
+},
+{
+"claim": "F3",
+"name": "L=2",
+"dims": [
+1,
+1,
+1,
+1
+],
+"stored": [
+1,
+1,
+1,
+1
+],
+"prime": 2147483579
+},
+{
+"claim": "F3",
+"name": "L=4 gradient",
+"dims": [
+6,
+20,
+175
+],
+"stored": [
+6,
+20,
+164
+],
+"prime": 2147483579
+},
+{
+"claim": "F3",
+"name": "L=5 gradient",
+"dims": [
+10,
+45,
+811
+],
+"stored": [
+10,
+45,
+210
+],
+"prime": 2147483579
+},
+{
+"claim": "F3",
+"name": "L=6 gradient",
+"dims": [
+15,
+84
+],
+"stored": null,
+"prime": 2147483579
+}
+]

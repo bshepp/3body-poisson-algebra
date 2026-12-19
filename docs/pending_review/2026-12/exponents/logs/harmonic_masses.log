@@ -1,0 +1,6 @@
+(1, 1, 1) each body: [3, 6, 13, 15, 15]  same, coupling 1: [3, 6, 13, 15, 15]  relative momentum: [3, 4, 4, 4, 4]
+(2, 3, 7) each body: [3, 6, 14, 15, 15]  same, coupling 1: [3, 6, 14, 15, 15]  relative momentum: [3, 6, 10, 10, 10]
+(1, 1, 2) each body: [3, 6, 14, 15, 15]  same, coupling 1: [3, 6, 14, 15, 15]  relative momentum: [3, 6, 10, 10, 10]
+(1, 1, 5) each body: [3, 6, 14, 15, 15]  same, coupling 1: [3, 6, 14, 15, 15]  relative momentum: [3, 6, 10, 10, 10]
+(1, 2, 3) each body: [3, 6, 14, 15, 15]  same, coupling 1: [3, 6, 14, 15, 15]  relative momentum: [3, 6, 10, 10, 10]
+(1, 1, 1/1000) each body: [3, 6, 14, 15, 15]  same, coupling 1: [3, 6, 14, 15, 15]  relative momentum: [3, 6, 10, 10, 10]

@@ -1,0 +1,13 @@
+prime 2147483579
+d=1 samples=1500 log r  [6, 14, 62, 1043]
+d=1 samples=1500 1/r    [6, 14, 62, 1260]
+d=1 samples=1950 log r  [6, 14, 62, 1043]
+d=1 samples=1950 1/r    [6, 14, 62, 1260]
+d=2 samples=1500 log r  [6, 14, 62, 1186]
+d=2 samples=1500 1/r    [6, 14, 62, 1260]
+d=2 samples=1950 log r  [6, 14, 62, 1186]
+d=2 samples=1950 1/r    [6, 14, 62, 1260]
+masses (2, 3, 7, 11) log r: line [6, 14, 62, 1083]  plane [6, 14, 62, 1260]  coupling 1, plane [6, 14, 62, 1186]
+masses (1, 1, 1, 5) log r: line [6, 14, 62, 1080]  plane [6, 14, 62, 1248]  coupling 1, plane [6, 14, 62, 1186]
+log r, fixed order on the line [6, 14, 62, 1043]  r^4 line [6, 14, 62, 971] [6, 14, 62, 1007]
+near log, plane: r^(1/1000) [6, 14, 62, 1260]  log r + 1/r [6, 14, 62, 1260]

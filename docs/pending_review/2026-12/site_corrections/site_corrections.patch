@@ -1,0 +1,250 @@
+diff --git a/website/about.html b/website/about.html
+index c180038..dfbea8e 100644
+--- a/website/about.html
++++ b/website/about.html
+@@ -299,7 +299,7 @@ body {
+         <li><strong>S₃ filtration:</strong> The generators at each level decompose into irreducible representations of S₃ (permutation of body labels). This decomposition is detailed in Paper 2.</li>
+         <li><strong>Bracket-tensor spectral statistics:</strong> Eigenvalues of the level-2 structure-constant tensor follow <strong>GUE-to-GSE</strong> level repulsion for the 1/r algebra and <strong>Poisson</strong> statistics for the harmonic r² algebra: the Bohigas–Giannoni–Schmit conjecture manifested in the algebra itself.</li>
+         <li><strong>Calogero–Moser connection:</strong> The 1/r² (Calogero–Moser) potential is exactly integrable yet produces the same sequence as Newtonian gravity. The dimension sequence is therefore <em>not</em> a non-integrability certificate; it is shared by every potential tested in the plane except r². Paper 4 develops this.</li>
+-        <li><strong>Quantum and machine-learning extensions:</strong> Replacing the Poisson bracket with the Moyal bracket adds exactly <em>one</em> generator at level 3 for every singular potential, giving <code>[3, 6, 17, 117]</code>. SGD-with-momentum on a 3-layer linear network defines a Hamiltonian whose pairwise gradient-product algebra gives <code>[3, 6, 17, 119]</code>; varying the coupling produces seven distinct universality classes. The GUE log-gas (Dyson model for Riemann-zeta-zero spacings) lands on the universal <code>[3, 6, 17, 116]</code>.</li>
++        <li><strong>Quantum and machine-learning extensions:</strong> Replacing the Poisson bracket with the Moyal bracket leaves the sequence at <code>[3, 6, 17, 116]</code> (an earlier <code>[3, 6, 17, 117]</code> came from an error in our code; corrected December 2026). SGD-with-momentum on a 3-layer linear network defines a Hamiltonian whose pairwise gradient-product algebra gives <code>[3, 6, 17, 119]</code>; varying the coupling gives three values at level 3: 119, 117 and 47 (an earlier list of seven came from floating-point ranks). The GUE log-gas (Dyson model for Riemann-zeta-zero spacings) lands on the universal <code>[3, 6, 17, 116]</code>.</li>
+       </ul>
+       <p>The computational pipeline uses SymPy for symbolic Poisson brackets, auxiliary variable substitution <code>uᵢⱼ = 1/rᵢⱼ</code> for polynomiality, NumPy/SciPy for high-precision SVD, and mpmath for extended-precision verification. All code is open source in the linked GitHub repository.</p>
+       <p><strong>Independent cross-CAS verification (April–May 2026):</strong> The headline <code>[3, 6, 17, 116]</code> for both 1/r and 1/r² has been reproduced end-to-end in <strong>Wolfram Language 14.3</strong>, using an independent rank algorithm (<code>MatrixRank</code> over <code>Rationals</code> on a <code>SparseArray</code>) operating on independently constructed bracket matrices. The harmonic closure <code>[3, 6, 13, 15, 15]</code> is also confirmed through L=4 in the same oracle. SageMath confirms both with ranks modulo a large prime. The result therefore stands on three separate systems: two exact rational ranks (SymPy and Wolfram) plus a modular one (SageMath).</p>
+diff --git a/website/article.html b/website/article.html
+index b894cc9..7e0fb13 100644
+--- a/website/article.html
++++ b/website/article.html
+@@ -252,7 +252,8 @@ body {
+ <!-- ═══ HEADER ═══ -->
+ <div class="page-header">
+   <h1>The Lie Algebra of Neural Network Training</h1>
+-  <div class="subtitle">Why SGD produces richer algebras than gravity: seven universality classes at L=3.</div>
++  <div class="subtitle">Why SGD produces richer algebras than gravity.</div>
++  <div class="subtitle" style="margin-top:0.6rem;"><strong>Correction, December 2026:</strong> the article below reports seven classes at L=3 (119, 115, 111, 104, 87, 62, 47). Those were floating-point ranks. Computed exactly there are three: 119, 117 and 47, and cross-entropy gives 119. The article itself has not been revised yet.</div>
+   <div class="meta">
+     <span>April 2026</span>
+     <span>·</span>
+diff --git a/website/index.html b/website/index.html
+index aae4cd8..51cf6e1 100644
+--- a/website/index.html
++++ b/website/index.html
+@@ -449,8 +449,9 @@ body::before {
+ 
+     <!-- Quantum callout -->
+     <div class="quantum-callout">
+-      <h3>Quantum Extension (April 2026)</h3>
+-      <p>Replacing the Poisson bracket with the Moyal bracket (ℏ-deformation), the quantum algebra gains exactly one extra dimension: <span class="qseq">[3, 6, 17, 117]</span>. The 117th generator is a negative semi-definite octupole (Legendre P₃) with 1/r¹⁴ collision divergence, and it is <em>not</em> conserved. This +1 appears for all singular potentials; polynomial potentials show no quantum correction.</p>
++      <h3>Quantum Extension (April 2026, corrected December 2026)</h3>
++      <p>Replacing the Poisson bracket with the Moyal bracket (ℏ-deformation) does not change the dimensions. The quantum algebra gives <span class="qseq">[3, 6, 17, 116]</span>, the same as the classical one, for every potential checked.</p>
++      <p style="margin-top:0.8rem;"><strong>Correction:</strong> this page used to report <span class="qseq">[3, 6, 17, 117]</span> and a "117th generator" for singular potentials. That came from an error in our code, which cut the Moyal series off too early. With the cut-off corrected, the same code gives 116.</p>
+     </div>
+ 
+     <!-- Cross-CAS verification callout -->
+@@ -466,15 +467,17 @@ body::before {
+       <p>The universal sequence is published in the <span class="highlight">On-Line Encyclopedia of Integer Sequences</span>:
+         <a href="https://oeis.org/A395423" target="_blank" rel="noopener" style="color:var(--phosphor); text-decoration:none; font-weight:600;">A395423</a>: <em>Dimensions of the Poisson-bracket Lie algebra generated by the pairwise interaction Hamiltonians of a 3-body system with a singular pairwise potential.</em>
+         Terms: <span class="seq">3, 6, 17, 116, 5914</span>.</p>
+-      <p style="margin-top:0.8rem;">The fifth term is due to <a href="https://oeis.org/wiki/User:Robert_P._P._McKone" target="_blank" rel="noopener" style="color:var(--phosphor); text-decoration:none; font-weight:600;">Robert P. P. McKone</a>, who proved <span class="highlight">a(4) = 5914</span> for three equal masses in the plane with V = 1/r (OEIS, November 2026). He also bounds the next term: 561134 ≤ a(5) ≤ 17483832. Our modular computations agree with his value, and give the same number for 1/r² and 1/r³, where it is not yet proved.</p>
++      <p style="margin-top:0.8rem;">The fifth term is due to <a href="https://oeis.org/wiki/User:Robert_P._P._McKone" target="_blank" rel="noopener" style="color:var(--phosphor); text-decoration:none; font-weight:600;">Robert P. P. McKone</a>, who proved <span class="highlight">a(4) = 5914</span> for three equal masses in the plane with V = 1/r (OEIS, November 2026). He also bounds the next term: 561134 ≤ a(5) ≤ 17483832. Our modular computations agree with his value.</p>
++      <p style="margin-top:0.8rem;"><strong>Correction, December 2026:</strong> this page used to say that 1/r² gives the same number. It does not. Level 4 depends on the potential. In the plane with equal masses we get 5,914 for 1/r³, 1/r⁴, Yukawa and a generic power of r, but 5,895 for 1/r² and 5,453 for log r (computed, not proved).</p>
+       <p style="margin-top:0.8rem;">Four follow-on candidate sequences (N=4 singular, N=3 harmonic, L₂ closed-form, A095794 cross-reference) are drafted in <code>OEIS/candidates/</code>.</p>
+     </div>
+ 
+     <!-- Neural universality callout -->
+     <div class="quantum-callout" style="border-left-color: var(--cyan);">
+-      <h3 style="color: var(--cyan);">Neural-Network Universality (April 2026)</h3>
+-      <p>Treating SGD-with-momentum on a 3-layer linear network as a Hamiltonian system, the pairwise gradient-product algebra produces <span class="qseq" style="color:var(--cyan);">[3, 6, 17, 119]</span>, matching physics through level 2, then diverging by exactly 3 generators at level 3. Sweeping the coupling operator (gradient, Fisher, Hessian, gradient·sum, …) reveals <span class="highlight">seven distinct universality classes</span> at L=3: 119, 115, 111, 104, 87, 62, 47.</p>
+-      <p style="margin-top:0.8rem;">The physical class <span class="qseq">116</span> sits inside this neural ladder (between Class A (119) and Class B (115)), making the three-body algebra a literal benchmark inside the broader landscape of pairwise-Hamiltonian algebras. <span class="highlight">MSE and L1 collapse to the same class</span>; cross-entropy's quartic term breaks it down to dim 62.</p>
++      <h3 style="color: var(--cyan);">Neural-Network Universality (April 2026, corrected December 2026)</h3>
++      <p>Treating SGD-with-momentum on a 3-layer linear network as a Hamiltonian system, the pairwise gradient-product algebra produces <span class="qseq" style="color:var(--cyan);">[3, 6, 17, 119]</span>, matching physics through level 2, then diverging by exactly 3 generators at level 3. Sweeping the coupling operator gives <span class="highlight">three values</span> at L=3: 119 (gradient, Fisher, plain Hessian, cubic, natural gradient, cross-entropy), 117 (directional, gradient·sum) and 47 (Hessian, full Hessian, symmetric, loss power).</p>
++      <p style="margin-top:0.8rem;">The physical class <span class="qseq">116</span> sits inside this neural ladder (between 117 and 47), making the three-body algebra a literal benchmark inside the broader landscape of pairwise-Hamiltonian algebras.</p>
++      <p style="margin-top:0.8rem;"><strong>Correction, December 2026:</strong> this page used to list seven classes (119, 115, 111, 104, 87, 62, 47). Those were floating-point ranks. Computed exactly, 115, 111, 104, 87 and 62 do not occur, and cross-entropy gives 119. The statement that MSE and L1 share a class is withdrawn: the L1 loss had been coded as the squared loss.</p>
+       <p style="margin-top:0.8rem; font-size:0.78rem; color:var(--text-dim);">Empirical depth-scaling formula (extras at level 1, exact for L=3,4,5): <code>extras<sub>L,1</sub> = C(L,2)·(L−3)</code>. Full write-up: <a href="article.html" style="color:var(--cyan); text-decoration:none;">read the article →</a></p>
+     </div>
+   </div>
+diff --git a/website/tracker.html b/website/tracker.html
+index 98d9d06..648aba2 100644
+--- a/website/tracker.html
++++ b/website/tracker.html
+@@ -523,7 +523,7 @@ body::before {
+         </div>
+         <div>
+           <span style="color:var(--text-dim)">Quantum:</span>
+-          <span style="font-weight:600; color:var(--violet)">[3, 6, 17, 117]</span>
++          <span style="font-weight:600; color:var(--violet)">[3, 6, 17, 116]</span>
+         </div>
+       </div>
+     </div>
+@@ -539,8 +539,8 @@ body::before {
+       <div class="timeline">
+         <div class="timeline-entry milestone">
+           <div class="timeline-date">April 2026</div>
+-          <div class="timeline-title">Quantum Algebra Complete: [3, 6, 17, 117]</div>
+-          <div class="timeline-body">Quantum Moyal bracket algebra gains +1 dimension vs classical for all singular potentials. 117th generator: negative semi-definite, Legendre P₃ (octupole), 1/r¹⁴ divergence, NOT conserved. Quantum universality classification: singular → +1, polynomial → +0.</div>
++          <div class="timeline-title">Quantum Algebra: [3, 6, 17, 117] reported (withdrawn December 2026)</div>
++          <div class="timeline-body">Quantum Moyal bracket algebra gains +1 dimension vs classical for all singular potentials. 117th generator: negative semi-definite, Legendre P₃ (octupole), 1/r¹⁴ divergence, NOT conserved. Quantum universality classification: singular → +1, polynomial → +0. <strong>Correction, December 2026:</strong> the +1 came from an error in our code (the Moyal series was cut off too early). The quantum sequence is [3, 6, 17, 116], the same as the classical one, and there is no 117th generator.</div>
+         </div>
+ 
+         <div class="timeline-entry milestone">
+@@ -689,7 +689,7 @@ body::before {
+         </table>
+         <div style="font-size:0.72rem; color:var(--text-dim); margin-top:0.5rem;">
+           d(0) = C(N,2) · d(1) = N(3N−5)/2 · d(2) = N(4N²−9N+3)/2 for N≥4 (corrected Apr 11; old cubic falsified at N=7,8)<br>
+-          L3: N=3→116, N=4→1260, N=5→5965. The early guess of 5990 new generators at N=5 was wrong; there are 5820
++          L3: N=3→116, N=4→1260, N=5→5965 on a line (6,000 in the plane, December 2026). The early guess of 5990 new generators at N=5 was wrong; there are 5820
+         </div>
+       </div>
+ 
+@@ -705,23 +705,23 @@ body::before {
+         </tbody>
+       </table>
+       <div style="font-size:0.72rem; color:var(--text-dim); margin-top:0.5rem;">
+-        E-type irrep fraction = 2/3 at every bracket level · 40 null generators: 32 syzygies + 8 momentum zeros
++        E-type irrep fraction = 2/3 at every bracket level · 40 linear relations among the 156 brackets (the earlier split into 32 syzygies + 8 momentum zeros was not real: no bracket is zero)
+       </div>
+ 
+       <h3 style="font-size:0.78rem; text-transform:uppercase; letter-spacing:0.08em; color:var(--violet); margin:1.5rem 0 0.8rem;">Quantum Commutator Algebra</h3>
+       <table class="data-table">
+         <thead><tr><th>Potential</th><th>Classical d(3)</th><th>Quantum d(3)</th><th>Δ</th><th>Class</th></tr></thead>
+         <tbody>
+-          <tr><td>1/r (Newton/Coulomb)</td><td class="seq">116</td><td style="color:var(--violet); font-weight:600;">117</td><td>+1</td><td>Singular</td></tr>
+-          <tr><td>1/r² (Calogero-Moser)</td><td class="seq">116</td><td style="color:var(--violet); font-weight:600;">117</td><td>+1</td><td>Singular</td></tr>
+-          <tr><td>1/r³</td><td class="seq">116</td><td style="color:var(--violet); font-weight:600;">117</td><td>+1</td><td>Singular</td></tr>
+-          <tr><td>1/r⁴</td><td class="seq">116</td><td style="color:var(--violet); font-weight:600;">117</td><td>+1</td><td>Singular</td></tr>
++          <tr><td>1/r (Newton/Coulomb)</td><td class="seq">116</td><td style="color:var(--violet); font-weight:600;">116</td><td>+0</td><td>Singular</td></tr>
++          <tr><td>1/r² (Calogero-Moser)</td><td class="seq">116</td><td style="color:var(--violet); font-weight:600;">116</td><td>+0</td><td>Singular</td></tr>
++          <tr><td>1/r³</td><td class="seq">116</td><td style="color:var(--violet); font-weight:600;">116</td><td>+0</td><td>Singular</td></tr>
++          <tr><td>1/r⁴</td><td class="seq">116</td><td style="color:var(--violet); font-weight:600;">116</td><td>+0</td><td>Singular</td></tr>
+           <tr><td>r² (harmonic)</td><td style="color:var(--red)">15</td><td style="color:var(--red)">15</td><td>+0</td><td>Regular</td></tr>
+           <tr><td>r⁴ (quartic regular)</td><td class="seq">116</td><td class="seq">116</td><td>+0</td><td>Regular</td></tr>
+         </tbody>
+       </table>
+       <div style="font-size:0.72rem; color:var(--text-dim); margin-top:0.5rem;">
+-        117th generator: sum-of-squares proof g = −(9/4)[(A−B)² + A²], negative semi-definite · Legendre P₃ (octupole) · 1/r¹⁴ collision divergence · NOT conserved ([G,H]≠0, 919 terms)
++        <strong>Correction, December 2026:</strong> this table used to show 117 (+1) for the four singular potentials, with a description of a "117th generator". The +1 came from an error in our code, which cut the Moyal series off too early. Recomputed, every row is +0.
+       </div>
+     </div>
+ 
+@@ -755,7 +755,7 @@ body::before {
+         </div>
+         <div class="phase-items">
+           <div class="work-item"><span class="id">2.1</span><div><div class="title">N=5 Level 1–2</div><div class="desc">Third data point for d_N(k) vs N. Result: N=5 gives [10, 25, 145]. Formula L2(N)=N(4N²−9N+3)/2 (N≥4) confirmed. L3 came later: 5,965 (item 5.7).</div></div><span class="chip chip-done">Done</span></div>
+-          <div class="work-item"><span class="id">2.2</span><div><div class="title">N=4 with 1/r², 1/r³, log(r)</div><div class="desc">Result: all three potentials confirmed [6, 14, 62] (Apr 1, 2026, 500 samples each). Paper 3 prediction #2 confirmed: potential invariance holds at N=4.</div></div><span class="chip chip-done">Done</span></div>
++          <div class="work-item"><span class="id">2.2</span><div><div class="title">N=4 with 1/r², 1/r³, log(r)</div><div class="desc">Result: all three potentials confirmed [6, 14, 62] (Apr 1, 2026, 500 samples each). Paper 3 prediction #2 confirmed through level 2. At level 3, log r differs: 1,186 against 1,260 in the plane (December 2026).</div></div><span class="chip chip-done">Done</span></div>
+           <div class="work-item"><span class="id">2.3</span><div><div class="title">r⁴ Potential (Regular)</div><div class="desc">Result: classical [3, 6, 17, 116]; quantum [3, 6, 17, 116] (no growth). Quantum corrections exist but are linearly dependent. Unlike the singular potentials, r⁴ gains nothing from quantization.</div></div><span class="chip chip-done">Done</span></div>
+           <div class="work-item"><span class="id">2.4</span><div><div class="title">Charge Sweep Phase 3 (+1/+q/−1)</div><div class="desc">All 20 integers q = 1 to 20 give [3, 6, 17, 116], by exact rank over ℚ (April 15, 2026).</div></div><span class="chip chip-done">Done</span></div>
+           <div class="work-item"><span class="id">2.5</span><div><div class="title">S₄ Tier Decomposition (N=4)</div><div class="desc">Decomposition done April 15, 2026: the six pairs split as triv + std + hook, and of 23,226 candidates through level 3, 1,260 are independent. How the tiers split for N=4 is still open.</div></div><span class="chip chip-done">Done</span></div>
+@@ -790,7 +790,7 @@ body::before {
+         <div class="phase-items">
+           <div class="work-item"><span class="id">4.1</span><div><div class="title">Independent CAS Verification (Mathematica and SageMath)</div><div class="desc">Wolfram Language 14.3 reproduces [3, 6, 17, 116] for both 1/r (40s) and 1/r² (50s), and the harmonic closure [3, 6, 13, 15, 15] through L=4 (Apr 21, 2026). Independent rank algorithm: <code>MatrixRank</code> over <code>Rationals</code> on a <code>SparseArray</code>. SageMath confirms both with ranks modulo a large prime (May 2026). The headline numbers now stand on three separate systems: two exact rational ranks (SymPy and Wolfram) plus a modular one (SageMath).</div></div><span class="chip chip-done">Done</span></div>
+           <div class="work-item"><span class="id">4.2</span><div><div class="title">OEIS Submission of [3, 6, 17, 116]: <a href="https://oeis.org/A395423" target="_blank" rel="noopener" style="color:var(--phosphor); text-decoration:none;">A395423</a></div><div class="desc">Submitted Apr 21, 2026; published Jul 29, 2026 as <strong>A395423</strong>. Extended to a(4) = 5914 by Robert P. P. McKone, Nov 2026. Four further candidate sequences drafted (N=4 singular, N=3 harmonic, L2 closed-form, A095794 cross-reference) for follow-on submission.</div></div><span class="chip chip-done">Done</span></div>
+-          <div class="work-item"><span class="id">4.3</span><div><div class="title">Level-4 Dimension: d(4) = 5,914</div><div class="desc">Proved by Robert P. P. McKone for equal masses, planar, 1/r (OEIS A395423, Nov 2026). Our modular computations support the result and give the same value for 1/r² and 1/r³, where no proof is known yet. On a line our modular runs give less, and the value depends on the masses: 5,026 for equal masses, 5,042 for generic ones.</div></div><span class="chip chip-done">Done</span></div>
++          <div class="work-item"><span class="id">4.3</span><div><div class="title">Level-4 Dimension: d(4) = 5,914</div><div class="desc">Proved by Robert P. P. McKone for equal masses, planar, 1/r (OEIS A395423, Nov 2026). Our modular computations support the result. <strong>Correction, December 2026:</strong> they do not give the same value for 1/r². Level 4 depends on the potential. In the plane with equal masses we get 5,914 for 1/r³, 1/r⁴, Yukawa and a generic power of r, but 5,895 for 1/r² and 5,453 for log r (computed, not proved). On a line our modular runs give less, and the value depends on the masses: 5,026 for equal masses, 5,042 for generic ones.</div></div><span class="chip chip-done">Done</span></div>
+         </div>
+       </div>
+ 
+@@ -802,12 +802,12 @@ body::before {
+           <span class="phase-badge badge-verify">Quantum</span>
+         </div>
+         <div class="phase-items">
+-          <div class="work-item"><span class="id">5.1</span><div><div class="title">Quantum Commutator Rank (N=3, d=2)</div><div class="desc">Result: [3, 6, 17, 117], one extra dimension vs classical 116. Confirmed in both d=1 and d=2. Engine: QuantumNBodyAlgebra with Moyal bracket.</div></div><span class="chip chip-done">Done</span></div>
+-          <div class="work-item"><span class="id">5.2</span><div><div class="title">117th Generator Identification &amp; Characterization</div><div class="desc">Sum-of-squares proof: g = −(9/4)[(A−B)² + A²], negative semi-definite. Legendre P₃ (octupole) structure. Scaling degree −8. 1/r¹⁴ collision divergence. Not conserved ([G,H]≠0).</div></div><span class="chip chip-done">Done</span></div>
+-          <div class="work-item"><span class="id">5.3</span><div><div class="title">Quantum Universality Classification</div><div class="desc">Tested 1/r, 1/r², 1/r³, 1/r⁴ (all singular → +1), r², r⁴ (polynomial → no growth). Classification: singularity at r=0 is load-bearing for quantum correction.</div></div><span class="chip chip-done">Done</span></div>
+-          <div class="work-item"><span class="id">5.4</span><div><div class="title">Energy Bound Search (Quantum Commutant)</div><div class="desc">The 117th generator is not conserved, so this route to an energy bound is closed. <strong>Correction, December 2026:</strong> the commutant dimensions once listed here (40 quantum, 41 classical) counted linear relations among the 156 generators. At level 3, only H_total itself commutes with H_total in either case, so quantization removes nothing.</div></div><span class="chip chip-done">Done</span></div>
+-          <div class="work-item"><span class="id">5.5</span><div><div class="title">Quantum Rank for N=4 / Quantum N-body Scaling</div><div class="desc">Does N=4 quantum algebra also gain +1 at L2 or L3? Predict [6, 14, 63] if singularity universality extends to higher N.</div></div><span class="chip chip-todo">Not Started</span></div>
+-          <div class="work-item"><span class="id">5.6</span><div><div class="title">Post-Newtonian 2PN Quantum Rank</div><div class="desc">1PN (−1/r − 1/r²): classical [3,6,17,116], quantum [3,6,17,117]. 2PN: −1/r − 1/r² − 1/r³ level 3 in progress locally.</div></div><span class="chip chip-todo">Not Started</span></div>
++          <div class="work-item"><span class="id">5.1</span><div><div class="title">Quantum Commutator Rank (N=3, d=2)</div><div class="desc">Result: [3, 6, 17, 116], the same as the classical algebra (line, plane and 3D). <strong>Correction, December 2026:</strong> the earlier [3, 6, 17, 117] came from an error in QuantumNBodyAlgebra, which cut the Moyal series off too early.</div></div><span class="chip chip-done">Done</span></div>
++          <div class="work-item"><span class="id">5.2</span><div><div class="title">117th Generator Identification &amp; Characterization</div><div class="desc"><strong>Withdrawn, December 2026.</strong> There is no 117th generator (see 5.1). The function described here earlier (sum of squares, octupole structure, 1/r¹⁴ divergence) was a product of the cut-off error.</div></div><span class="chip chip-done">Done</span></div>
++          <div class="work-item"><span class="id">5.3</span><div><div class="title">Quantum Universality Classification</div><div class="desc"><strong>Withdrawn, December 2026.</strong> Recomputed, no potential shows a quantum correction through level 3: singular and polynomial potentials alike give the classical dimensions.</div></div><span class="chip chip-done">Done</span></div>
++          <div class="work-item"><span class="id">5.4</span><div><div class="title">Energy Bound Search (Quantum Commutant)</div><div class="desc">This search started from the 117th generator, which does not exist (see 5.1). <strong>Correction, December 2026:</strong> the commutant dimensions once listed here (40 quantum, 41 classical) counted linear relations among the 156 generators. At level 3, only H_total itself commutes with H_total in either case, so quantization removes nothing.</div></div><span class="chip chip-done">Done</span></div>
++          <div class="work-item"><span class="id">5.5</span><div><div class="title">Quantum Rank for N=4 / Quantum N-body Scaling</div><div class="desc">The question was whether N=4 also gains +1. N=3 gains nothing (see 5.1), so there is no prediction left to test.</div></div><span class="chip chip-todo">Not Started</span></div>
++          <div class="work-item"><span class="id">5.6</span><div><div class="title">Post-Newtonian 2PN Quantum Rank</div><div class="desc">1PN (−1/r − 1/r²): classical [3,6,17,116], quantum [3,6,17,116] (corrected December 2026; the earlier 117 was the cut-off error). 2PN: −1/r − 1/r² − 1/r³ gives the same, classical and quantum.</div></div><span class="chip chip-todo">Not Started</span></div>
+           <div class="work-item"><span class="id">5.7</span><div><div class="title">N=5 d=1 Level-3 Rank</div><div class="desc">5,965 by modular rank (July 2026): two primes, two seeds, and a separate elimination run. The exact calculation over ℚ had run out of memory at 256 GB.</div></div><span class="chip chip-done">Done</span></div>
+         </div>
+       </div>
+@@ -823,9 +823,9 @@ body::before {
+         <table class="data-table">
+           <thead><tr><th>Parameter</th><th>Tested Values</th><th>N=3</th><th>N=4</th><th>N≥5</th></tr></thead>
+           <tbody>
+-            <tr><td>Mass ratios</td><td style="color:var(--text-secondary)">0.001 to 10⁶ (25+ configs)</td><td class="inv-yes">✓ Invariant</td><td class="inv-yes">✓ (3 configs)</td><td class="inv-unknown">-</td></tr>
+-            <tr><td>Spatial dimension d</td><td style="color:var(--text-secondary)">d = 1, 2, 3</td><td class="inv-yes">✓ Invariant</td><td class="inv-yes">✓ Invariant</td><td class="inv-unknown">d=1 only</td></tr>
+-            <tr><td>Potential type</td><td style="color:var(--text-secondary)">1/r, 1/r², 1/r³, 1/r⁴, log(r), composite</td><td class="inv-yes">✓ Invariant</td><td class="inv-yes">✓ Confirmed</td><td class="inv-unknown">1/r only</td></tr>
++            <tr><td>Mass ratios</td><td style="color:var(--text-secondary)">0.001 to 10⁶ (25+ configs)</td><td class="inv-yes">✓ to level 3</td><td class="inv-yes">✓ (3 configs)</td><td class="inv-unknown">-</td></tr>
++            <tr><td>Spatial dimension d</td><td style="color:var(--text-secondary)">d = 1, 2, 3</td><td class="inv-yes">✓ to level 3</td><td class="inv-yes">✓ to level 3 (1/r)</td><td class="inv-unknown">differs at N=5, level 3</td></tr>
++            <tr><td>Potential type</td><td style="color:var(--text-secondary)">1/r, 1/r², 1/r³, 1/r⁴, log(r), composite</td><td class="inv-yes">✓ to level 3</td><td class="inv-yes">✓ to level 2; log r differs at level 3</td><td class="inv-unknown">1/r only</td></tr>
+             <tr><td>Charge sign</td><td style="color:var(--text-secondary)">All-attract, all-repulse, mixed</td><td class="inv-yes">✓ Invariant</td><td class="inv-unknown">Not tested</td><td class="inv-unknown">-</td></tr>
+             <tr><td>Charge magnitude</td><td style="color:var(--text-secondary)">|q| = 1–20 (all 20 values)</td><td class="inv-yes">✓ Invariant</td><td class="inv-unknown">Not tested</td><td class="inv-unknown">-</td></tr>
+           </tbody>
+@@ -863,7 +863,7 @@ body::before {
+         <tbody>
+           <tr><td>Calogero-Moser</td><td style="color:var(--text-secondary)">1/r²</td><td class="seq">[3, 6, 17, 116]</td><td style="color:var(--text-secondary)">Integrable in 1D, same sequence</td></tr>
+           <tr><td>Cubic potential</td><td style="color:var(--text-secondary)">1/r³</td><td class="seq">[3, 6, 17, 116]</td><td style="color:var(--text-secondary)">Jahn-Teller ring observed</td></tr>
+-          <tr><td>Quartic singular</td><td style="color:var(--text-secondary)">1/r⁴</td><td class="seq">[3, 6, 17, 116]</td><td style="color:var(--text-secondary)">Quantum: [3,6,17,117], singular class confirmed</td></tr>
++          <tr><td>Quartic singular</td><td style="color:var(--text-secondary)">1/r⁴</td><td class="seq">[3, 6, 17, 116]</td><td style="color:var(--text-secondary)">Quantum: [3,6,17,116], same as classical</td></tr>
+           <tr><td>2D Vortices</td><td style="color:var(--text-secondary)">log(r)</td><td class="seq">[3, 6, 17, 116]</td><td style="color:var(--text-secondary)">Transcendental singularity</td></tr>
+           <tr><td>Composite</td><td style="color:var(--text-secondary)">1/r + 1/r²</td><td class="seq">[3, 6, 17, 116]</td><td style="color:var(--text-secondary)">Multi-pole universal; PN 1PN: [3,6,17,116]</td></tr>
+           <tr><td>Harmonic oscillator</td><td style="color:var(--text-secondary)">r²</td><td style="color:var(--red)">[3, 6, 13, 15]</td><td style="color:var(--red)">FINITE: saturates at dim 15</td></tr>
+@@ -938,7 +938,7 @@ body::before {
+         <div>
+           <div class="paper-title">Quantum deformation of the three-body Poisson algebra: Moyal bracket correction, universality across singular potentials, and the 117th generator</div>
+           <div class="paper-file">quantum_algebra.py &middot; (paper5 draft not yet started)</div>
+-          <div class="paper-desc">Quantum rank [3, 6, 17, 117] (+1 vs classical). 117th generator: negative semi-definite, Legendre P₃ angular structure, 1/r¹⁴ collision divergence, NOT conserved ([G,H]≠0, 919 terms). Quantum universality: all singular 1/rⁿ → [3,6,17,117]; polynomial rⁿ → no growth. Energy bound ruled out: the 117th generator is not conserved.</div>
++          <div class="paper-desc"><strong>Withdrawn, December 2026.</strong> The quantum rank is [3, 6, 17, 116], the same as the classical one. The +1 and the 117th generator came from an error in quantum_algebra.py, so this paper has no result to report.</div>
+         </div>
+         <span class="paper-status paper-outline">Outline</span>
+       </div>
+@@ -973,13 +973,13 @@ body::before {
+       <div class="conjecture">
+         <h4>Universality Conjecture (Revised, March 2026)</h4>
+         <p>For N ≥ 3 particles in d ≥ 1 spatial dimensions, interacting via a singular central potential: (1) the pairwise Poisson algebra is infinite-dimensional; (2) the cumulative dimension sequence d_N(n) depends only on N; (3) the sequence is independent of spatial dimension, potential type (within singular class), mass ratios, and charge configurations.</p>
+-        <p style="margin-top:0.6rem;"><strong>Update, December 2026:</strong> (1) used to claim infinite GK dimension, which is wrong. In the plane, (3) holds in every case computed. On a line it holds through level 3 and then fails: level 4 is 5,026 for equal masses and 5,042 for generic ones, against 5,914 in the plane (modular ranks). The old claim that regular potentials give finite algebras is also wrong: in the plane, only r² is known to close.</p>
++        <p style="margin-top:0.6rem;"><strong>Update, December 2026:</strong> (1) used to claim infinite GK dimension, which is wrong. Part (3) holds for three bodies through level 3, in every case computed. Beyond that it fails (modular ranks, not proofs). At level 4 in the plane the dimension depends on the potential: 5,914 for 1/r, 1/r³, 1/r⁴, Yukawa and a generic power of r, but 5,895 for 1/r² and 5,453 for log r. In 3D, 1/r again gives 5,914. On a line, counting all orderings of the bodies, level 4 for 1/r is 5,026 for equal masses and 5,042 for generic ones. For four bodies at level 3 with equal masses, log r gives 1,186 in the plane where 1/r gives 1,260. For five bodies at level 3, 1/r gives 6,000 in the plane and 5,965 on a line (all orderings). The old claim that regular potentials give finite algebras is also wrong: in the plane, only r² is known to close.</p>
+         <div class="evidence-grid">
+           <div class="evidence"><span class="check">✓</span> N=3 sequence proved</div>
+           <div class="evidence"><span class="check">✓</span> N=4 sequence [6,14,62,1260]</div>
+           <div class="evidence"><span class="check">✓</span> Mass invariance proved over ℚ(m₁,m₂,m₃)</div>
+-          <div class="evidence"><span class="check">✓</span> d-independence (d=1,2,3) through level 3</div>
+-          <div class="evidence"><span class="check">✓</span> Potential-type invariance (5+ types)</div>
++          <div class="evidence"><span class="check">✓</span> d-independence (d=1,2,3) through level 3 for N=3 and N=4 (1/r)</div>
++          <div class="evidence"><span class="check">✓</span> Potential-type invariance for N=3 through level 3</div>
+           <div class="evidence"><span class="check">✓</span> Charge-sign invariance</div>
+           <div class="evidence"><span class="check">✓</span> N=5 sequence [10,25,145]</div>
+           <div class="evidence"><span class="check">✓</span> N=4 with 1/r², 1/r³, log(r) → [6,14,62]</div>
+@@ -987,17 +987,15 @@ body::before {
+       </div>
+ 
+       <div class="conjecture" style="border-left-color: var(--violet);">
+-        <h4>Quantum Universality Conjecture (April 2026)</h4>
+-        <p>For all singular potentials (1/rⁿ, n ≥ 1), the quantum Moyal bracket algebra is exactly one dimension larger than the classical Poisson bracket algebra at level 3: d<sub>quantum</sub>(3) = d<sub>classical</sub>(3) + 1. The extra generator is negative semi-definite (Legendre P₃ angular structure, 1/r¹⁴ divergence at collision), and is NOT conserved. For polynomial potentials (rⁿ), no extra dimension was found through level 3.</p>
++        <h4>Quantum Universality Conjecture (April 2026): withdrawn December 2026</h4>
++        <p>The conjecture said that for singular potentials the quantum Moyal bracket algebra is exactly one dimension larger than the classical one at level 3. <strong>It is withdrawn.</strong> The +1 came from an error in our code, which cut the Moyal series off too early; with that cut-off the bracket does not even satisfy the Jacobi identity. Recomputed with a second engine, and with our own code corrected, the quantum dimensions equal the classical ones for every potential tried.</p>
+         <div class="evidence-grid">
+-          <div class="evidence"><span class="check">✓</span> 1/r: [3,6,17,117] vs classical 116</div>
+-          <div class="evidence"><span class="check">✓</span> 1/r²: [3,6,17,117] confirmed</div>
+-          <div class="evidence"><span class="check">✓</span> 1/r³: [3,6,17,117] confirmed</div>
+-          <div class="evidence"><span class="check">✓</span> 1/r⁴: [3,6,17,117] confirmed</div>
+-          <div class="evidence"><span class="check">✓</span> r²: no quantum growth</div>
+-          <div class="evidence"><span class="check">✓</span> r⁴: no quantum growth</div>
+-          <div class="evidence"><span class="pending">○</span> N=4 quantum not yet tested</div>
+-          <div class="evidence"><span class="check">✓</span> log(r): [3,6,17,117] confirmed (d=1)</div>
++          <div class="evidence"><span class="check">✓</span> 1/r: [3,6,17,116], same as classical (line, plane, 3D)</div>
++          <div class="evidence"><span class="check">✓</span> 1/r², 1/r³, log(r): same as classical (line, plane, 3D)</div>
++          <div class="evidence"><span class="check">✓</span> 1/r⁴: same as classical (line)</div>
++          <div class="evidence"><span class="check">✓</span> r², r⁴: same as classical</div>
++          <div class="evidence"><span class="check">✓</span> Jacobi identity: fails with the old cut-off, holds with the corrected one</div>
++          <div class="evidence"><span class="pending">○</span> N=4 quantum not tested</div>
+         </div>
+       </div>
+ 
+@@ -1029,8 +1027,8 @@ body::before {
+         <p>Three predictions that would falsify or strengthen the universality conjecture:</p>
+         <div class="evidence-grid" style="grid-template-columns:1fr;">
+           <div class="evidence"><span class="check">✓</span> <strong>P1:</strong> N=5, d=1 → [10, 25, 145] confirmed through L2; L3 = 5,965 (modular rank, Jul 2026)</div>
+-          <div class="evidence"><span class="check">✓</span> <strong>P2:</strong> N=4 with 1/r², 1/r³, log(r) → all confirmed [6, 14, 62] (Apr 1, 2026)</div>
+-          <div class="evidence"><span class="check">✓</span> <strong>P3:</strong> d(4) for 1/r² → matches d(4) = 5,914 for 1/r (modular rank, Jul 2026; also 1/r³)</div>
++          <div class="evidence"><span class="check">✓</span> <strong>P2:</strong> N=4 with 1/r², 1/r³, log(r) → all confirmed [6, 14, 62] (Apr 1, 2026). At level 3, 1/r² and 1/r³ give 1,260 like 1/r, but log r gives 1,186 in the plane (December 2026)</div>
++          <div class="evidence"><span class="pending">✗</span> <strong>P3:</strong> failed. d(4) for 1/r² is 5,895, not the 5,914 of 1/r (December 2026). The match reported in July counted formulas with 1/r as a free symbol, not functions. 1/r³ does give 5,914</div>
+         </div>
+       </div>
+     </div>

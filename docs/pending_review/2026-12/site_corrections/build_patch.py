@@ -1,0 +1,123 @@
+"""Proposed corrections to four site pages, as a patch (Claude, 2026-12-17). Nothing in website/ is changed by this script.
+
+    python build_patch.py      writes site_corrections.patch and SITE_CORRECTIONS.md next to this file
+
+To apply after review, from the repository root:
+    git apply docs/pending_review/2026-12/site_corrections/site_corrections.patch
+Each edit names a start and an end marker that must occur exactly once in the page, so the script stops if a page has changed."""
+import io, os, re, subprocess, tempfile, html, shutil
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, *[".."] * 4)); E = []
+def ed(f, label, start, end, new, n=1): E.append((f, label, start, end, new, n))
+COR = "<strong>Correction, December 2026:</strong>"
+L4 = ("Level 4 depends on the potential. In the plane with equal masses we get 5,914 for 1/r³, 1/r⁴, Yukawa and a generic power of r, "
+      "but 5,895 for 1/r² and 5,453 for log r (computed, not proved).")
+
+# ------------------------------------------------------------------ home page
+ed("index.html", "Quantum callout", '<h3>Quantum Extension (April 2026)</h3>', 'polynomial potentials show no quantum correction.</p>',
+   '<h3>Quantum Extension (April 2026, corrected December 2026)</h3>\n'
+   '      <p>Replacing the Poisson bracket with the Moyal bracket (ℏ-deformation) does not change the dimensions. The quantum algebra gives <span class="qseq">[3, 6, 17, 116]</span>, the same as the classical one, for every potential checked.</p>\n'
+   '      <p style="margin-top:0.8rem;"><strong>Correction:</strong> this page used to report <span class="qseq">[3, 6, 17, 117]</span> and a "117th generator" for singular potentials. That came from an error in our code, which cut the Moyal series off too early. With the cut-off corrected, the same code gives 116.</p>')
+ed("index.html", "OEIS callout, sentence on 1/r²", 'Our modular computations agree with his value, and give the same number for 1/r² and 1/r³, where it is not yet proved.', None,
+   'Our modular computations agree with his value.</p>\n'
+   f'      <p style="margin-top:0.8rem;">{COR} this page used to say that 1/r² gives the same number. It does not. {L4}')
+ed("index.html", "Neural callout, heading", '<h3 style="color: var(--cyan);">Neural-Network Universality (April 2026)</h3>', None,
+   '<h3 style="color: var(--cyan);">Neural-Network Universality (April 2026, corrected December 2026)</h3>')
+ed("index.html", "Neural callout, classes", 'Sweeping the coupling operator', "breaks it down to dim 62.</p>",
+   'Sweeping the coupling operator gives <span class="highlight">three values</span> at L=3: 119 (gradient, Fisher, plain Hessian, cubic, natural gradient, cross-entropy), 117 (directional, gradient·sum) and 47 (Hessian, full Hessian, symmetric, loss power).</p>\n'
+   '      <p style="margin-top:0.8rem;">The physical class <span class="qseq">116</span> sits inside this neural ladder (between 117 and 47), making the three-body algebra a literal benchmark inside the broader landscape of pairwise-Hamiltonian algebras.</p>\n'
+   f'      <p style="margin-top:0.8rem;">{COR} this page used to list seven classes (119, 115, 111, 104, 87, 62, 47). Those were floating-point ranks. Computed exactly, 115, 111, 104, 87 and 62 do not occur, and cross-entropy gives 119. The statement that MSE and L1 share a class is withdrawn: the L1 loss had been coded as the squared loss.</p>')
+
+# ------------------------------------------------------------------ about page
+ed("about.html", "Quantum and machine-learning bullet", 'Replacing the Poisson bracket with the Moyal bracket adds exactly', 'produces seven distinct universality classes.',
+   'Replacing the Poisson bracket with the Moyal bracket leaves the sequence at <code>[3, 6, 17, 116]</code> (an earlier <code>[3, 6, 17, 117]</code> came from an error in our code; corrected December 2026). '
+   'SGD-with-momentum on a 3-layer linear network defines a Hamiltonian whose pairwise gradient-product algebra gives <code>[3, 6, 17, 119]</code>; varying the coupling gives three values at level 3: 119, 117 and 47 (an earlier list of seven came from floating-point ranks).')
+
+# ------------------------------------------------------------------ neural article page
+ed("article.html", "Subtitle and notice", '<div class="subtitle">Why SGD produces richer algebras than gravity: seven universality classes at L=3.</div>', None,
+   '<div class="subtitle">Why SGD produces richer algebras than gravity.</div>\n'
+   f'  <div class="subtitle" style="margin-top:0.6rem;">{COR} the article below reports seven classes at L=3 (119, 115, 111, 104, 87, 62, 47). Those were floating-point ranks. Computed exactly there are three: 119, 117 and 47, and cross-entropy gives 119. The article itself has not been revised yet.</div>')
+
+# ------------------------------------------------------------------ tracker
+T = "tracker.html"; WD = "<strong>Withdrawn, December 2026.</strong>"
+ed(T, "Sidebar, quantum sequence", '<span style="color:var(--text-dim)">Quantum:</span>', '[3, 6, 17, 117]</span>',
+   '<span style="color:var(--text-dim)">Quantum:</span>\n          <span style="font-weight:600; color:var(--violet)">[3, 6, 17, 116]</span>')
+ed(T, "Timeline, April 2026 entry, title", '<div class="timeline-title">Quantum Algebra Complete: [3, 6, 17, 117]</div>', None,
+   '<div class="timeline-title">Quantum Algebra: [3, 6, 17, 117] reported (withdrawn December 2026)</div>')
+ed(T, "Timeline, April 2026 entry, text", 'Quantum universality classification: singular → +1, polynomial → +0.</div>', None,
+   f'Quantum universality classification: singular → +1, polynomial → +0. {COR} the +1 came from an error in our code (the Moyal series was cut off too early). The quantum sequence is [3, 6, 17, 116], the same as the classical one, and there is no 117th generator.</div>')
+ed(T, "Quantum table, four rows", '<td style="color:var(--violet); font-weight:600;">117</td><td>+1</td>', None, '<td style="color:var(--violet); font-weight:600;">116</td><td>+0</td>', n=4)
+ed(T, "Quantum table, note", '117th generator: sum-of-squares proof', '919 terms)',
+   f'{COR} this table used to show 117 (+1) for the four singular potentials, with a description of a "117th generator". The +1 came from an error in our code, which cut the Moyal series off too early. Recomputed, every row is +0.')
+ed(T, "Work item 5.1", 'Result: [3, 6, 17, 117], one extra dimension vs classical 116.', 'Engine: QuantumNBodyAlgebra with Moyal bracket.',
+   f'Result: [3, 6, 17, 116], the same as the classical algebra (line, plane and 3D). {COR} the earlier [3, 6, 17, 117] came from an error in QuantumNBodyAlgebra, which cut the Moyal series off too early.')
+ed(T, "Work item 5.2", 'Sum-of-squares proof: g = −(9/4)[(A−B)² + A²], negative semi-definite. Legendre P₃ (octupole) structure. Scaling degree −8.', 'Not conserved ([G,H]≠0).',
+   f'{WD} There is no 117th generator (see 5.1). The function described here earlier (sum of squares, octupole structure, 1/r¹⁴ divergence) was a product of the cut-off error.')
+ed(T, "Work item 5.3", 'Tested 1/r, 1/r², 1/r³, 1/r⁴ (all singular → +1)', 'load-bearing for quantum correction.',
+   f'{WD} Recomputed, no potential shows a quantum correction through level 3: singular and polynomial potentials alike give the classical dimensions.')
+ed(T, "Work item 5.4", 'The 117th generator is not conserved, so this route to an energy bound is closed.', None,
+   'This search started from the 117th generator, which does not exist (see 5.1).')
+ed(T, "Work item 5.5", 'Does N=4 quantum algebra also gain +1 at L2 or L3?', 'extends to higher N.',
+   'The question was whether N=4 also gains +1. N=3 gains nothing (see 5.1), so there is no prediction left to test.')
+ed(T, "Work item 5.6", 'quantum [3,6,17,117]. 2PN: −1/r − 1/r² − 1/r³ level 3 in progress locally.', None,
+   'quantum [3,6,17,116] (corrected December 2026; the earlier 117 was the cut-off error). 2PN: −1/r − 1/r² − 1/r³ gives the same, classical and quantum.')
+ed(T, "Systems table, 1/r⁴ row", 'Quantum: [3,6,17,117], singular class confirmed', None, 'Quantum: [3,6,17,116], same as classical')
+ed(T, "Planned paper 5", 'Quantum rank [3, 6, 17, 117] (+1 vs classical).', 'the 117th generator is not conserved.',
+   f'{WD} The quantum rank is [3, 6, 17, 116], the same as the classical one. The +1 and the 117th generator came from an error in quantum_algebra.py, so this paper has no result to report.')
+ed(T, "Universality conjecture, update paragraph", '<strong>Update, December 2026:</strong> (1) used to claim infinite GK dimension', 'only r² is known to close.</p>',
+   '<strong>Update, December 2026:</strong> (1) used to claim infinite GK dimension, which is wrong. Part (3) holds for three bodies through level 3, in every case computed. Beyond that it fails (modular ranks, not proofs). '
+   'At level 4 in the plane the dimension depends on the potential: 5,914 for 1/r, 1/r³, 1/r⁴, Yukawa and a generic power of r, but 5,895 for 1/r² and 5,453 for log r. In 3D, 1/r again gives 5,914. '
+   'On a line, counting all orderings of the bodies, level 4 for 1/r is 5,026 for equal masses and 5,042 for generic ones. For four bodies at level 3 with equal masses, log r gives 1,186 in the plane where 1/r gives 1,260. '
+   'For five bodies at level 3, 1/r gives 6,000 in the plane and 5,965 on a line (all orderings). The old claim that regular potentials give finite algebras is also wrong: in the plane, only r² is known to close.</p>')
+ed(T, "Universality conjecture, evidence item", 'd-independence (d=1,2,3) through level 3</div>', None, 'd-independence (d=1,2,3) through level 3 for N=3 and N=4 (1/r)</div>')
+ed(T, "Universality conjecture, evidence item", 'Potential-type invariance (5+ types)</div>', None, 'Potential-type invariance for N=3 through level 3</div>')
+ed(T, "Quantum universality conjecture", '<h4>Quantum Universality Conjecture (April 2026)</h4>', 'log(r): [3,6,17,117] confirmed (d=1)</div>',
+   '<h4>Quantum Universality Conjecture (April 2026): withdrawn December 2026</h4>\n'
+   '        <p>The conjecture said that for singular potentials the quantum Moyal bracket algebra is exactly one dimension larger than the classical one at level 3. <strong>It is withdrawn.</strong> '
+   'The +1 came from an error in our code, which cut the Moyal series off too early; with that cut-off the bracket does not even satisfy the Jacobi identity. Recomputed with a second engine, and with our own code corrected, the quantum dimensions equal the classical ones for every potential tried.</p>\n'
+   '        <div class="evidence-grid">\n'
+   '          <div class="evidence"><span class="check">✓</span> 1/r: [3,6,17,116], same as classical (line, plane, 3D)</div>\n'
+   '          <div class="evidence"><span class="check">✓</span> 1/r², 1/r³, log(r): same as classical (line, plane, 3D)</div>\n'
+   '          <div class="evidence"><span class="check">✓</span> 1/r⁴: same as classical (line)</div>\n'
+   '          <div class="evidence"><span class="check">✓</span> r², r⁴: same as classical</div>\n'
+   '          <div class="evidence"><span class="check">✓</span> Jacobi identity: fails with the old cut-off, holds with the corrected one</div>\n'
+   '          <div class="evidence"><span class="pending">○</span> N=4 quantum not tested</div>')
+ed(T, "Prediction P2", 'all confirmed [6, 14, 62] (Apr 1, 2026)</div>', None,
+   'all confirmed [6, 14, 62] (Apr 1, 2026). At level 3, 1/r² and 1/r³ give 1,260 like 1/r, but log r gives 1,186 in the plane (December 2026)</div>')
+ed(T, "Prediction P3", '<div class="evidence"><span class="check">✓</span> <strong>P3:</strong>', 'also 1/r³)</div>',
+   '<div class="evidence"><span class="pending">✗</span> <strong>P3:</strong> failed. d(4) for 1/r² is 5,895, not the 5,914 of 1/r (December 2026). The match reported in July counted formulas with 1/r as a free symbol, not functions. 1/r³ does give 5,914</div>')
+ed(T, "Work item 4.3", 'Our modular computations support the result and give the same value for 1/r² and 1/r³, where no proof is known yet.', None,
+   f'Our modular computations support the result. {COR} they do not give the same value for 1/r². {L4}')
+ed(T, "Level-3 structure note", '40 null generators: 32 syzygies + 8 momentum zeros', None,
+   '40 linear relations among the 156 brackets (the earlier split into 32 syzygies + 8 momentum zeros was not real: no bracket is zero)')
+ed(T, "Work item 2.2", 'Paper 3 prediction #2 confirmed: potential invariance holds at N=4.', None,
+   'Paper 3 prediction #2 confirmed through level 2. At level 3, log r differs: 1,186 against 1,260 in the plane (December 2026).')
+ed(T, "Scaling table note", 'N=5→5965. The early guess', None, 'N=5→5965 on a line (6,000 in the plane, December 2026). The early guess')
+ed(T, "Evidence matrix, mass row", '<td class="inv-yes">✓ Invariant</td><td class="inv-yes">✓ (3 configs)</td>', None, '<td class="inv-yes">✓ to level 3</td><td class="inv-yes">✓ (3 configs)</td>')
+ed(T, "Evidence matrix, dimension row", '<td class="inv-yes">✓ Invariant</td><td class="inv-yes">✓ Invariant</td><td class="inv-unknown">d=1 only</td>', None,
+   '<td class="inv-yes">✓ to level 3</td><td class="inv-yes">✓ to level 3 (1/r)</td><td class="inv-unknown">differs at N=5, level 3</td>')
+ed(T, "Evidence matrix, potential row", '<td class="inv-yes">✓ Invariant</td><td class="inv-yes">✓ Confirmed</td><td class="inv-unknown">1/r only</td>', None,
+   '<td class="inv-yes">✓ to level 3</td><td class="inv-yes">✓ to level 2; log r differs at level 3</td><td class="inv-unknown">1/r only</td>')
+
+# ------------------------------------------------------------------ build
+def plain(s): s = re.sub(r"</t[dh]>\s*<t[dh]", " | <td", s); s = re.sub(r"</(div|p|h\d)>", " ", s); return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", s))).strip()
+files = {}; doc = ["# Proposed site corrections (draft for Brian's review)", "",
+    "**Status: draft, nothing applied or deployed. Written by Claude, 2026-12-17.** Source of every number: `../PHASE2_RESULTS.md`.", "",
+    "The patch `site_corrections.patch` holds exactly the edits below. `build_patch.py` rebuilds both files; to drop an edit, delete its `ed(...)` line and rerun.", ""]
+tmp = tempfile.mkdtemp(); count = {}
+for f, label, start, end, new, n in E:
+    if f not in files:
+        files[f] = io.open(os.path.join(ROOT, "website", f), encoding="utf-8", newline="").read(); os.makedirs(os.path.join(tmp, "a", "website"), exist_ok=True)
+        io.open(os.path.join(tmp, "a", "website", f), "w", encoding="utf-8", newline="").write(files[f])
+    s = files[f]; assert s.count(start) == n, f"{f}: {label}: start marker found {s.count(start)} times, expected {n}"
+    if n > 1: old = start; s = s.replace(start, new)
+    else:
+        i = s.index(start); j = (s.index(end, i) + len(end)) if end else i + len(start); old = s[i:j]; assert "\n" not in old or end, label
+        s = s[:i] + new.replace("\n", "\r\n" if "\r\n" in files[f] else "\n") + s[j:]
+    files[f] = s; count[f] = count.get(f, 0) + 1
+    doc += [f"### {len(doc) and sum(1 for d in doc if d.startswith('### ')) + 1}. `{f}`: {label}" + (f" ({n} places)" if n > 1 else ""), "", "**Before:** " + plain(old), "", "**After:** " + plain(new), ""]
+os.makedirs(os.path.join(tmp, "b", "website"), exist_ok=True)
+for f, s in files.items(): io.open(os.path.join(tmp, "b", "website", f), "w", encoding="utf-8", newline="").write(s)
+p = subprocess.run(["git", "-c", "core.autocrlf=false", "diff", "--no-index", "--no-prefix", "a", "b"], cwd=tmp, capture_output=True); assert p.returncode in (0, 1), p.stderr
+io.open(os.path.join(HERE, "site_corrections.patch"), "wb").write(p.stdout); io.open(os.path.join(HERE, "SITE_CORRECTIONS.md"), "w", encoding="utf-8", newline="\n").write("\n".join(doc)); shutil.rmtree(tmp)
+c = subprocess.run(["git", "apply", "--check", os.path.join(HERE, "site_corrections.patch")], cwd=ROOT, capture_output=True, text=True)
+print(f"{len(E)} edits:", ", ".join(f"{f} {k}" for f, k in count.items())); print("patch applies cleanly" if c.returncode == 0 else "PATCH DOES NOT APPLY:\n" + c.stderr)

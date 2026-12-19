@@ -1,0 +1,7 @@
+prime 2147483647
+1PN  -1/r - 1/r^2            d=1 fixed classical [3, 6, 17, 116]  quantum [3, 6, 17, 116] [1 s]
+1PN  -1/r - 1/r^2            d=1 any   classical [3, 6, 17, 116]  quantum [3, 6, 17, 116] [2 s]
+1PN  -1/r - 1/r^2            d=2 any   classical [3, 6, 17, 116]  quantum [3, 6, 17, 116] [53 s]
+2PN  -1/r - 1/r^2 - 1/r^3    d=1 fixed classical [3, 6, 17, 116]  quantum [3, 6, 17, 116] [56 s]
+2PN  -1/r - 1/r^2 - 1/r^3    d=1 any   classical [3, 6, 17, 116]  quantum [3, 6, 17, 116] [59 s]
+2PN  -1/r - 1/r^2 - 1/r^3    d=2 any   classical [3, 6, 17, 116]  quantum [3, 6, 17, 116] [172 s]

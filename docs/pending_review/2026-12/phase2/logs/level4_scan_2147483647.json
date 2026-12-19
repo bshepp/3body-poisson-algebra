@@ -1,0 +1,418 @@
+[
+{
+"name": "control 1/r^2 by roots",
+"dims": [
+3,
+6,
+17,
+116,
+5895
+],
+"expected": 5895,
+"prime": 2147483647,
+"masses": "equal"
+},
+{
+"name": "generic exponent A",
+"dims": [
+3,
+6,
+17,
+116,
+5914
+],
+"expected": null,
+"prime": 2147483647,
+"masses": "equal"
+},
+{
+"name": "r^5",
+"dims": [
+3,
+6,
+17,
+116,
+5914
+],
+"expected": null,
+"prime": 2147483647,
+"masses": "equal"
+},
+{
+"name": "r^6",
+"dims": [
+3,
+6,
+17,
+116,
+5842
+],
+"expected": null,
+"prime": 2147483647,
+"masses": "equal"
+},
+{
+"name": "r^(1/2)",
+"dims": [
+3,
+6,
+17,
+116,
+5914
+],
+"expected": null,
+"prime": 2147483647,
+"masses": "equal"
+},
+{
+"name": "1/r^(1/2)",
+"dims": [
+3,
+6,
+17,
+116,
+5914
+],
+"expected": null,
+"prime": 2147483647,
+"masses": "equal"
+},
+{
+"name": "1/r, 2:3:7",
+"dims": [
+3,
+6,
+17,
+116,
+5914
+],
+"expected": null,
+"prime": 2147483647,
+"masses": "(2, 3, 7)"
+},
+{
+"name": "1/r^2, 2:3:7",
+"dims": [
+3,
+6,
+17,
+116,
+5896
+],
+"expected": null,
+"prime": 2147483647,
+"masses": "(2, 3, 7)"
+},
+{
+"name": "1/r^5",
+"dims": [
+3,
+6,
+17,
+116,
+5914
+],
+"expected": null,
+"prime": 2147483647,
+"masses": "equal"
+},
+{
+"name": "1/r^3",
+"dims": [
+3,
+6,
+17,
+116,
+5914
+],
+"expected": 5914,
+"prime": 2147483647,
+"masses": "equal"
+},
+{
+"name": "1/r^4",
+"dims": [
+3,
+6,
+17,
+116,
+5914
+],
+"expected": 5914,
+"prime": 2147483647,
+"masses": "equal"
+},
+{
+"name": "r^7",
+"dims": [
+3,
+6,
+17,
+116,
+5914
+],
+"expected": null,
+"prime": 2147483647,
+"masses": "equal"
+},
+{
+"name": "r^8",
+"dims": [
+3,
+6,
+17,
+116,
+5914
+],
+"expected": null,
+"prime": 2147483647,
+"masses": "equal"
+},
+{
+"name": "r^(3/2)",
+"dims": [
+3,
+6,
+17,
+116,
+5914
+],
+"expected": null,
+"prime": 2147483647,
+"masses": "equal"
+},
+{
+"name": "r^(5/2)",
+"dims": [
+3,
+6,
+17,
+116,
+5914
+],
+"expected": null,
+"prime": 2147483647,
+"masses": "equal"
+},
+{
+"name": "r^(7/2)",
+"dims": [
+3,
+6,
+17,
+116,
+5914
+],
+"expected": null,
+"prime": 2147483647,
+"masses": "equal"
+},
+{
+"name": "1/r^(3/2)",
+"dims": [
+3,
+6,
+17,
+116,
+5914
+],
+"expected": null,
+"prime": 2147483647,
+"masses": "equal"
+},
+{
+"name": "1/r^(5/2)",
+"dims": [
+3,
+6,
+17,
+116,
+5914
+],
+"expected": null,
+"prime": 2147483647,
+"masses": "equal"
+},
+{
+"name": "r^(1/5)",
+"dims": [
+3,
+6,
+17,
+116,
+5914
+],
+"expected": null,
+"prime": 2147483647,
+"masses": "equal"
+},
+{
+"name": "1/r^(7/5)",
+"dims": [
+3,
+6,
+17,
+116,
+5914
+],
+"expected": null,
+"prime": 2147483647,
+"masses": "equal"
+},
+{
+"name": "generic exponent B",
+"dims": [
+3,
+6,
+17,
+116,
+5914
+],
+"expected": null,
+"prime": 2147483647,
+"masses": "equal"
+},
+{
+"name": "1/r^6",
+"dims": [
+3,
+6,
+17,
+116,
+5914
+],
+"expected": null,
+"prime": 2147483647,
+"masses": "equal"
+},
+{
+"name": "r, 2:3:7",
+"dims": [
+3,
+6,
+17,
+116,
+5838
+],
+"expected": null,
+"prime": 2147483647,
+"masses": "(2, 3, 7)"
+},
+{
+"name": "r^3, 2:3:7",
+"dims": [
+3,
+6,
+17,
+116,
+5878
+],
+"expected": null,
+"prime": 2147483647,
+"masses": "(2, 3, 7)"
+},
+{
+"name": "r^4, 2:3:7",
+"dims": [
+3,
+6,
+17,
+116,
+4895
+],
+"expected": null,
+"prime": 2147483647,
+"masses": "(2, 3, 7)"
+},
+{
+"name": "generic exponent A, 2:3:7",
+"dims": [
+3,
+6,
+17,
+116,
+5914
+],
+"expected": null,
+"prime": 2147483647,
+"masses": "(2, 3, 7)"
+},
+{
+"name": "1/r^3, 2:3:7",
+"dims": [
+3,
+6,
+17,
+116,
+5914
+],
+"expected": null,
+"prime": 2147483647,
+"masses": "(2, 3, 7)"
+},
+{
+"name": "1/r + r",
+"dims": [
+3,
+6,
+17,
+116,
+5914
+],
+"expected": null,
+"prime": 2147483647,
+"masses": "equal"
+},
+{
+"name": "r + r^3",
+"dims": [
+3,
+6,
+17,
+116,
+5914
+],
+"expected": null,
+"prime": 2147483647,
+"masses": "equal"
+},
+{
+"name": "1/r + log r",
+"dims": [
+3,
+6,
+17,
+116,
+5914
+],
+"expected": null,
+"prime": 2147483647,
+"masses": "equal"
+},
+{
+"name": "1/r^2 + r^4",
+"dims": [
+3,
+6,
+17,
+116,
+5914
+],
+"expected": null,
+"prime": 2147483647,
+"masses": "equal"
+},
+{
+"name": "r^4 + r^6",
+"dims": [
+3,
+6,
+17,
+116,
+5914
+],
+"expected": null,
+"prime": 2147483647,
+"masses": "equal"
+}
+]

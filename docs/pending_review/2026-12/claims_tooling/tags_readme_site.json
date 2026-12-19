@@ -1,0 +1,6252 @@
+[
+ {
+  "file": "website/about.html",
+  "line": 213,
+  "quote": "The pairwise Poisson algebra of the N-body problem, at four levels of depth.",
+  "claim_id": "NEW",
+  "value": "DEFINITION: pairwise Poisson algebra (title only)",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": "DEFINITION: pairwise Poisson algebra (title only)"
+ },
+ {
+  "file": "website/about.html",
+  "line": 228,
+  "quote": "There is no simple formula, and the motion is famously chaotic.",
+  "claim_id": "NEW",
+  "value": "three-body motion chaotic, no simple formula",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 230,
+  "quote": "<p class=\"seq\"><strong>3 → 6 → 17 → 116</strong></p>",
+  "claim_id": "A1",
+  "value": "headline sequence",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 231,
+  "quote": "Whether you use Newton's gravity, an inverse-square force, or an entirely different force law: the same numbers appear.",
+  "claim_id": "B1",
+  "value": "any force law gives same numbers",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 231,
+  "quote": "Whether the stars live in 1D, 2D, or 3D: the same numbers.",
+  "claim_id": "C3",
+  "value": "1D,2D,3D",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 231,
+  "quote": "Whether the stars live in 1D, 2D, or 3D: the same numbers.",
+  "claim_id": "A2",
+  "value": "line",
+  "setting": "line",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 231,
+  "quote": "Whether the stars live in 1D, 2D, or 3D: the same numbers.",
+  "claim_id": "A3",
+  "value": "3D",
+  "setting": "3D",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 231,
+  "quote": "Whether the masses are equal or wildly different: still the same numbers.",
+  "claim_id": "C2",
+  "value": "mass invariance",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 232,
+  "quote": "gives a different, much smaller sequence (<em>3 → 6 → 13 → 15</em>) that stops growing.",
+  "claim_id": "B6",
+  "value": "harmonic 3,6,13,15",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 232,
+  "quote": "Every other force we tested in two dimensions produces the universal pattern.",
+  "claim_id": "B11",
+  "value": "exceptional set only harmonic (conflicts with r^1,r^3 exceptions)",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 246,
+  "quote": "For gravity, the force goes as <code>1/r²</code>, where <code>r</code> is the distance.",
+  "claim_id": "NEW",
+  "value": "gravity force 1/r^2 (potential 1/r)",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 247,
+  "quote": "each adding the motion of two bodies to the potential between them: <code>H₁₂</code>, <code>H₁₃</code>, and <code>H₂₃</code>.",
+  "claim_id": "NEW",
+  "value": "DEFINITION: H_ij informal (kinetic of two bodies plus pair potential)",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": "DEFINITION: H_ij informal (kinetic of two bodies plus pair potential)"
+ },
+ {
+  "file": "website/about.html",
+  "line": 247,
+  "quote": "With three bodies, there are three pairs, so three pair energies",
+  "claim_id": "D1",
+  "value": "level 0 = 3",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 248,
+  "quote": "you end up with <strong>6 independent words</strong> at level 1.",
+  "claim_id": "A1",
+  "value": "level 1 = 6",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 249,
+  "quote": "Bracket all 6 of these with each other and you get <strong>17</strong> at level 2; bracket all 17 with each other and you get <strong>116</strong> at level 3.",
+  "claim_id": "NEW",
+  "value": "DEFINITION: level filtration informal (bracket all with each other)",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": "DEFINITION: level filtration informal (bracket all with each other)"
+ },
+ {
+  "file": "website/about.html",
+  "line": 249,
+  "quote": "you get <strong>17</strong> at level 2; bracket all 17 with each other and you get <strong>116</strong> at level 3.",
+  "claim_id": "A1",
+  "value": "17 and 116",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 250,
+  "quote": "<p class=\"seq\">dim = [3, 6, 17, 116]</p>",
+  "claim_id": "A1",
+  "value": "sequence",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 251,
+  "quote": "The gap between the \"real\" singular values and the numerical noise is enormous (ratios above 10⁹), and exact arithmetic gives the same counts.",
+  "claim_id": "A10",
+  "value": "gap above 1e9",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 264,
+  "quote": "The state lives in a <strong>phase space</strong> of dimension 2dN, where d is the spatial dimension and N = 3.",
+  "claim_id": "NEW",
+  "value": "phase space dimension 2dN",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 268,
+  "quote": "We start with the three pairwise Hamiltonians H₁₂, H₁₃, H₂₃ and build the <strong>Lie algebra they generate</strong>:",
+  "claim_id": "NEW",
+  "value": "DEFINITION: algebra generated by H_ij",
+  "setting": "several",
+  "strength": "flat",
+  "note": "DEFINITION: algebra generated by H_ij"
+ },
+ {
+  "file": "website/about.html",
+  "line": 272,
+  "quote": "<li>Level 2: level 1 plus all brackets within it, dimension 17</li>",
+  "claim_id": "NEW",
+  "value": "DEFINITION: level 2 = level 1 plus all brackets within it (level filtration)",
+  "setting": "several",
+  "strength": "flat",
+  "note": "DEFINITION: level 2 = level 1 plus all brackets within it (level filtration)"
+ },
+ {
+  "file": "website/about.html",
+  "line": 273,
+  "quote": "<li>Level 3: level 2 plus all brackets within it, dimension 116</li>",
+  "claim_id": "NEW",
+  "value": "DEFINITION: level 3 defined as level 2 plus brackets within it",
+  "setting": "several",
+  "strength": "flat",
+  "note": "DEFINITION: level 3 defined as level 2 plus brackets within it"
+ },
+ {
+  "file": "website/about.html",
+  "line": 275,
+  "quote": "the gap ratio σₖ/σₖ₊₁ exceeds 10⁹ at the transition, which agrees with the exact rank.",
+  "claim_id": "A10",
+  "value": "gap 1e9",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 277,
+  "quote": "The universality result (the same [3, 6, 17, 116] for 1/r, 1/r², 1/r³, log(r), generic masses, and dimensions d = 1, 2, 3)",
+  "claim_id": "B1",
+  "value": "universality list",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 277,
+  "quote": "the same [3, 6, 17, 116] for 1/r, 1/r², 1/r³, log(r), generic masses, and dimensions d = 1, 2, 3)",
+  "claim_id": "B2",
+  "value": "log",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 277,
+  "quote": "generic masses, and dimensions d = 1, 2, 3) is checked by running the computation across thousands of parameter configurations",
+  "claim_id": "C3",
+  "value": "d=1,2,3",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 277,
+  "quote": "checked by running the computation across thousands of parameter configurations in the <strong>Interactive Atlas</strong>",
+  "claim_id": "I2",
+  "value": "thousands of configurations",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 290,
+  "quote": "The pairwise Hamiltonians <code>Hᵢⱼ = |pᵢ|²/2mᵢ + |pⱼ|²/2mⱼ + mᵢmⱼ V(rᵢⱼ)</code> are elements of the <strong>Poisson algebra</strong> C∞(T*M).",
+  "claim_id": "NEW",
+  "value": "DEFINITION: H_ij = |p_i|^2/2m_i + |p_j|^2/2m_j + m_i m_j V(r_ij)",
+  "setting": "several",
+  "strength": "flat",
+  "note": "DEFINITION: H_ij = |p_i|^2/2m_i + |p_j|^2/2m_j + m_i m_j V(r_ij)"
+ },
+ {
+  "file": "website/about.html",
+  "line": 291,
+  "quote": "We compute the Lie subalgebra <code>𝔤 = Lie({Hᵢⱼ})</code> generated under the Poisson bracket, with the natural filtration:",
+  "claim_id": "NEW",
+  "value": "DEFINITION: g = Lie({H_ij})",
+  "setting": "several",
+  "strength": "flat",
+  "note": "DEFINITION: g = Lie({H_ij})"
+ },
+ {
+  "file": "website/about.html",
+  "line": 293,
+  "quote": "where <code>𝔤ₖ = 𝔤ₖ₋₁ + [𝔤ₖ₋₁, 𝔤ₖ₋₁]</code>. The dimension sequence <code>dim(𝔤ₖ)</code> = [3, 6, 17, 116] is the central result.",
+  "claim_id": "NEW",
+  "value": "DEFINITION: level filtration g_k = g_{k-1} + [g_{k-1},g_{k-1}]",
+  "setting": "several",
+  "strength": "flat",
+  "note": "DEFINITION: level filtration g_k = g_{k-1} + [g_{k-1},g_{k-1}]"
+ },
+ {
+  "file": "website/about.html",
+  "line": 293,
+  "quote": "The dimension sequence <code>dim(𝔤ₖ)</code> = [3, 6, 17, 116] is the central result.",
+  "claim_id": "A1",
+  "value": "sequence",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 296,
+  "quote": "Through level 3, the sequence is independent of the potential V(r) (for non-degenerate potentials), the spatial dimension d, mass ratios,",
+  "claim_id": "B1",
+  "value": "independence",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 296,
+  "quote": "the spatial dimension d, mass ratios, and charge configurations.",
+  "claim_id": "C3",
+  "value": "d",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 296,
+  "quote": "the spatial dimension d, mass ratios, and charge configurations.",
+  "claim_id": "C2",
+  "value": "mass",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 296,
+  "quote": "the spatial dimension d, mass ratios, and charge configurations.",
+  "claim_id": "C4",
+  "value": "charge",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 296,
+  "quote": "This suggests a purely combinatorial or representation-theoretic origin tied to the S₃ symmetry of the pair graph.",
+  "claim_id": "B7",
+  "value": "explained by symmetry",
+  "setting": "several",
+  "strength": "hedged",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 297,
+  "quote": "The harmonic potential V(r) = r² causes the algebra to <strong>close</strong> at dimension 15.",
+  "claim_id": "B6",
+  "value": "harmonic closes at 15",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 297,
+  "quote": "corresponds to the well-known superintegrability of the harmonic oscillator.",
+  "claim_id": "B7",
+  "value": "harmonic symmetry explanation",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 297,
+  "quote": "This is the only known closure",
+  "claim_id": "B11",
+  "value": "only closure (conflicts with r^1 closing at 5)",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 298,
+  "quote": "For N = 4 bodies the sequence is now exact through level 3: <code>[6, 14, 62, 1260]</code> (Apr 2026).",
+  "claim_id": "D4",
+  "value": "N=4",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 298,
+  "quote": "<code>L₀(N) = N(N−1)/2</code> (verified through N = 50)",
+  "claim_id": "D1",
+  "value": "L0",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 298,
+  "quote": "<code>L₁(N) = N(3N−5)/2</code> (verified through N = 26)",
+  "claim_id": "D2",
+  "value": "L1",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 298,
+  "quote": "<code>L₂(N) = N(4N²−9N+3)/2</code> for N ≥ 4 (the original cubic conjecture was falsified at N = 7 and superseded)",
+  "claim_id": "D3",
+  "value": "L2",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 298,
+  "quote": "Level 3 has no closed form yet.",
+  "claim_id": "D6",
+  "value": "level 3 formula open",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 300,
+  "quote": "Eigenvalues of the level-2 structure-constant tensor follow <strong>GUE-to-GSE</strong> level repulsion for the 1/r algebra and",
+  "claim_id": "G11",
+  "value": "spectral statistics",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 301,
+  "quote": "The 1/r² (Calogero–Moser) potential is exactly integrable yet produces the same sequence as Newtonian gravity.",
+  "claim_id": "H4",
+  "value": "CM integrable same sequence",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 301,
+  "quote": "The dimension sequence is therefore <em>not</em> a non-integrability certificate",
+  "claim_id": "H4",
+  "value": "not certificate",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 301,
+  "quote": "it is shared by every potential tested in the plane except r².",
+  "claim_id": "B11",
+  "value": "exceptions only r^2",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 302,
+  "quote": "adds exactly <em>one</em> generator at level 3 for every singular potential, giving <code>[3, 6, 17, 117]</code>.",
+  "claim_id": "E1",
+  "value": "quantum 117",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 302,
+  "quote": "whose pairwise gradient-product algebra gives <code>[3, 6, 17, 119]</code>",
+  "claim_id": "F1",
+  "value": "neural 119",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 302,
+  "quote": "varying the coupling produces seven distinct universality classes.",
+  "claim_id": "F2",
+  "value": "seven classes",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 302,
+  "quote": "The GUE log-gas (Dyson model for Riemann-zeta-zero spacings) lands on the universal <code>[3, 6, 17, 116]</code>.",
+  "claim_id": "H1",
+  "value": "GUE log-gas",
+  "setting": "line",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 302,
+  "quote": "lands on the universal <code>[3, 6, 17, 116]</code>.",
+  "claim_id": "B2",
+  "value": "log gas 116",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 305,
+  "quote": "has been reproduced end-to-end in <strong>Wolfram Language 14.3</strong>",
+  "claim_id": "A11",
+  "value": "Wolfram",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 305,
+  "quote": "The harmonic closure <code>[3, 6, 13, 15, 15]</code> is also confirmed through L=4 in the same oracle.",
+  "claim_id": "B6",
+  "value": "harmonic",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/about.html",
+  "line": 305,
+  "quote": "The result therefore stands on three separate systems",
+  "claim_id": "A11",
+  "value": "three CAS",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/article.html",
+  "line": 255,
+  "quote": "Why SGD produces richer algebras than gravity: seven universality classes at L=3.",
+  "claim_id": "F2",
+  "value": "seven neural classes",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/article.html",
+  "line": 255,
+  "quote": "Why SGD produces richer algebras than gravity",
+  "claim_id": "F1",
+  "value": "neural algebra richer than gravity (119 vs 116)",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/datasets.html",
+  "line": 351,
+  "quote": "Thirteen Parquet tables (993 rows total) covering dimension sequences across N, d, potentials, masses, and charges",
+  "claim_id": "I1",
+  "value": "13 tables, 993 rows (README says 997)",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/datasets.html",
+  "line": 351,
+  "quote": "algebra structure (structure constants, Killing forms, irrep decomposition); convergence statistics; and quantum/contextuality probes.",
+  "claim_id": "G10",
+  "value": "structure constants, Killing forms",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/datasets.html",
+  "line": 351,
+  "quote": "convergence statistics; and quantum/contextuality probes.",
+  "claim_id": "H3",
+  "value": "contextuality probes",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/datasets.html",
+  "line": 705,
+  "quote": "Cumulative L3 dimension vs N, colored by potential family. Most points cluster on 116 (universal sequence).",
+  "claim_id": "A1",
+  "value": "most points 116",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/datasets.html",
+  "line": 745,
+  "quote": "L3 dimension per named physical system; reference line at the universal 116.",
+  "claim_id": "C7",
+  "value": "physical systems vs 116",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/datasets.html",
+  "line": 767,
+  "quote": "Level-3 dimension per coupling type; physics reference line at 116. Each color is a universality class at L=3.",
+  "claim_id": "F2",
+  "value": "neural universality classes",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/datasets.html",
+  "line": 814,
+  "quote": "L3 dimension per charge configuration; deviations from 116 highlight mixed-sign departures.",
+  "claim_id": "C4",
+  "value": "charge sensitivity",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/datasets.html",
+  "line": 836,
+  "quote": "Level-4 lower bound vs sample count, grouped by phase-space configuration.",
+  "claim_id": "A8",
+  "value": "level 4 lower bound",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/datasets.html",
+  "line": 905,
+  "quote": "Maximum |S| per (stratum, variant) with classical bound (2.0) and Tsirelson bound (2√2) reference lines.",
+  "claim_id": "H3",
+  "value": "CHSH Bell test",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/datasets.html",
+  "line": 955,
+  "quote": "Percent of phase-space points achieving rank 116 per atlas configuration.",
+  "claim_id": "I2",
+  "value": "rank 116 per atlas config",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/datasets.html",
+  "line": 990,
+  "quote": "Sparsity of the structure-constant tensor per potential: number of nonzero C^k_ij entries vs algebra dimension.",
+  "claim_id": "G10",
+  "value": "structure constants",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/datasets.html",
+  "line": 1002,
+  "quote": "Structure constant sparsity (color: green=nilpotent, cyan=solvable, amber=other)",
+  "claim_id": "G10",
+  "value": "nilpotent solvable",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/README.md",
+  "line": 4,
+  "quote": "[OEIS A395423](https://oeis.org/A395423) submission, one interactive widget",
+  "claim_id": "A17",
+  "value": "OEIS",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/README.md",
+  "line": 55,
+  "quote": "| §5      | The dimension sequence $a(n)$ (3, 6, 17, 116)                  | ✅ |",
+  "claim_id": "A1",
+  "value": "sequence",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/README.md",
+  "line": 54,
+  "quote": "| §4      | $L_0,\\ L_{n+1}=[L_0,L_n]$: building the algebra                | ✅ |",
+  "claim_id": "NEW",
+  "value": "DEFINITION: level filtration L_{n+1}=[L_0,L_n] (differs from index.html L_{n+1}=L_n+{L_0,L_n} and about.html g_k=g_{k-1}+[g_{k-1},g_{k-1}])",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": "DEFINITION: level filtration L_{n+1}=[L_0,L_n] (differs from index.html L_{n+1}=L_n+{L_0,L_n} and about.html g_k=g_{k-1}+[g_{k-1},g_{k-1}])"
+ },
+ {
+  "file": "explainer/README.md",
+  "line": 53,
+  "quote": "| §3      | Pairwise potentials $H_{ij}=V(r_{ij})$                         | ✅ |",
+  "claim_id": "NEW",
+  "value": "DEFINITION: H_ij = V(r_ij) (no masses; differs from index.html H_ij=m_i m_j V)",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": "DEFINITION: H_ij = V(r_ij) (no masses; differs from index.html H_ij=m_i m_j V)"
+ },
+ {
+  "file": "explainer/README.md",
+  "line": 57,
+  "quote": "| §7      | Spatial dimension $d\\in\\{1,2,3\\}$                              | ✅ |",
+  "claim_id": "C3",
+  "value": "d=1,2,3",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/README.md",
+  "line": 59,
+  "quote": "| §9      | SVD rank gap $>10^9$ (exact rank is proved over ℚ)             | ✅ |",
+  "claim_id": "A10",
+  "value": "gap >1e9 and exact rank proved over Q",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/README.md",
+  "line": 60,
+  "quote": "| §10     | The frontier: $a(4)=5914$ (McKone), and $a(5)$                 | ✅ |",
+  "claim_id": "A5",
+  "value": "a(4)",
+  "setting": "plane",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 22,
+  "quote": "<span class=\"seq\">3, 6, 17, 116, &hellip;</span></p>",
+  "claim_id": "A1",
+  "value": "sequence",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 35,
+  "quote": "Three point masses move in a plane, pulling on each other through Newtonian",
+  "claim_id": "NEW",
+  "value": "setting: plane gravity",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 166,
+  "quote": "$$ H_{ij}(\\mathbf q) \\;=\\; m_i\\, m_j\\, V\\!\\left(r_{ij}\\right),",
+  "claim_id": "NEW",
+  "value": "DEFINITION: H_ij = m_i m_j V(r_ij) (potential only, no kinetic)",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": "DEFINITION: H_ij = m_i m_j V(r_ij) (potential only, no kinetic)"
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 169,
+  "quote": "$H = \\tfrac12 \\sum p_i^2/m_i + \\sum_{i<j} H_{ij}$,",
+  "claim_id": "NEW",
+  "value": "DEFINITION: full Hamiltonian = kinetic + sum H_ij",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": "DEFINITION: full Hamiltonian = kinetic + sum H_ij"
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 193,
+  "quote": "$$ L_0 \\;=\\; \\operatorname{span}\\{\\, H_{12},\\; H_{13},\\; H_{23}\\,\\}, \\qquad \\dim L_0 = 3. $$",
+  "claim_id": "NEW",
+  "value": "L0 span of 3 H_ij",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": "DEFINITION: L0 span of 3 H_ij"
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 201,
+  "quote": "$$ L_{n+1} \\;=\\; L_n \\;+\\; \\{\\, L_0,\\; L_n\\,\\}. $$",
+  "claim_id": "NEW",
+  "value": "DEFINITION: level filtration L_{n+1} = L_n + {L_0, L_n}",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": "DEFINITION: level filtration L_{n+1} = L_n + {L_0, L_n}"
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 203,
+  "quote": "dimension $a(n) = \\dim L_n$ is exactly what A395423 records.",
+  "claim_id": "NEW",
+  "value": "DEFINITION: a(n)=dim L_n",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": "DEFINITION: a(n)=dim L_n"
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 218,
+  "quote": "The level-3 jump from 17 to 116 is where the algebra reveals it is",
+  "claim_id": "A1",
+  "value": "17 to 116",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 219,
+  "quote": "genuinely non-trivial. Beyond that, level 4 is currently only known by",
+  "claim_id": "A8",
+  "value": "level 4 only a numerical lower bound (out of date vs a(4)=5914 proved in section 10)",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 220,
+  "quote": "a numerical lower bound, computed by lambdifying every level-4",
+  "claim_id": "A8",
+  "value": "level 4 lower bound",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 221,
+  "quote": "generator and taking an SVD on a 200,000-point sample of phase space.",
+  "claim_id": "NEW",
+  "value": "200,000-point sample",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 230,
+  "quote": "$$ a(0),\\, a(1),\\, a(2),\\, a(3) \\;=\\; 3,\\; 6,\\; 17,\\; 116. $$",
+  "claim_id": "A1",
+  "value": "sequence for V=1/r",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 231,
+  "quote": "The remarkable empirical fact is that <em>almost every</em> two-body",
+  "claim_id": "B1",
+  "value": "almost every potential gives same four terms",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 233,
+  "quote": "comparison: among the potentials charted, only the harmonic potential",
+  "claim_id": "B6",
+  "value": "harmonic departs at level 2 (13 not 17)",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 234,
+  "quote": "$V(r) = r^2$ departs, at level 2 (dimension 13, not 17), and its",
+  "claim_id": "B6",
+  "value": "harmonic 13",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 235,
+  "quote": "algebra closes at dimension 15 one level later. Two further",
+  "claim_id": "B6",
+  "value": "closes at 15",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 237,
+  "quote": "outside this chart: $V(r) = r$ closes even sooner, at dimension 5,",
+  "claim_id": "B8",
+  "value": "r^1 closes at 5",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 238,
+  "quote": "and $V(r) = r^3$ departs onto a different, still-growing",
+  "claim_id": "B9",
+  "value": "r^3 departs at level 3",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 236,
+  "quote": "integer-power potentials are exceptional in the same way but sit",
+  "claim_id": "B11",
+  "value": "exceptional set r, r^2, r^3",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 244,
+  "quote": "Bars are linear in dimension up to 116. Newton, Calogero–Moser, $1/r^3$,",
+  "claim_id": "B1",
+  "value": "potentials sharing sequence",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 245,
+  "quote": "log, and Yukawa all share the sequence 3, 6, 17, 116.",
+  "claim_id": "B3",
+  "value": "Yukawa and log",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 245,
+  "quote": "log, and Yukawa all share the sequence 3, 6, 17, 116.",
+  "claim_id": "B2",
+  "value": "log",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 246,
+  "quote": "The harmonic case caps out at dim 15 because every $H_{ij} = m_i m_j r_{ij}^2$",
+  "claim_id": "B6",
+  "value": "harmonic closes because polynomial degree 2",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 247,
+  "quote": "is a polynomial of degree 2, and the bracket of two quadratics is",
+  "claim_id": "B7",
+  "value": "mechanism for closure",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 248,
+  "quote": "another quadratic. Universality and its exceptions are the",
+  "claim_id": "B13",
+  "value": "mechanism",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 259,
+  "quote": "$\\,1/r$, $1/r^2$, and $\\log r$ contributions:",
+  "claim_id": "B4",
+  "value": "mixtures",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 272,
+  "quote": "does not. Every singular potential we have tested lands on the",
+  "claim_id": "B1",
+  "value": "universality singular potentials",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 273,
+  "quote": "same sequence $\\bigl[3,\\,6,\\,17,\\,116\\bigr]$: Newton,",
+  "claim_id": "B4",
+  "value": "same sequence",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 274,
+  "quote": "Calogero&ndash;Moser, Yukawa, log, $1/r^3$, and arbitrary positive",
+  "claim_id": "B3",
+  "value": "Yukawa log 1/r^3",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 274,
+  "quote": "Calogero&ndash;Moser, Yukawa, log, $1/r^3$, and arbitrary positive",
+  "claim_id": "B4",
+  "value": "mixtures give same sequence",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 284,
+  "quote": "geometry. The same Lie algebra grows out of three particles on a",
+  "claim_id": "C3",
+  "value": "same algebra in d=1,2,3",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 285,
+  "quote": "line, three particles in a plane, and three particles in space.",
+  "claim_id": "A2",
+  "value": "line",
+  "setting": "line",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 285,
+  "quote": "line, three particles in a plane, and three particles in space.",
+  "claim_id": "A3",
+  "value": "3D",
+  "setting": "3D",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 298,
+  "quote": "$\\bigl[3,6,17,116\\bigr]$ for $d=1, 2, 3$. The dimension is",
+  "claim_id": "C3",
+  "value": "d=1,2,3",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 299,
+  "quote": "controlled by the combinatorics of pairs $(i,j)$, not by where",
+  "claim_id": "NEW",
+  "value": "dimension controlled by combinatorics of pairs",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 309,
+  "quote": "a buggy version of <code>SymPy</code> miscounted level 3 as 69 instead",
+  "claim_id": "C9",
+  "value": "SymPy bug 69",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 312,
+  "quote": "truth: the symbolic computation over $\\mathbb{Q}(m_1,m_2,m_3)$ proves",
+  "claim_id": "C1",
+  "value": "mass invariance proved generic",
+  "setting": "several",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 314,
+  "quote": "proper subvariety (none found; confirmed numerically at 25+ mass",
+  "claim_id": "C2",
+  "value": "mass ratios",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 315,
+  "quote": "ratios from $10^{-3}$ to $10^6$).",
+  "claim_id": "C2",
+  "value": "range",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 322,
+  "quote": "generic point yields $\\dim L_3 = 116$. The result is invariant",
+  "claim_id": "C2",
+  "value": "every generic mass point 116",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 323,
+  "quote": "under rescaling $m_i \\to \\lambda m_i$, swapping particle labels,",
+  "claim_id": "C2",
+  "value": "invariance",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 324,
+  "quote": "and on every line where two masses coincide.",
+  "claim_id": "C2",
+  "value": "two equal masses",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 342,
+  "quote": "The first 116 singular values decay slowly. Beyond index 116 they",
+  "claim_id": "A10",
+  "value": "SV gap",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 344,
+  "quote": "gap exceeds $10^9$ at every level (above $10^{10}$ at levels 0&ndash;2;",
+  "claim_id": "A10",
+  "value": "gap values",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 345,
+  "quote": "about $5\\times10^9$ at level 3, the $\\sigma_{116}/\\sigma_{117}$",
+  "claim_id": "A10",
+  "value": "level 3 gap 5e9",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 347,
+  "quote": "ranks over $\\mathbb{Q}$; this gap is a cross-check, not the proof.",
+  "claim_id": "A10",
+  "value": "exact ranks over Q",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 356,
+  "quote": "<h2><span class=\"num\">§10</span> The frontier: $a(4) = 5914$, and then $a(5)$</h2>",
+  "claim_id": "A5",
+  "value": "a(4)",
+  "setting": "plane",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 363,
+  "quote": "<code>[6, 14, 62, 1260]</code>.)",
+  "claim_id": "D4",
+  "value": "N=4 sequence",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 362,
+  "quote": "solved exactly through level 3 for $1/r$,",
+  "claim_id": "D4",
+  "value": "N=4 solved exactly",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 364,
+  "quote": "Level 4 produces 11,937 candidate brackets before any rank",
+  "claim_id": "A4",
+  "value": "level 4 candidate count 11,937",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 368,
+  "quote": "<a href=\"https://oeis.org/wiki/User:Robert_P._P._McKone\">Robert P. P. McKone</a>",
+  "claim_id": "A5",
+  "value": "a(4) proved by McKone",
+  "setting": "plane",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 369,
+  "quote": "settled it, for three equal masses in the plane with $V = 1/r$:",
+  "claim_id": "A5",
+  "value": "proved for equal masses planar 1/r",
+  "setting": "plane",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 373,
+  "quote": "His proof squeezes the answer from both sides. The brackets can be",
+  "claim_id": "NEW",
+  "value": "proof outline",
+  "setting": "plane",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 374,
+  "quote": "cut down to a family of 6,650 functions, and 736 exact relations",
+  "claim_id": "NEW",
+  "value": "6,650 functions, 736 relations",
+  "setting": "plane",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 375,
+  "quote": "among them leave at most 5,914. Sorting the brackets by how many",
+  "claim_id": "NEW",
+  "value": "upper bound",
+  "setting": "plane",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 377,
+  "quote": "large primes, shows there are at least 5,914.",
+  "claim_id": "NEW",
+  "value": "lower bound by mod-p ranks",
+  "setting": "plane",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 383,
+  "quote": "4,501 at 30,000 samples to 5,604 at 200,000 and never quite",
+  "claim_id": "A8",
+  "value": "old lower bounds",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 385,
+  "quote": "computations agree with it, and give the same number for $1/r^2$",
+  "claim_id": "A6",
+  "value": "5914 for 1/r^2 and 1/r^3",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 386,
+  "quote": "and $1/r^3$, where it is not yet proved. The new frontier is the",
+  "claim_id": "A6",
+  "value": "1/r^3",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 388,
+  "quote": "$561134 \\leq a(5) \\leq 17483832$. If you would like to help, the",
+  "claim_id": "A9",
+  "value": "a(5) bounds",
+  "setting": "plane",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "explainer/index.html",
+  "line": 397,
+  "quote": "Three bodies. One bracket. Five numbers. The rest is open.",
+  "claim_id": "A1",
+  "value": "five numbers",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/js/algebra_widget.js",
+  "line": 2,
+  "quote": "// Visualize L_0 → L_1 → L_2 → L_3 with cumulative dimensions 3, 6, 17, 116.",
+  "claim_id": "A1",
+  "value": "cumulative dims",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/js/algebra_widget.js",
+  "line": 16,
+  "quote": "desc: 'seed: the three pairwise Hamiltonians',",
+  "claim_id": "NEW",
+  "value": "DEFINITION: seed = three pairwise Hamiltonians",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": "DEFINITION: seed = three pairwise Hamiltonians"
+ },
+ {
+  "file": "explainer/js/algebra_widget.js",
+  "line": 22,
+  "quote": "desc: 'add {Hᵢⱼ, Hₖₗ} for sharing a body: three new mixed generators',",
+  "claim_id": "NEW",
+  "value": "level 1 = brackets of pairs sharing a body; 3 new",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/js/algebra_widget.js",
+  "line": 28,
+  "quote": "desc: 'iterate again: eleven independent new observables emerge',",
+  "claim_id": "A4",
+  "value": "level 2 new = 11",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "explainer/js/algebra_widget.js",
+  "line": 34,
+  "quote": "desc: 'level 3: ninety-nine new generators, the algebra is non-trivial',",
+  "claim_id": "A4",
+  "value": "level 3 new = 99",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "explainer/js/algebra_widget.js",
+  "line": 40,
+  "quote": "desc: 'level 4: 5,798 new generators, proved by Robert P. P. McKone (2026)',",
+  "claim_id": "A5",
+  "value": "level 4 = 5914 (5798 new)",
+  "setting": "plane",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "explainer/js/algebra_widget.js",
+  "line": 41,
+  "quote": "items: ['(equal masses, planar, V = 1/r; level 5 is open)']",
+  "claim_id": "A9",
+  "value": "level 5 open",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/js/dimseq_widget.js",
+  "line": 3,
+  "quote": "// 3,6,17,116 vs the harmonic exception 3,6,13,15.",
+  "claim_id": "A1",
+  "value": "harmonic exception",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/js/dimseq_widget.js",
+  "line": 13,
+  "quote": "{ label: '1/r  (Newton)',          color: '#b8410e', seq: [3, 6, 17, 116], note: 'universal' },",
+  "claim_id": "B1",
+  "value": "1/r",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/js/dimseq_widget.js",
+  "line": 14,
+  "quote": "{ label: '1/r² (Calogero–Moser)',  color: '#d77a2c', seq: [3, 6, 17, 116], note: 'integrable, same dim' },",
+  "claim_id": "H4",
+  "value": "CM integrable same dim",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/js/dimseq_widget.js",
+  "line": 15,
+  "quote": "{ label: '1/r³',                   color: '#c66',    seq: [3, 6, 17, 116], note: 'same dim' },",
+  "claim_id": "B1",
+  "value": "1/r^3",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/js/dimseq_widget.js",
+  "line": 16,
+  "quote": "{ label: 'log r',                  color: '#888',    seq: [3, 6, 17, 116], note: 'same dim' },",
+  "claim_id": "B2",
+  "value": "log",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/js/dimseq_widget.js",
+  "line": 17,
+  "quote": "{ label: 'e^(-r)/r (Yukawa)',      color: '#3aa0ff', seq: [3, 6, 17, 116], note: 'same dim' },",
+  "claim_id": "B3",
+  "value": "Yukawa",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/js/dimseq_widget.js",
+  "line": 18,
+  "quote": "{ label: 'r²  (harmonic)',         color: '#7bc94c', seq: [3, 6, 13, 15],   note: 'closes at 15 after level 3' }",
+  "claim_id": "B6",
+  "value": "harmonic",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/js/frontier_widget.js",
+  "line": 11,
+  "quote": "{ label: '30K samples', v: 4501, note: 'numerical SVD' },",
+  "claim_id": "A8",
+  "value": "old lower bound 4501",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "explainer/js/frontier_widget.js",
+  "line": 12,
+  "quote": "{ label: '50K samples', v: 5009, note: 'numerical SVD' },",
+  "claim_id": "A8",
+  "value": "5009",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "explainer/js/frontier_widget.js",
+  "line": 13,
+  "quote": "{ label: '100K samples', v: 5449, note: 'numerical SVD' },",
+  "claim_id": "A8",
+  "value": "5449",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "explainer/js/frontier_widget.js",
+  "line": 14,
+  "quote": "{ label: '150K samples', v: 5588, note: 'numerical SVD' },",
+  "claim_id": "A8",
+  "value": "5588",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "explainer/js/frontier_widget.js",
+  "line": 15,
+  "quote": "{ label: '200K samples', v: 5604, note: 'numerical SVD' },",
+  "claim_id": "A8",
+  "value": "5604",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "explainer/js/frontier_widget.js",
+  "line": 16,
+  "quote": "{ label: 'exact value', v: 5914, note: 'proved by McKone' }",
+  "claim_id": "A5",
+  "value": "5914 proved",
+  "setting": "plane",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "explainer/js/dimension_widget.js",
+  "line": 7,
+  "quote": "const SEQ = [3, 6, 17, 116];",
+  "claim_id": "C3",
+  "value": "same sequence for d=1,2,3",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/js/mass_widget.js",
+  "line": 53,
+  "quote": "ctx.fillText('for generic (m₁, m₂, m₃): every mass triple tested', W / 2, H / 2 + 14);",
+  "claim_id": "C2",
+  "value": "every mass triple tested gives 116",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/js/mass_widget.js",
+  "line": 70,
+  "quote": "out.innerHTML = `(m₁/m₃, m₂/m₃) = (${m1.toFixed(2)}, ${m2.toFixed(2)}) &nbsp;⟶&nbsp; <strong>116</strong>`;",
+  "claim_id": "C2",
+  "value": "116 at every mass ratio",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "explainer/js/svd_widget.js",
+  "line": 80,
+  "quote": "ctx.fillText('σ₁₁₆ / σ₁₁₇ ≈ 5×10⁹ (actual)', ax + 8, (y116 + y117) / 2 + 4);",
+  "claim_id": "A10",
+  "value": "level 3 gap 5e9",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 10,
+  "quote": "the universal dimension sequence 3, 6, 17, 116 of the pairwise Poisson algebra of the N-body problem",
+  "claim_id": "A1",
+  "value": "headline sequence in meta description",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 10,
+  "quote": "of the pairwise Poisson algebra of the N-body problem",
+  "claim_id": "NEW",
+  "value": "DEFINITION: pairwise Poisson algebra (no explicit definition)",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": "DEFINITION: pairwise Poisson algebra (no explicit definition)"
+ },
+ {
+  "file": "website/index.html",
+  "line": 377,
+  "quote": "The Pairwise Poisson Algebra of the Three-Body Problem",
+  "claim_id": "NEW",
+  "value": "hero label",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": "DEFINITION: hero label"
+ },
+ {
+  "file": "website/index.html",
+  "line": 382,
+  "quote": "A <em>universal dimension sequence</em> that appears identically across gravity, electromagnetism, and every singular interaction potential",
+  "claim_id": "A1",
+  "value": "universal across every singular potential",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 382,
+  "quote": "independent of mass, dimension, and charge (not as impressive as it sounds).",
+  "claim_id": "C2",
+  "value": "independent of mass, dimension, charge",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 382,
+  "quote": "independent of mass, dimension, and charge (not as impressive as it sounds).",
+  "claim_id": "C3",
+  "value": "dimension independence",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 382,
+  "quote": "independent of mass, dimension, and charge (not as impressive as it sounds).",
+  "claim_id": "C4",
+  "value": "charge independence",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 392,
+  "quote": "<div class=\"value val-green\">30+</div>",
+  "claim_id": "C7",
+  "value": "30+ physical systems",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 393,
+  "quote": "<div class=\"sub\">All produce the same sequence</div>",
+  "claim_id": "C7",
+  "value": "all produce the same sequence",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 397,
+  "quote": "<div class=\"value val-cyan\">6, 14, 62</div>",
+  "claim_id": "D4",
+  "value": "N=4 6,14,62",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 398,
+  "quote": "<div class=\"sub\">Universal across 4 potentials</div>",
+  "claim_id": "D7",
+  "value": "N=4 potential invariance across 4 potentials",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 402,
+  "quote": "<div class=\"value val-green\">16</div>",
+  "claim_id": "B16",
+  "value": "16 potentials",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 403,
+  "quote": "plus a 576-point exponent sweep.",
+  "claim_id": "B16",
+  "value": "576 exponents",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 403,
+  "quote": "plus a 576-point exponent sweep. Harmonic r² is the lone finite case (dim 15).",
+  "claim_id": "B14",
+  "value": "exponent sweep",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 403,
+  "quote": "Harmonic r² is the lone finite case (dim 15).",
+  "claim_id": "B6",
+  "value": "harmonic dim 15 lone finite",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 403,
+  "quote": "1/r, 1/r², 1/r³, log r, Yukawa e<sup>−μr</sup>/r, r<sup>n</sup> (n≥4), GUE",
+  "claim_id": "B3",
+  "value": "Yukawa and others",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 403,
+  "quote": "1/r, 1/r², 1/r³, log r, Yukawa e<sup>−μr</sup>/r, r<sup>n</sup> (n≥4), GUE",
+  "claim_id": "B2",
+  "value": "log r",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 403,
+  "quote": "r<sup>n</sup> (n≥4), GUE; plus a 576-point exponent sweep.",
+  "claim_id": "B10",
+  "value": "r^n n>=4",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 419,
+  "quote": "For <span class=\"highlight\">any three bodies</span> interacting via <span class=\"highlight\">any singular potential</span>, the cumulative dimension",
+  "claim_id": "A1",
+  "value": "any three bodies any singular potential",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 419,
+  "quote": "Compute the Lie algebra generated by pairwise interaction Hamiltonians under the Poisson bracket.",
+  "claim_id": "NEW",
+  "value": "DEFINITION: algebra generated by pairwise Hamiltonians under Poisson bracket",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": "DEFINITION: algebra generated by pairwise Hamiltonians under Poisson bracket"
+ },
+ {
+  "file": "website/index.html",
+  "line": 419,
+  "quote": "the cumulative dimension at each bracket depth is exactly <span class=\"seq\">[3, 6, 17, 116]</span>.",
+  "claim_id": "NEW",
+  "value": "DEFINITION: cumulative dimension per bracket depth (level filtration, informal)",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": "DEFINITION: cumulative dimension per bracket depth (level filtration, informal)"
+ },
+ {
+  "file": "website/index.html",
+  "line": 420,
+  "quote": "This holds for Newton's gravity, Coulomb's law, Calogero-Moser, log-potentials, cubic interactions, and composites.",
+  "claim_id": "B1",
+  "value": "potentials incl cubic, log, composite",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 420,
+  "quote": "log-potentials, cubic interactions, and composites. It is invariant under changes of mass ratio, spatial dimension (d=1,2,3), and charge configuration.",
+  "claim_id": "B9",
+  "value": "cubic interactions give universal sequence (conflicts with r^3 = 109)",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 420,
+  "quote": "log-potentials, cubic interactions, and composites. It is invariant",
+  "claim_id": "B2",
+  "value": "log",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 420,
+  "quote": "log-potentials, cubic interactions, and composites. It is invariant",
+  "claim_id": "B4",
+  "value": "composites",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 420,
+  "quote": "It is invariant under changes of mass ratio, spatial dimension (d=1,2,3), and charge configuration.",
+  "claim_id": "C2",
+  "value": "mass ratio",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 420,
+  "quote": "It is invariant under changes of mass ratio, spatial dimension (d=1,2,3), and charge configuration.",
+  "claim_id": "C3",
+  "value": "d=1,2,3",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 420,
+  "quote": "It is invariant under changes of mass ratio, spatial dimension (d=1,2,3), and charge configuration.",
+  "claim_id": "C4",
+  "value": "charge",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 424,
+  "quote": "generate an <span class=\"seq\">infinite-dimensional</span> algebra: the brackets never stop producing new functions.",
+  "claim_id": "A13",
+  "value": "infinite-dimensional",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 424,
+  "quote": "<span class=\"highlight\">Singular potentials</span> (1/r, 1/r², log r, ...) all produce the universal sequence",
+  "claim_id": "B12",
+  "value": "singular potentials",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 424,
+  "quote": "(1/r, 1/r², log r, ...) all produce the universal sequence",
+  "claim_id": "B2",
+  "value": "log r gives universal",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 425,
+  "quote": "The <span class=\"highlight\">harmonic oscillator</span> (r²) saturates: <span class=\"dim\">[3, 6, 13, 15, 15, ...]</span>, a finite algebra of dimension 15.",
+  "claim_id": "B6",
+  "value": "harmonic 3,6,13,15,15",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 425,
+  "quote": "It is the only exception found in the plane: r, r³ and r⁴ through r¹⁰ all give the universal sequence through level 3.",
+  "claim_id": "B8",
+  "value": "r^1 and r^3 give universal (conflicts with r^1 = 3,4,5,5 and r^3 = 109)",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 425,
+  "quote": "r, r³ and r⁴ through r¹⁰ all give the universal sequence through level 3.",
+  "claim_id": "B10",
+  "value": "r^4..r^10",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 425,
+  "quote": "It is the only exception found in the plane: r, r³ and r⁴ through r¹⁰ all give the universal sequence through level 3.",
+  "claim_id": "B9",
+  "value": "r^3 universal through level 3",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 425,
+  "quote": "It is the only exception found in the plane",
+  "claim_id": "B11",
+  "value": "exceptional set is {r^2} only",
+  "setting": "plane",
+  "strength": "flat",
+  "note": "conflicts with README {r,r^2,r^3}"
+ },
+ {
+  "file": "website/index.html",
+  "line": 426,
+  "quote": "Why it never stops: bracketing H₁₂ into H₁₃ n times leaves a term with momentum to the n-th power",
+  "claim_id": "B13",
+  "value": "mechanism for growth",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 426,
+  "quote": "for every n, unless the potential is a polynomial in the positions.",
+  "claim_id": "A13",
+  "value": "never closes unless polynomial",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 426,
+  "quote": "bracketing H₁₂ into H₁₃ n times leaves a term with momentum to the n-th power, for every n, unless the potential is a polynomial in the positions",
+  "claim_id": "NEW",
+  "value": "mechanism claim polynomial potentials close",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 434,
+  "quote": "<tr><td>3</td><td class=\"seq\">3</td><td class=\"seq\">6</td><td class=\"seq\">17</td></tr>",
+  "claim_id": "A1",
+  "value": "N=3 L0-2",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 435,
+  "quote": "<tr><td>4</td><td class=\"seq\">6</td><td class=\"seq\">14</td><td class=\"seq\">62</td></tr>",
+  "claim_id": "D4",
+  "value": "N=4",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 436,
+  "quote": "<tr><td>5</td><td style=\"color:var(--amber)\">10</td><td style=\"color:var(--amber)\">25</td><td style=\"color:var(--amber)\">145</td></tr>",
+  "claim_id": "D5",
+  "value": "N=5 L0-2",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 437,
+  "quote": "<tr><td>6</td><td style=\"color:var(--amber)\">15</td><td style=\"color:var(--amber)\">39</td><td style=\"color:var(--amber)\">279</td></tr>",
+  "claim_id": "D8",
+  "value": "N=6",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 438,
+  "quote": "<tr><td>7</td><td style=\"color:var(--amber)\">21</td><td style=\"color:var(--amber)\">56</td><td style=\"color:var(--amber)\">476</td></tr>",
+  "claim_id": "D8",
+  "value": "N=7",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 441,
+  "quote": "d(0) = C(N,2). Closed-form L2 formula: N(4N²−9N+3)/2 for N≥4.",
+  "claim_id": "D1",
+  "value": "L0 and L2 formulas",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 441,
+  "quote": "Closed-form L2 formula: N(4N²−9N+3)/2 for N≥4.",
+  "claim_id": "D3",
+  "value": "L2 formula",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 445,
+  "quote": "the 1D <span class=\"highlight\">Calogero-Moser system</span> (an exactly integrable system with known action-angle variables)",
+  "claim_id": "H4",
+  "value": "Calogero-Moser integrable gives 116",
+  "setting": "line",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 445,
+  "quote": "produces the <span class=\"seq\">same [3, 6, 17, 116]</span> sequence.",
+  "claim_id": "B1",
+  "value": "1/r^2 gives 116",
+  "setting": "line",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 446,
+  "quote": "This means the sequence is <span class=\"highlight\">not</span> a non-integrability certificate.",
+  "claim_id": "H4",
+  "value": "not a non-integrability certificate",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 446,
+  "quote": "shared by every potential tested in the plane except r²",
+  "claim_id": "B11",
+  "value": "exceptional set only r^2",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 453,
+  "quote": "the quantum algebra gains exactly one extra dimension: <span class=\"qseq\">[3, 6, 17, 117]</span>.",
+  "claim_id": "E1",
+  "value": "quantum 117",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 453,
+  "quote": "The 117th generator is a negative semi-definite octupole (Legendre P₃) with 1/r¹⁴ collision divergence, and it is <em>not</em> conserved.",
+  "claim_id": "E3",
+  "value": "properties of 117th generator",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 453,
+  "quote": "This +1 appears for all singular potentials; polynomial potentials show no quantum correction.",
+  "claim_id": "E1",
+  "value": "+1 for singular potentials",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 453,
+  "quote": "polynomial potentials show no quantum correction.",
+  "claim_id": "E2",
+  "value": "no quantum growth for polynomial",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 459,
+  "quote": "reproduced end-to-end in a second computer algebra system: <span class=\"highlight\">Wolfram Language 14.3</span>",
+  "claim_id": "A11",
+  "value": "Wolfram",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 459,
+  "quote": "The harmonic closure <span class=\"dim\">[3, 6, 13, 15, 15]</span> is also confirmed through L=4 in the same oracle.",
+  "claim_id": "B6",
+  "value": "harmonic confirmed",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 459,
+  "quote": "<span class=\"highlight\">SageMath</span> confirms both with ranks modulo a large prime.",
+  "claim_id": "A11",
+  "value": "Sage",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 459,
+  "quote": "The headline numbers now stand on three separate systems",
+  "claim_id": "A11",
+  "value": "three CAS",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 465,
+  "quote": "OEIS · A395423 (Published July 29, 2026)",
+  "claim_id": "A17",
+  "value": "OEIS published",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 467,
+  "quote": "<em>Dimensions of the Poisson-bracket Lie algebra generated by the pairwise interaction Hamiltonians of a 3-body system with a singular pairwise potential.</em>",
+  "claim_id": "NEW",
+  "value": "OEIS title: sequence definition",
+  "setting": "plane",
+  "strength": "flat",
+  "note": "DEFINITION: OEIS title: sequence definition"
+ },
+ {
+  "file": "website/index.html",
+  "line": 468,
+  "quote": "Terms: <span class=\"seq\">3, 6, 17, 116, 5914</span>.</p>",
+  "claim_id": "A1",
+  "value": "OEIS terms",
+  "setting": "plane",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 469,
+  "quote": "who proved <span class=\"highlight\">a(4) = 5914</span> for three equal masses in the plane with V = 1/r (OEIS, November 2026).",
+  "claim_id": "A5",
+  "value": "a(4) proved",
+  "setting": "plane",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 469,
+  "quote": "He also bounds the next term: 561134 ≤ a(5) ≤ 17483832.",
+  "claim_id": "A9",
+  "value": "level 5 bounds",
+  "setting": "plane",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 469,
+  "quote": "Our modular computations agree with his value, and give the same number for 1/r² and 1/r³, where it is not yet proved.",
+  "claim_id": "A6",
+  "value": "5914 for 1/r^2 and 1/r^3 not proved",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 470,
+  "quote": "Four follow-on candidate sequences (N=4 singular, N=3 harmonic, L₂ closed-form, A095794 cross-reference)",
+  "claim_id": "A17",
+  "value": "candidate follow-on sequences",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 476,
+  "quote": "the pairwise gradient-product algebra produces <span class=\"qseq\" style=\"color:var(--cyan);\">[3, 6, 17, 119]</span>",
+  "claim_id": "F1",
+  "value": "neural 119",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 476,
+  "quote": "Treating SGD-with-momentum on a 3-layer linear network as a Hamiltonian system, the pairwise gradient-product algebra produces",
+  "claim_id": "NEW",
+  "value": "DEFINITION: neural pairwise gradient-product algebra",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": "DEFINITION: neural pairwise gradient-product algebra"
+ },
+ {
+  "file": "website/index.html",
+  "line": 476,
+  "quote": "<span class=\"highlight\">seven distinct universality classes</span> at L=3: 119, 115, 111, 104, 87, 62, 47.",
+  "claim_id": "F2",
+  "value": "seven classes",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 477,
+  "quote": "The physical class <span class=\"qseq\">116</span> sits inside this neural ladder (between Class A (119) and Class B (115))",
+  "claim_id": "F5",
+  "value": "physical 116 inside neural ladder",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 477,
+  "quote": "<span class=\"highlight\">MSE and L1 collapse to the same class</span>; cross-entropy's quartic term breaks it down to dim 62.",
+  "claim_id": "F4",
+  "value": "loss comparison",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 478,
+  "quote": "Empirical depth-scaling formula (extras at level 1, exact for L=3,4,5): <code>extras<sub>L,1</sub> = C(L,2)·(L−3)</code>",
+  "claim_id": "F3",
+  "value": "neural level-1 formula",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 495,
+  "quote": "Explore singular value landscapes across the shape sphere. 29 configurations with Plotly heatmaps, spectral overlays, and Lagrange zoom.",
+  "claim_id": "I2",
+  "value": "29 configurations",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/index.html",
+  "line": 501,
+  "quote": "309 canonical heatmaps, shape spheres, triptychs, and SV spectra plus 10 curated cross-system comparisons.",
+  "claim_id": "I2",
+  "value": "309 figures, 10 comparisons",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "CITATION.cff",
+  "line": 5,
+  "quote": "Symbolic and numerical computation of the Lie algebra generated by pairwise",
+  "claim_id": "NEW",
+  "value": "DEFINITION: algebra generated by pairwise Hamiltonians under Poisson bracket",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": "DEFINITION: algebra generated by pairwise Hamiltonians under Poisson bracket"
+ },
+ {
+  "file": "CITATION.cff",
+  "line": 7,
+  "quote": "Establishes the dimension sequence [3, 6, 17, 116, 5914] for N=3",
+  "claim_id": "A1",
+  "value": "3,6,17,116,5914",
+  "setting": "plane",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "CITATION.cff",
+  "line": 8,
+  "quote": "(last term proved by Robert P. P. McKone, OEIS A395423, for equal masses",
+  "claim_id": "A5",
+  "value": "5914 proved by McKone",
+  "setting": "plane",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "CITATION.cff",
+  "line": 9,
+  "quote": "in the plane with V = 1/r; supported here by mod-p computation) and its universality across potentials, spatial",
+  "claim_id": "A5",
+  "value": "plane 1/r equal masses",
+  "setting": "plane",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "CITATION.cff",
+  "line": 9,
+  "quote": "supported here by mod-p computation) and its universality across potentials, spatial",
+  "claim_id": "B1",
+  "value": "universality across potentials",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "CITATION.cff",
+  "line": 10,
+  "quote": "dimensions (through level 3), mass ratios, and charge magnitudes;",
+  "claim_id": "C3",
+  "value": "spatial dimension independence through level 3",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "CITATION.cff",
+  "line": 10,
+  "quote": "dimensions (through level 3), mass ratios, and charge magnitudes;",
+  "claim_id": "C2",
+  "value": "mass ratio universality",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "CITATION.cff",
+  "line": 10,
+  "quote": "dimensions (through level 3), mass ratios, and charge magnitudes;",
+  "claim_id": "C5",
+  "value": "charge magnitude universality",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "CITATION.cff",
+  "line": 11,
+  "quote": "extends to N=4 ([6, 14, 62, 1260]), N=5 ([10, 25, 145, 5965]) and",
+  "claim_id": "D4",
+  "value": "N=4 6,14,62,1260",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "CITATION.cff",
+  "line": 11,
+  "quote": "extends to N=4 ([6, 14, 62, 1260]), N=5 ([10, 25, 145, 5965]) and",
+  "claim_id": "D5",
+  "value": "N=5 10,25,145,5965",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "CITATION.cff",
+  "line": 12,
+  "quote": "higher N at level 2; cross-CAS verified in SymPy, Wolfram Language",
+  "claim_id": "D8",
+  "value": "higher N at level 2",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "CITATION.cff",
+  "line": 12,
+  "quote": "higher N at level 2; cross-CAS verified in SymPy, Wolfram Language",
+  "claim_id": "A11",
+  "value": "cross-CAS",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "CITATION.cff",
+  "line": 46,
+  "quote": "OEIS A395423 (approved 2026-07-29): the dimension sequence 3, 6, 17, 116; extended to a(4) = 5914 by Robert P. P. McKone, 2026-11-19",
+  "claim_id": "A17",
+  "value": "OEIS approved, a(4) extension",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": ".zenodo.json",
+  "line": 4,
+  "quote": "Symbolic and numerical computation of the Lie algebra generated by pairwise interaction Hamiltonians of the N-body problem under the Poisson bracket.",
+  "claim_id": "NEW",
+  "value": "DEFINITION: algebra generated by pairwise Hamiltonians",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": "DEFINITION: algebra generated by pairwise Hamiltonians"
+ },
+ {
+  "file": ".zenodo.json",
+  "line": 4,
+  "quote": "Establishes the dimension sequence [3, 6, 17, 116, 5914] for N=3 (OEIS A395423;",
+  "claim_id": "A1",
+  "value": "3,6,17,116,5914",
+  "setting": "plane",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": ".zenodo.json",
+  "line": 4,
+  "quote": "last term proved by Robert P. P. McKone for equal masses in the plane with V = 1/r",
+  "claim_id": "A5",
+  "value": "5914 proved",
+  "setting": "plane",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": ".zenodo.json",
+  "line": 4,
+  "quote": "Establishes the dimension sequence [3, 6, 17, 116, 5914] for N=3 (OEIS A395423;",
+  "claim_id": "A17",
+  "value": "OEIS",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": ".zenodo.json",
+  "line": 4,
+  "quote": "and its universality across potentials, spatial dimensions (through level 3), mass ratios, and charge magnitudes;",
+  "claim_id": "B1",
+  "value": "universality",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": ".zenodo.json",
+  "line": 4,
+  "quote": "spatial dimensions (through level 3), mass ratios, and charge magnitudes;",
+  "claim_id": "C3",
+  "value": "d",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": ".zenodo.json",
+  "line": 4,
+  "quote": "mass ratios, and charge magnitudes; extends to N=4 ([6, 14, 62, 1260])",
+  "claim_id": "C2",
+  "value": "mass",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": ".zenodo.json",
+  "line": 4,
+  "quote": "mass ratios, and charge magnitudes; extends to N=4",
+  "claim_id": "C5",
+  "value": "charge magnitudes",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": ".zenodo.json",
+  "line": 4,
+  "quote": "extends to N=4 ([6, 14, 62, 1260]), N=5 ([10, 25, 145, 5965]) and higher N at level 2",
+  "claim_id": "D4",
+  "value": "N=4",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": ".zenodo.json",
+  "line": 4,
+  "quote": "N=5 ([10, 25, 145, 5965]) and higher N at level 2.",
+  "claim_id": "D5",
+  "value": "N=5",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": ".zenodo.json",
+  "line": 4,
+  "quote": "Cross-CAS verified in SymPy, Wolfram Language and SageMath.",
+  "claim_id": "A11",
+  "value": "cross-CAS",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 13,
+  "quote": "Super-exponential growth of the Poisson algebra generated by pairwise Hamiltonians of the planar three-body problem",
+  "claim_id": "A15",
+  "value": "title: super-exponential growth",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 15,
+  "quote": "independence from spatial dimension, potential exponent, and charge sign",
+  "claim_id": "C3",
+  "value": "paper 3 title",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 15,
+  "quote": "independence from spatial dimension, potential exponent, and charge sign",
+  "claim_id": "C4",
+  "value": "charge sign independence in title",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 16,
+  "quote": "The Calogero-Moser Poisson algebra: integrability, finite closure, and comparison with the Newtonian case",
+  "claim_id": "H4",
+  "value": "paper 4 title",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 14,
+  "quote": "S₃-equivariant jet filtration of the three-body Poisson algebra: tier decomposition, integer scaling exponents, and syzygy structure",
+  "claim_id": "G4",
+  "value": "integer scaling exponents",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 3,
+  "quote": "A series of papers studying the Lie algebra generated by pairwise interaction Hamiltonians under the Poisson bracket",
+  "claim_id": "NEW",
+  "value": "DEFINITION: algebra generated by pairwise interaction Hamiltonians under Poisson bracket (no explicit level filtration)",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": "DEFINITION: algebra generated by pairwise interaction Hamiltonians under Poisson bracket (no explicit level filtration)"
+ },
+ {
+  "file": "README.md",
+  "line": 7,
+  "quote": "the 11 technical terms in the [OEIS A395423](https://oeis.org/A395423) submission",
+  "claim_id": "A17",
+  "value": "OEIS A395423 submission",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 25,
+  "quote": "**[3, 6, 17, 116, 5914]** (a(4) proved by [Robert P. P. McKone](https://oeis.org/A395423)",
+  "claim_id": "A1",
+  "value": "3,6,17,116 plus 5914 at level 4",
+  "setting": "plane",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 25,
+  "quote": "a(4) proved by [Robert P. P. McKone](https://oeis.org/A395423) for equal masses, planar, 1/r, Nov 2026",
+  "claim_id": "A5",
+  "value": "a(4)=5914 proved by McKone, equal masses planar 1/r",
+  "setting": "plane",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 25,
+  "quote": "supported by our mod-p jet-evaluation runs, which also give 5914 for 1/r² and 1/r³",
+  "claim_id": "A6",
+  "value": "5914 for 1/r^2 and 1/r^3",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 25,
+  "quote": "| > 10⁹ every level (>10¹⁰ at L0–L2) |",
+  "claim_id": "A10",
+  "value": "gap ratio >1e9 every level, >1e10 at L0-L2",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 25,
+  "quote": "[Robert P. P. McKone](https://oeis.org/A395423) for equal masses, planar, 1/r, Nov 2026",
+  "claim_id": "A17",
+  "value": "OEIS A395423 link attributing a(4)",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 26,
+  "quote": "**[6, 14, 62, 1,260]** (L3 exact, Apr 11, 2026)",
+  "claim_id": "D4",
+  "value": "N=4 sequence",
+  "setting": "line",
+  "strength": "exact",
+  "note": "d not stated in row"
+ },
+ {
+  "file": "README.md",
+  "line": 26,
+  "quote": "| 3.4 × 10¹¹ at level 2 |",
+  "claim_id": "NEW",
+  "value": "N=4 gap ratio 3.4e11 at level 2",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 27,
+  "quote": "**[10, 25, 145, 5,965]** (L3 mod-p, triply verified Jul 29, 2026",
+  "claim_id": "D5",
+  "value": "N=5 level 3 = 5965",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 27,
+  "quote": "falsifies the 1198·C(N,4) extrapolation",
+  "claim_id": "D6",
+  "value": "level-3 extrapolation 1198 C(N,4) falsified",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 27,
+  "quote": "1198·C(N,4) extrapolation) | > 10¹⁰ at levels 0–2 |",
+  "claim_id": "A10",
+  "value": "N=5 gap ratio >1e10 at L0-2",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 28,
+  "quote": "**[15, 39, 279]** (L2, d=1)",
+  "claim_id": "D8",
+  "value": "N=6 L0-L2",
+  "setting": "line",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 29,
+  "quote": "**[21, 56, 476]** (L2, d=1)",
+  "claim_id": "D8",
+  "value": "N=7",
+  "setting": "line",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 30,
+  "quote": "**[28, 76, 748]** (L2, d=1)",
+  "claim_id": "D8",
+  "value": "N=8",
+  "setting": "line",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 33,
+  "quote": "**Potential-invariant** — identical for 1/r, 1/r², 1/r³, log(r), and composite (1/r + 1/r²) potentials",
+  "claim_id": "B1",
+  "value": "N=3 sequence identical across potentials",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 33,
+  "quote": "identical for 1/r, 1/r², 1/r³, log(r), and composite (1/r + 1/r²) potentials",
+  "claim_id": "B2",
+  "value": "log(r) gives 116",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 33,
+  "quote": "log(r), and composite (1/r + 1/r²) potentials",
+  "claim_id": "B4",
+  "value": "composite 1/r+1/r^2 gives 116",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 34,
+  "quote": "**d-independent** — identical at d = 1, 2, 3 spatial dimensions",
+  "claim_id": "C3",
+  "value": "d=1,2,3",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 34,
+  "quote": "identical at d = 1, 2, 3 spatial dimensions",
+  "claim_id": "A2",
+  "value": "same sequence on a line",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 34,
+  "quote": "identical at d = 1, 2, 3 spatial dimensions",
+  "claim_id": "A3",
+  "value": "same sequence in 3D",
+  "setting": "3D",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 35,
+  "quote": "**Mass-invariant** — proved symbolically for generic masses over ℚ(m₁,m₂,m₃)",
+  "claim_id": "C1",
+  "value": "mass invariance proved for generic masses",
+  "setting": "several",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 35,
+  "quote": "also confirmed numerically at 25+ mass ratios from 10⁻³ to 10⁶",
+  "claim_id": "C2",
+  "value": "25+ mass ratios 1e-3 to 1e6",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 36,
+  "quote": "**Charge-invariant** — true in everything tested",
+  "claim_id": "C4",
+  "value": "charge invariance",
+  "setting": "several",
+  "strength": "hedged",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 36,
+  "quote": "integer magnitudes q=1..20 in the mixed-sign (+1,+q,−1) sweep give exact rank 116 over ℚ",
+  "claim_id": "C5",
+  "value": "q=1..20 exact rank 116",
+  "setting": "several",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 36,
+  "quote": "same-sign configs (Penning trap, H₃⁺, O₃) also give 116",
+  "claim_id": "C4",
+  "value": "same-sign charges give 116",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 36,
+  "quote": "Early 500-sample runs reported Li⁺ (+3,−1,−1) → 111 and H₂⁺ (+1,+1,−1) → 115",
+  "claim_id": "C6",
+  "value": "earlier 111 and 115 reported then retracted as undersampling artifacts",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 36,
+  "quote": "revalidation at 1000–5000 samples (Mar 24, 2026) restored 116 in every case",
+  "claim_id": "C6",
+  "value": "Li+ and H2+ now 116",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 36,
+  "quote": "the same failure class as the SymPy-1.10 [3,5,13,69]",
+  "claim_id": "C9",
+  "value": "old 3,5,13,69 result",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 37,
+  "quote": "**Cross-CAS confirmed (Apr 21, 2026)** — `[3, 6, 17, 116]` reproduced end-to-end in Wolfram Language 14.3",
+  "claim_id": "A11",
+  "value": "Wolfram confirmation for 1/r and 1/r^2",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 37,
+  "quote": "for both 1/r and 1/r² potentials, using an independent rank algorithm",
+  "claim_id": "B1",
+  "value": "1/r and 1/r^2 give 116 in Wolfram",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 37,
+  "quote": "The harmonic closure `[3, 6, 13, 15, 15]` is also confirmed through L=4 in the same oracle.",
+  "claim_id": "B6",
+  "value": "harmonic 3,6,13,15,15 confirmed in Wolfram",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 37,
+  "quote": "A **third-leg SageMath oracle** at [`sage/`](sage/) confirms the same numbers in a third independent CAS",
+  "claim_id": "A11",
+  "value": "Sage confirmation 1/r, 1/r^2, harmonic",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 37,
+  "quote": "The headline numbers now stand on three independent CAS implementations",
+  "claim_id": "A11",
+  "value": "three CAS",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 39,
+  "quote": "The N=4 sequence is mass-invariant and d-independent (d = 1, 2, 3).",
+  "claim_id": "D7",
+  "value": "N=4 invariance under mass and dimension",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 39,
+  "quote": "For 1/r gravity it is [6, 14, 62, 1,260] (L3 exact, Apr 11, 2026)",
+  "claim_id": "D4",
+  "value": "N=4 6,14,62,1260",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 39,
+  "quote": "potential invariance is verified through L2, where 1/r², 1/r³, and log(r) all give [6, 14, 62]",
+  "claim_id": "D7",
+  "value": "N=4 potential invariance through L2",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 39,
+  "quote": "The old L2 scaling formula (13N³−42N²+83N−120)/6 is **falsified** at N=7, 8",
+  "claim_id": "NEW",
+  "value": "old L2 formula falsified",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 39,
+  "quote": "the corrected formula is **L2(N) = N(4N²−9N+3)/2** (N≥4, equivalent to new_L2 = 12·C(N,3))",
+  "claim_id": "D3",
+  "value": "L2 formula",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 39,
+  "quote": "N=9 confirms all three formulas: L0=36, L1=99, L2=1107 (Apr 14, 2026)",
+  "claim_id": "D8",
+  "value": "N=9 values",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 39,
+  "quote": "The L1 formula **dim(L1) = N(3N−5)/2** is now verified for N=3 through N=26 (23 exact data points)",
+  "claim_id": "D2",
+  "value": "L1 formula N to 26",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 39,
+  "quote": "L0 = N(N−1)/2 confirmed through N=50",
+  "claim_id": "D1",
+  "value": "L0 formula",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 41,
+  "quote": "The harmonic potential (r²) produces a finite-dimensional algebra closing at dimension 15",
+  "claim_id": "B6",
+  "value": "harmonic closes at 15",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 41,
+  "quote": "([3, 6, 13, 15, 15], confirmed through L4 in three CAS)",
+  "claim_id": "A11",
+  "value": "harmonic confirmed in three CAS",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 45,
+  "quote": "Dense numerical survey of V = −u^p for 79+ rational p-values confirms [3, 6, 17] is universal through level 2",
+  "claim_id": "B14",
+  "value": "p-sweep 79+ values",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 45,
+  "quote": "Dense numerical survey of V = −u^p for 79+ rational p-values",
+  "claim_id": "B16",
+  "value": "79+ p-values",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 45,
+  "quote": "p = −2 (harmonic oscillator, V = −r²), which gives [3, 6, 13]",
+  "claim_id": "B6",
+  "value": "harmonic 3,6,13 at level 2",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 45,
+  "quote": "p = −1 — matching r¹ — is a second exception, departing already at L1 ([3, 4, 5])",
+  "claim_id": "B8",
+  "value": "r^1 exceptional",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 45,
+  "quote": "r³ is a third exceptional case that matches [3, 6, 17] through L2 but departs only at L3",
+  "claim_id": "B9",
+  "value": "r^3 exceptional",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 45,
+  "quote": "The full, correct exception set is exactly {r¹, r², r³}.",
+  "claim_id": "B11",
+  "value": "exceptional set",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 45,
+  "quote": "The transition at p = −2 is **infinitely sharp** — even p = −2 ± 0.001 gives dim = 17",
+  "claim_id": "B14",
+  "value": "sharp transition near r^2",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 45,
+  "quote": "The n→0⁺ degeneration test confirms the transition is topological (rank jumps discretely, never degrades continuously)",
+  "claim_id": "B14",
+  "value": "n to 0 test",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 47,
+  "quote": "Numerical SVD sweep across 21 exponents from n=0.00001 to n=3.5 confirms [3, 6, 17, 116] for all n ≥ 0.0001 (N=3, d=1, max_level=3)",
+  "claim_id": "B14",
+  "value": "fractional exponent sweep",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 47,
+  "quote": "Numerical SVD sweep across 21 exponents from n=0.00001 to n=3.5",
+  "claim_id": "B16",
+  "value": "21 exponents",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 47,
+  "quote": "Confirmed at N=4 with 9 exponents (all [6, 14, 62])",
+  "claim_id": "D7",
+  "value": "N=4 exponents",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 47,
+  "quote": "Universality is continuous across real exponents.",
+  "claim_id": "B14",
+  "value": "continuous in n",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 49,
+  "quote": "reveals three exceptional integer exponents",
+  "claim_id": "B11",
+  "value": "three exceptional exponents",
+  "setting": "line",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 50,
+  "quote": "- r^1 (linear confinement): [3, 4, 5, 5] — finite, closes at dim 5",
+  "claim_id": "B8",
+  "value": "r^1 closes at 5",
+  "setting": "line",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 51,
+  "quote": "- r^2 (harmonic oscillator): [3, 6, 13, 15] — finite, closes at dim 15",
+  "claim_id": "B6",
+  "value": "r^2",
+  "setting": "line",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 52,
+  "quote": "- r^3 (cubic): [3, 6, 17, 109] — infinite, 7 extra relations at L3",
+  "claim_id": "B9",
+  "value": "r^3 gives 109",
+  "setting": "line",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 53,
+  "quote": "- r^4 through r^10: all [3, 6, 17, 116] — universal, matching singular potentials",
+  "claim_id": "B10",
+  "value": "r^4..r^10",
+  "setting": "line",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 55,
+  "quote": "The harmonic oscillator is special due to its enhanced dynamical symmetry (Fradkin tensor / SU(d))",
+  "claim_id": "B7",
+  "value": "symmetry explanation",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 55,
+  "quote": "Numerical r^n exponent sweep confirms a symmetric L3 descent (116→108→87) approaching n=2 from either side.",
+  "claim_id": "B15",
+  "value": "rank dips near r^2",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 57,
+  "quote": "Exact structure constants computed for 15 potentials total.",
+  "claim_id": "B16",
+  "value": "15 potentials",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 57,
+  "quote": "All 13 non-harmonic potentials (1/r through 1/r^4, r^4 through r^10, composites, log) share **identical** L2 algebraic invariants",
+  "claim_id": "G10",
+  "value": "same L2 invariants for 13 potentials",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 57,
+  "quote": "solvable length 3, nilpotent class 3, center dim 11, 32 non-zero structure constants",
+  "claim_id": "G10",
+  "value": "L2 invariants",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 57,
+  "quote": "its true Killing form vanishes identically (0, 0, 17)",
+  "claim_id": "G10",
+  "value": "Killing form vanishes (nilpotent)",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 57,
+  "quote": "The r^1 algebra is qualitatively different (dim 5, ad-Gram (Frobenius) signature 3+/0-/2z, solvable length 2)",
+  "claim_id": "G10",
+  "value": "r^1 invariants",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 57,
+  "quote": "the 109-dimensional algebra is **not nilpotent** (lower central series oscillates",
+  "claim_id": "G10",
+  "value": "r^3 invariants",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 57,
+  "quote": "This strongly supports the isomorphism conjecture: all non-harmonic, non-exceptional potentials generate literally the same Lie algebra at level 2.",
+  "claim_id": "G10",
+  "value": "isomorphism between potentials",
+  "setting": "unstated",
+  "strength": "conjecture",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 61,
+  "quote": "The resulting Poisson algebra has dimension sequence **[3, 6, 17, 119]** (exact over ℚ)",
+  "claim_id": "F1",
+  "value": "neural algebra 119",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 61,
+  "quote": "`f(x) = w₃·w₂·w₁·x` trained with SGD+momentum defines a Hamiltonian system on 6D phase space with gradient-product pairwise coupling `V_ij = (∂L/∂wᵢ)(∂L/∂wⱼ)/2`",
+  "claim_id": "NEW",
+  "value": "DEFINITION: neural pair coupling V_ij",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": "DEFINITION: neural pair coupling V_ij"
+ },
+ {
+  "file": "README.md",
+  "line": 63,
+  "quote": "The 3 extra generators all transform in the standard (2D) representation of S₃",
+  "claim_id": "NEW",
+  "value": "extra generators in 2D irrep",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 63,
+  "quote": "The gradient-product potential has polynomial degree 10 (vs degree 1 for gravitational −u_ij)",
+  "claim_id": "NEW",
+  "value": "degree 10 vs 1",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 63,
+  "quote": "Compare: quantum ℏ-deformation adds 1 generator (117 vs 116)",
+  "claim_id": "E1",
+  "value": "quantum 117",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 67,
+  "quote": "energy decomposes into pairwise Hamiltonians H_ij = −2 log|tᵢ−tⱼ| + harmonic confinement",
+  "claim_id": "NEW",
+  "value": "DEFINITION: H_ij for GUE log-gas",
+  "setting": "line",
+  "strength": "flat",
+  "note": "DEFINITION: H_ij for GUE log-gas"
+ },
+ {
+  "file": "README.md",
+  "line": 67,
+  "quote": "exactly the 1D N-body problem with logarithmic potential and harmonic trap",
+  "claim_id": "H1",
+  "value": "GUE log-gas is the 1D N-body problem",
+  "setting": "line",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 69,
+  "quote": "The universality conjecture predicts the dimension sequence **[3, 6, 17, 116]**",
+  "claim_id": "B2",
+  "value": "prediction for log+harmonic",
+  "setting": "line",
+  "strength": "conjecture",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 71,
+  "quote": "pure log-gas **[3, 6, 17, 116]**, GUE composite **[3, 6, 17, 116]**, Penning trap **[3, 6, 17, 116]**",
+  "claim_id": "B2",
+  "value": "log gives 116",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 71,
+  "quote": "Penning trap **[3, 6, 17, 116]**, harmonic-only [3, 6, 13, 15]",
+  "claim_id": "B5",
+  "value": "log+harmonic Penning gives 116",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 71,
+  "quote": "harmonic-only [3, 6, 13, 15]",
+  "claim_id": "B6",
+  "value": "harmonic gives 3,6,13,15",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 71,
+  "quote": "belongs to the same universality class as Newtonian gravity",
+  "claim_id": "H1",
+  "value": "zeta zeros / prime distributions link",
+  "setting": "line",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 71,
+  "quote": "Quantum Moyal bracket on the GUE composite also gives [3, 6, 17, 116] (no +1 growth, unlike 1/r^n → 117)",
+  "claim_id": "E1",
+  "value": "quantum 117 for singular, none for log composite",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 79,
+  "quote": "| **1/r** (singular, dim 17) | **0.117** | **0.639** | GUE–GSE |",
+  "claim_id": "G11",
+  "value": "spectral statistics 1/r",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 80,
+  "quote": "| **r²** (harmonic, dim 15) | **1.168** | **0.401** | Poisson |",
+  "claim_id": "G11",
+  "value": "spectral statistics r^2",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 82,
+  "quote": "This is the **Bohigas-Giannoni-Schmit conjecture manifested in the algebraic structure itself**",
+  "claim_id": "G11",
+  "value": "BGS",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 82,
+  "quote": "The non-integrable 1/r bracket tensor shows GUE-to-GSE level repulsion",
+  "claim_id": "H4",
+  "value": "integrability link",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 84,
+  "quote": "the Jacobi identity FAILS for the 1/r structure constants, confirming the 17 generators at level 2 are not a closed Lie subalgebra",
+  "claim_id": "A16",
+  "value": "failing Jacobi as non-closure evidence",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 84,
+  "quote": "(consistent with the conjectured infinite-dimensionality)",
+  "claim_id": "A13",
+  "value": "infinite-dimensional conjectured",
+  "setting": "unstated",
+  "strength": "conjecture",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 84,
+  "quote": "it is identified with the Jacobi algebra sp(4,ℝ) ⋉ h₂ by invariant matching",
+  "claim_id": "B7",
+  "value": "harmonic algebra sp(4,R) x| h2",
+  "setting": "unstated",
+  "strength": "hedged",
+  "note": "not verified iso"
+ },
+ {
+  "file": "README.md",
+  "line": 86,
+  "quote": "See [`primes/level2_spectral_analysis.py`](primes/level2_spectral_analysis.py)",
+  "claim_id": "G11",
+  "value": "pointer only",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 90,
+  "quote": "The 10⁻¹⁴ singular-value tail seen at the binary-collision edge of the planar",
+  "claim_id": "A10",
+  "value": "1e-14 SV tail at collision edge",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 91,
+  "quote": "1/r d=2 level-3 algebra has been resolved into an **exact rational identity**.",
+  "claim_id": "G9",
+  "value": "collision-edge exact identity",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 99,
+  "quote": "| (4,3) ε ∈ {1/3, …, 1/1000}   | **80**   | **76**  |",
+  "claim_id": "G9",
+  "value": "collision-edge rank 80, nullity 76",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 100,
+  "quote": "| (3,4) collinear, ε = 1/100   | 56       | 100     |",
+  "claim_id": "G9",
+  "value": "collinear rank 56",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 102,
+  "quote": "Constant rank 80 across the entire (4,3) ε-sweep — the same 76 syzygies at",
+  "claim_id": "G9",
+  "value": "soft syzygies",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 106,
+  "quote": "its leading-order ε-scaling is **ε⁻⁸**",
+  "claim_id": "G9",
+  "value": "soft syzygy scaling",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 107,
+  "quote": "origin of the 10⁻¹⁴ SVD signature). The clean A+B·S splitting at every",
+  "claim_id": "G9",
+  "value": "KS reading",
+  "setting": "plane",
+  "strength": "hedged",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 108,
+  "quote": "ε > 0 is the algebraic shadow of Levi-Civita / KS regularization of the",
+  "claim_id": "G9",
+  "value": "KS reading",
+  "setting": "plane",
+  "strength": "hedged",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 110,
+  "quote": "certificate that one change of variables regularizes uniformly.",
+  "claim_id": "G9",
+  "value": "KS reading",
+  "setting": "plane",
+  "strength": "hedged",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 112,
+  "quote": "Notes: the prior numerical sweep returned phantom rank > 116 because",
+  "claim_id": "NEW",
+  "value": "phantom rank above 116 was float64 artifact",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 114,
+  "quote": "the SVD rank is now capped at the algebraic upper bound (116) in",
+  "claim_id": "NEW",
+  "value": "rank capped at 116",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 124,
+  "quote": "The original conjecture — that the dimension sequence depends only on N and the singularity class — has been **refined**",
+  "claim_id": "B1",
+  "value": "singularity class",
+  "setting": "unstated",
+  "strength": "conjecture",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 124,
+  "quote": "depends only on N and the singularity class",
+  "claim_id": "B12",
+  "value": "singular vs regular dichotomy / singularity class",
+  "setting": "unstated",
+  "strength": "conjecture",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 126,
+  "quote": "Mass invariance is proved symbolically for generic masses over ℚ(m₁,m₂,m₃)",
+  "claim_id": "C1",
+  "value": "proved generic",
+  "setting": "several",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 126,
+  "quote": "universal across potential types (1/r, 1/r², 1/r³, log, composite), spatial dimensions, and generic mass ratios",
+  "claim_id": "B1",
+  "value": "potentials",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 126,
+  "quote": "also confirmed numerically at 25+ mass ratios from 10⁻³ to 10⁶",
+  "claim_id": "C2",
+  "value": "numeric",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 127,
+  "quote": "the [3, 5, 13, 69] reported for unequal-mass gravitational systems was caused by SymPy 1.10.1 failing to lambdify level-3 expressions",
+  "claim_id": "C9",
+  "value": "SymPy bug",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 128,
+  "quote": "integer magnitudes q=1..20 in the mixed-sign (+1,+q,−1) sweep give exact rank 116 over ℚ",
+  "claim_id": "C5",
+  "value": "q sweep",
+  "setting": "several",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 128,
+  "quote": "Early 500-sample runs reported Li⁺ (+3,−1,−1) → 111 and H₂⁺ (+1,+1,−1) → 115",
+  "claim_id": "C6",
+  "value": "retracted",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 132,
+  "quote": "Testing the conjecture across 21 physical three-body systems spanning gravitational, atomic, nuclear, plasma, post-Newtonian, and exotic regimes.",
+  "claim_id": "B16",
+  "value": "21 systems",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 136,
+  "quote": "| Gravitational | Sun-Earth-Moon | 1/r | [3, 6, 17, 116]§ | Symbolic proof |",
+  "claim_id": "C7",
+  "value": "Sun-Earth-Moon 116",
+  "setting": "unstated",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 138,
+  "quote": "| Gravitational | Three Cluster Stars | 1/r | ~~[3, 5, 13, 69]~~ → [3, 6, 17, 116]‡ | Revalidated |",
+  "claim_id": "C7",
+  "value": "cluster stars",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 141,
+  "quote": "| Gravitational | Triple Black Holes (LISA) | 1/r | [3, 6, 17, 116]§ | Symbolic proof |",
+  "claim_id": "C7",
+  "value": "LISA 116",
+  "setting": "unstated",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 143,
+  "quote": "| Atomic | Helium (+2,−1,−1) | 1/r | [3, 6, 17, 116] | Complete |",
+  "claim_id": "C7",
+  "value": "helium 116",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 144,
+  "quote": "| Atomic | Li⁺ Ion (+3,−1,−1) | 1/r | [3, 6, 17, 116] | Revalidated |",
+  "claim_id": "C6",
+  "value": "Li+ 116",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 148,
+  "quote": "| Atomic | H₂⁺ Molecular Ion (+1,+1,−1) | 1/r | [3, 6, 17, 116] | Revalidated |",
+  "claim_id": "C6",
+  "value": "H2+ 116",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 149,
+  "quote": "| Plasma | Penning Trap Ions (+1,+1,+1) | 1/r | [3, 6, 17, 116] | Complete |",
+  "claim_id": "C7",
+  "value": "Penning trap ions 1/r",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 150,
+  "quote": "| Plasma | 2D Vortices | log(r) | [3, 6, 17, 116] | Complete |",
+  "claim_id": "B2",
+  "value": "log 116",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 151,
+  "quote": "| Plasma | Yukawa potential (μ-sweep, equal masses) | exp(-μr)/r | [3, 6, 17, 116]† | Complete |",
+  "claim_id": "B3",
+  "value": "Yukawa 116",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 153,
+  "quote": "| Nuclear | Tritium / He-3 (named config) | Yukawa | [3, 6, 17, 116] | Complete |",
+  "claim_id": "B3",
+  "value": "named Yukawa",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 158,
+  "quote": "| Parametric | 1/r^π (irrational) | 1/r^3.14159… | [3, 6, 17, 116] | Complete |",
+  "claim_id": "B17",
+  "value": "irrational exponents pi",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 159,
+  "quote": "| Parametric | 1/r^e (irrational) | 1/r^2.71828… | [3, 6, 17, 116] | Complete |",
+  "claim_id": "B17",
+  "value": "e exponent",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 160,
+  "quote": "| Parametric | 1/r^φ (irrational) | 1/r^1.61803… | [3, 6, 17, 116] | Complete |",
+  "claim_id": "B17",
+  "value": "phi exponent",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 163,
+  "quote": "True rank 116 guaranteed by symbolic mass invariance proof over ℚ(m₁,m₂,m₃)",
+  "claim_id": "C1",
+  "value": "mass proof covers physical systems",
+  "setting": "several",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 164,
+  "quote": "† μ-sweep over μ ∈ {1/10, 1/2, 7/10, 1, 2, 5} (N=3, d=1, equal masses, max_level=3, 500 samples each), all [3, 6, 17, 116]",
+  "claim_id": "B3",
+  "value": "Yukawa sweep",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 170,
+  "quote": "| Two-term (1/r + 1/r²) | composite | [3, 6, 17, 116] | Complete |",
+  "claim_id": "B4",
+  "value": "composite",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 174,
+  "quote": "The 156 bracket products decompose as:",
+  "claim_id": "A4",
+  "value": "156 candidates",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 178,
+  "quote": "The 116-dimensional level-3 algebra has rigid internal structure. The 156 bracket products decompose as:",
+  "claim_id": "A4",
+  "value": "156 candidates",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 182,
+  "quote": "| **Tier 1** | 52 | ε⁰ | E-type irreps of S₃ — zeroth-order observables |",
+  "claim_id": "G1",
+  "value": "tiers",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 183,
+  "quote": "| **Tier 2** | 44 | ε¹ | First-order variation |",
+  "claim_id": "G1",
+  "value": "tiers",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 184,
+  "quote": "| **Tier 3** | 16 | ε² | Second-order variation |",
+  "claim_id": "G1",
+  "value": "tiers",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 185,
+  "quote": "| **Tier 4** | 4 | ε³ | Third-order variation |",
+  "claim_id": "G1",
+  "value": "tiers",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 186,
+  "quote": "| Syzygies | 32 | — | Jacobi identity consequences |",
+  "claim_id": "G3",
+  "value": "32 syzygies",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 187,
+  "quote": "| True zeros | 8 | — | Translation invariance (first-class) |",
+  "claim_id": "G3",
+  "value": "8 zeros",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 189,
+  "quote": "The scaling exponents are **integer-quantized** (0, 1, 2, 3).",
+  "claim_id": "G4",
+  "value": "integer exponents",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 189,
+  "quote": "the algebra contains 52 copies of E (standard, dim 2), 24 of A (trivial), and 28 of A' (sign), with E-fraction locked at exactly 2/3",
+  "claim_id": "G2",
+  "value": "S3 decomposition",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 191,
+  "quote": "The 40 null generators are not Dirac constraints — the 32 syzygies break at special submanifolds (collinear: rank increases to 124)",
+  "claim_id": "G3",
+  "value": "40 null and collinear rank 124",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 191,
+  "quote": "while the 8 true zeros correspond to total-momentum conservation",
+  "claim_id": "G3",
+  "value": "8 zeros",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 197,
+  "quote": "Pearson r = 0.91 confirms charge-sign invariance of the algebraic structure",
+  "claim_id": "C4",
+  "value": "charge sign atlas",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 201,
+  "quote": "The gap score (top right) shows a pronounced valley around equilateral — the 5-tier point where all four tier boundaries are simultaneously resolved.",
+  "claim_id": "G5",
+  "value": "Lagrange point gap valley",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 201,
+  "quote": "SVD rank (bottom left) is uniformly 116 except for a few points near (78°, 1.05)",
+  "claim_id": "G5",
+  "value": "rank near Lagrange",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 227,
+  "quote": "image_inventory.json    # Pre-rebuild figure catalog (1202 entries)",
+  "claim_id": "I2",
+  "value": "1202 figures",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 241,
+  "quote": "Curated figures explorer (309 PNGs, 17 systems, 10 comparisons)",
+  "claim_id": "I2",
+  "value": "309 PNGs",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 242,
+  "quote": "Browser for the 13 Parquet tables (997 rows)",
+  "claim_id": "I1",
+  "value": "997 rows 13 tables",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 263,
+  "quote": "Closure test: not closed at 116 (116 → 306 at L4)",
+  "claim_id": "A16",
+  "value": "closure test 116 to 306",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 274,
+  "quote": "Atlas survey figures (76 PNGs)",
+  "claim_id": "I2",
+  "value": "76 PNGs",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 316,
+  "quote": "Per-experiment status tracker (42 atlas configurations)",
+  "claim_id": "I2",
+  "value": "42 configs",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 318,
+  "quote": "Browser for the 13 Parquet tables (997 rows)",
+  "claim_id": "I1",
+  "value": "997 rows",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 348,
+  "quote": "Quantum Moyal bracket computation — confirms ℏ-deformation preserves [3, 6, 17, 116]",
+  "claim_id": "E1",
+  "value": "quantum preserves 116 (log composite)",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": "conflicts with 117 elsewhere"
+ },
+ {
+  "file": "README.md",
+  "line": 352,
+  "quote": "superseded by infinite-dimensionality discovery",
+  "claim_id": "A13",
+  "value": "infinite dim",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 354,
+  "quote": "Closure test: the 116-dim level-3 span is not closed (116 → 306 at L4)",
+  "claim_id": "A16",
+  "value": "closure",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 361,
+  "quote": "containing **997 rows across 13 Parquet tables**",
+  "claim_id": "I1",
+  "value": "997 rows 13 tables",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 361,
+  "quote": "12 coupling types — 7 universality classes at L=3",
+  "claim_id": "F2",
+  "value": "seven neural classes",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 461,
+  "quote": "Schwarzschild composite (N=3, d=2): levels 0–3 give [3, 6, 17, 116]",
+  "claim_id": "B4",
+  "value": "Schwarzschild composite",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 467,
+  "quote": "Newtonian gravity (non-integrable), 1/r³, logarithmic, Yukawa, and composite potentials all produce the same dimension sequence",
+  "claim_id": "B1",
+  "value": "potentials",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 467,
+  "quote": "This rules out interpreting super-exponential growth as a \"non-integrability certificate.\"",
+  "claim_id": "H4",
+  "value": "not a non-integrability certificate",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 467,
+  "quote": "This rules out interpreting super-exponential growth as a \"non-integrability certificate.\"",
+  "claim_id": "A15",
+  "value": "super-exponential growth",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 467,
+  "quote": "pairwise potentials outside the exceptional set {r^1, r^2, r^3}",
+  "claim_id": "B11",
+  "value": "exceptional set",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 469,
+  "quote": "proved symbolically for generic masses over ℚ(m₁,m₂,m₃)",
+  "claim_id": "C1",
+  "value": "proved",
+  "setting": "several",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 469,
+  "quote": "also confirmed numerically at 25+ mass ratios from 10⁻³ to 10⁶ (Mar 23, 2026)",
+  "claim_id": "C2",
+  "value": "numeric",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 469,
+  "quote": "Three extreme-mass-ratio systems (Sun-Earth-Moon, Sun-Jupiter-Asteroid, Triple BH LISA) still show SVD conditioning failures",
+  "claim_id": "C7",
+  "value": "named systems",
+  "setting": "several",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 469,
+  "quote": "The original survey report of [3, 5, 13, 69] for unequal masses was a SymPy version artifact.",
+  "claim_id": "C9",
+  "value": "SymPy bug",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 471,
+  "quote": "He (+2,−1,−1) with m_nucleus=7294 and Ps⁻ (+1,−1,−1) with m_positron=1 both give [3, 6, 17, 116]",
+  "claim_id": "C7",
+  "value": "helium positronium",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 473,
+  "quote": "Integer charge magnitudes q=1..20 in the mixed-sign (+1,+q,−1) sweep give exact rank 116 over ℚ",
+  "claim_id": "C5",
+  "value": "q sweep",
+  "setting": "several",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 473,
+  "quote": "Early 500-sample runs reported Li⁺ (+3,−1,−1) → 111 and H₂⁺ (+1,+1,−1) → 115",
+  "claim_id": "C6",
+  "value": "retracted",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "README.md",
+  "line": 483,
+  "quote": "OEIS A395423 for the sequence",
+  "claim_id": "A17",
+  "value": "OEIS citation",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 483,
+  "quote": "<div class=\"progress-label\"><span>Level 4 (N=3)</span><span>5,914</span></div>",
+  "claim_id": "A5",
+  "value": "level 4 = 5914",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 475,
+  "quote": "<div class=\"progress-label\"><span>Sun-Earth-Moon</span><span>100%</span></div>",
+  "claim_id": "C7",
+  "value": "Sun-Earth-Moon compute progress",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 506,
+  "quote": "<span class=\"val-green\" style=\"font-weight:600\">[3, 6, 17, 116]</span>",
+  "claim_id": "A1",
+  "value": "N=3",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 510,
+  "quote": "<span class=\"val-cyan\" style=\"font-weight:600\">[6, 14, 62, 1260]</span>",
+  "claim_id": "D4",
+  "value": "N=4",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 514,
+  "quote": "<span class=\"val-amber\" style=\"font-weight:600\">[10, 25, 145]</span>",
+  "claim_id": "D5",
+  "value": "N=5 L0-2",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 518,
+  "quote": "<span class=\"val-amber\" style=\"font-weight:600\">[15, 39, 279]</span>",
+  "claim_id": "D8",
+  "value": "N=6",
+  "setting": "line",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 522,
+  "quote": "<span class=\"val-amber\" style=\"font-weight:600\">[21, 56, 476]</span>",
+  "claim_id": "D8",
+  "value": "N=7",
+  "setting": "line",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 526,
+  "quote": "<span style=\"font-weight:600; color:var(--violet)\">[3, 6, 17, 117]</span>",
+  "claim_id": "E1",
+  "value": "quantum",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 542,
+  "quote": "Quantum Algebra Complete: [3, 6, 17, 117]",
+  "claim_id": "E1",
+  "value": "quantum",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 543,
+  "quote": "Quantum Moyal bracket algebra gains +1 dimension vs classical for all singular potentials.",
+  "claim_id": "E1",
+  "value": "quantum +1",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 543,
+  "quote": "117th generator: negative semi-definite, Legendre P₃ (octupole), 1/r¹⁴ divergence, NOT conserved.",
+  "claim_id": "E3",
+  "value": "117th generator",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 543,
+  "quote": "Quantum universality classification: singular → +1, polynomial → +0.",
+  "claim_id": "E2",
+  "value": "polynomial no growth",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 549,
+  "quote": "N=4 L3 rank = 1,260 (52 min, r6i.8xlarge). Full N=4 sequence now [6, 14, 62, 1260].",
+  "claim_id": "D4",
+  "value": "N=4",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 549,
+  "quote": "L2 formula corrected: N(4N²−9N+3)/2 for N≥4 (old cubic falsified at N=7,8).",
+  "claim_id": "D3",
+  "value": "L2 formula",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 549,
+  "quote": "N=5 L3 OOM-blocked on 256 GB.",
+  "claim_id": "D5",
+  "value": "N=5 L3 unknown (out of date)",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 555,
+  "quote": "Sun-Earth-Moon: 10,000/10,000 points, ranks 102–108, dynamic range 10²⁰–10²⁶ (6h28m, r6i.4xlarge).",
+  "claim_id": "C7",
+  "value": "Sun-Earth-Moon atlas ranks 102-108",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 555,
+  "quote": "Sun-Jupiter-Asteroid: 10,000/10,000 points, ranks 91–100, dynamic range 10²⁵–10³² (9h33m).",
+  "claim_id": "C7",
+  "value": "SJA ranks 91-100",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 561,
+  "quote": "First dimension sequences beyond N=4: N=5→[10,25,145], N=6→[15,39,279], N=7→[21,56,476].",
+  "claim_id": "D5",
+  "value": "N=5..7",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 561,
+  "quote": "Confirms d(0)=C(N,2) pattern.",
+  "claim_id": "D1",
+  "value": "L0",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 561,
+  "quote": "N=4 potential universality confirmed for 1/r², 1/r³, log(r).",
+  "claim_id": "D7",
+  "value": "N=4 potential",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 567,
+  "quote": "spectral clustering, CG atlas comparison, Level-4 bar chart, SV #116 analytical prediction.",
+  "claim_id": "G10",
+  "value": "level-4 bar chart",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 572,
+  "quote": "<div class=\"timeline-title\">15 Atlas Configurations Complete</div>",
+  "claim_id": "I2",
+  "value": "15 atlas configs",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 579,
+  "quote": "Critical insight: [3, 6, 17, 116] is NOT a non-integrability certificate.",
+  "claim_id": "H4",
+  "value": "not certificate",
+  "setting": "line",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 579,
+  "quote": "1D Calogero-Moser (exactly integrable) produces the same sequence.",
+  "claim_id": "B1",
+  "value": "CM same sequence",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 585,
+  "quote": "Level-3: 52 + 44 + 16 + 4 = 116 generators.",
+  "claim_id": "G1",
+  "value": "tiers",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 585,
+  "quote": "Integer-quantized scaling exponents (α = 0,1,2,3).",
+  "claim_id": "G4",
+  "value": "integer exponents",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 585,
+  "quote": "CG decomposition: 24A + 28A' + 52E (E-fraction = 2/3 constant).",
+  "claim_id": "G2",
+  "value": "S3",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 585,
+  "quote": "32 syzygies + 8 true zeros.",
+  "claim_id": "G3",
+  "value": "40 null",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 591,
+  "quote": "Mass-invariant, d-independent. Gap ratio 3.4×10¹¹ at level 2. Three mass configurations tested.",
+  "claim_id": "D7",
+  "value": "N=4 invariance",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 591,
+  "quote": "Gap ratio 3.4×10¹¹ at level 2.",
+  "claim_id": "NEW",
+  "value": "N=4 gap ratio",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 597,
+  "quote": "SymPy ≤1.10.1 produced incorrect [3, 5, 13, 69] for unequal masses.",
+  "claim_id": "C9",
+  "value": "SymPy bug",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 597,
+  "quote": "Version 1.13.3 corrected to universal [3, 6, 17, 116].",
+  "claim_id": "C1",
+  "value": "corrected",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 597,
+  "quote": "63/156 level-3 expressions were wrong.",
+  "claim_id": "NEW",
+  "value": "63/156 expressions wrong",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 609,
+  "quote": "First computation for equal-mass planar 3-body with 1/r potential.",
+  "claim_id": "A1",
+  "value": "first computation",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 609,
+  "quote": "Level-4 lower bound d(4) ≥ 4,501.",
+  "claim_id": "A8",
+  "value": "old bound 4501",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 628,
+  "quote": "[ 3, &nbsp;6, &nbsp;17, &nbsp;116, &nbsp;5914 ]",
+  "claim_id": "A1",
+  "value": "sequence incl a(4)",
+  "setting": "plane",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 632,
+  "quote": "Level 0 through 4 · Level 4 proved by <a href=\"https://oeis.org/wiki/User:Robert_P._P._McKone\"",
+  "claim_id": "A5",
+  "value": "a(4) proved",
+  "setting": "plane",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 632,
+  "quote": "(<a href=\"https://oeis.org/A395423\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--phosphor); text-decoration:none;\">OEIS A395423</a>, Nov 2026)",
+  "claim_id": "A17",
+  "value": "OEIS",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 640,
+  "quote": "<tr><td>1/r (Newton/Coulomb)</td><td class=\"seq\">3</td><td class=\"seq\">6</td><td class=\"seq\">17</td><td class=\"seq\">116</td><td class=\"inv-yes\">✓</td></tr>",
+  "claim_id": "B1",
+  "value": "1/r",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 641,
+  "quote": "<tr><td>1/r² (Calogero-Moser)</td><td class=\"seq\">3</td><td class=\"seq\">6</td><td class=\"seq\">17</td><td class=\"seq\">116</td><td class=\"inv-yes\">✓</td></tr>",
+  "claim_id": "B1",
+  "value": "1/r^2",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 642,
+  "quote": "<tr><td>1/r³ (cubic)</td><td class=\"seq\">3</td><td class=\"seq\">6</td><td class=\"seq\">17</td><td class=\"seq\">116</td><td class=\"inv-yes\">✓</td></tr>",
+  "claim_id": "B1",
+  "value": "1/r^3",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 643,
+  "quote": "<tr><td>1/r⁴ (quartic singular)</td><td class=\"seq\">3</td><td class=\"seq\">6</td><td class=\"seq\">17</td><td class=\"seq\">116</td><td class=\"inv-yes\">✓</td></tr>",
+  "claim_id": "B1",
+  "value": "1/r^4",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 644,
+  "quote": "<tr><td>log(r) (2D vortices)</td><td class=\"seq\">3</td><td class=\"seq\">6</td><td class=\"seq\">17</td><td class=\"seq\">116</td><td class=\"inv-yes\">✓</td></tr>",
+  "claim_id": "B2",
+  "value": "log",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 645,
+  "quote": "<tr><td>1/r + 1/r² (composite)</td><td class=\"seq\">3</td><td class=\"seq\">6</td><td class=\"seq\">17</td><td class=\"seq\">116</td><td class=\"inv-yes\">✓</td></tr>",
+  "claim_id": "B4",
+  "value": "composite",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 646,
+  "quote": "<tr><td>1/r + harmonic (Penning trap)</td><td class=\"seq\">3</td><td class=\"seq\">6</td><td class=\"seq\">17</td><td class=\"seq\">116</td>",
+  "claim_id": "B5",
+  "value": "Penning",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 647,
+  "quote": "<tr><td>r⁴ (quartic regular)</td><td class=\"seq\">3</td><td class=\"seq\">6</td><td class=\"seq\">17</td><td class=\"seq\">116</td><td class=\"inv-yes\">✓</td></tr>",
+  "claim_id": "B10",
+  "value": "r^4",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 648,
+  "quote": "<td style=\"color:var(--red)\">13</td><td style=\"color:var(--red)\">15</td><td style=\"color:var(--red)\">FINITE</td>",
+  "claim_id": "B6",
+  "value": "harmonic 13, 15 finite",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 656,
+  "quote": "<tr><td>1/r (reference)</td><td class=\"seq\">6</td><td class=\"seq\">14</td><td class=\"seq\">62</td><td class=\"seq\">1260</td><td>-</td></tr>",
+  "claim_id": "D4",
+  "value": "N=4 1/r",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 657,
+  "quote": "<tr><td>1/r²</td><td class=\"seq\">6</td><td class=\"seq\">14</td><td class=\"seq\">62</td><td style=\"color:var(--text-dim)\">-</td><td class=\"inv-yes\">✓</td></tr>",
+  "claim_id": "D7",
+  "value": "N=4 1/r^2",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 659,
+  "quote": "<tr><td>log(r)</td><td class=\"seq\">6</td><td class=\"seq\">14</td><td class=\"seq\">62</td><td style=\"color:var(--text-dim)\">-</td><td class=\"inv-yes\">✓</td></tr>",
+  "claim_id": "D7",
+  "value": "N=4 log",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 663,
+  "quote": "N=5 through N=8 (d=1, 1/r)",
+  "claim_id": "D8",
+  "value": "N=5..8 d=1",
+  "setting": "line",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 667,
+  "quote": "<tr><td>5</td><td class=\"val-amber\">10</td><td class=\"val-amber\">25</td><td class=\"val-amber\">145</td><td style=\"color:var(--text-secondary)\">8s</td></tr>",
+  "claim_id": "D5",
+  "value": "N=5",
+  "setting": "line",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 668,
+  "quote": "<tr><td>6</td><td class=\"val-amber\">15</td><td class=\"val-amber\">39</td><td class=\"val-amber\">279</td><td style=\"color:var(--text-secondary)\">16s</td></tr>",
+  "claim_id": "D8",
+  "value": "N=6",
+  "setting": "line",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 669,
+  "quote": "<tr><td>7</td><td class=\"val-amber\">21</td><td class=\"val-amber\">56</td><td class=\"val-amber\">476</td><td style=\"color:var(--text-secondary)\">65s</td></tr>",
+  "claim_id": "D8",
+  "value": "N=7",
+  "setting": "line",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 670,
+  "quote": "<tr><td>8</td><td class=\"val-amber\">28</td><td class=\"val-amber\">76</td><td class=\"val-amber\">748</td><td style=\"color:var(--text-secondary)\">888s</td></tr>",
+  "claim_id": "D8",
+  "value": "N=8",
+  "setting": "line",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 674,
+  "quote": "d(0) = C(N,2) confirmed · d(1) sequence: 6, 14, 25, 39, 56, 76 · N=8 d(2) = 748, exact",
+  "claim_id": "D1",
+  "value": "L0, L1 values, N=8",
+  "setting": "line",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 683,
+  "quote": "<td class=\"status-done\">✓ L3 exact (Apr 11)</td>",
+  "claim_id": "D4",
+  "value": "N=4 L3 exact",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 684,
+  "quote": "<td class=\"val-amber\">5965</td><td class=\"status-done\">✓ d=1, L3 modular rank (Jul 2026)</td>",
+  "claim_id": "D5",
+  "value": "N=5 L3 5965 modular d=1",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 691,
+  "quote": "d(0) = C(N,2) · d(1) = N(3N−5)/2 · d(2) = N(4N²−9N+3)/2 for N≥4 (corrected Apr 11; old cubic falsified at N=7,8)<br>",
+  "claim_id": "D1",
+  "value": "L0 L1 L2 formulas",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 692,
+  "quote": "L3: N=3→116, N=4→1260, N=5→5965.",
+  "claim_id": "D5",
+  "value": "L3 values",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 692,
+  "quote": "The early guess of 5990 new generators at N=5 was wrong; there are 5820",
+  "claim_id": "D6",
+  "value": "level 3 fit 5990 wrong",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 700,
+  "quote": "<tr><td>Tier 0 (core)</td><td class=\"seq\">52</td><td>ε⁰</td><td style=\"color:var(--text-secondary)\">Dominant generators</td></tr>",
+  "claim_id": "G1",
+  "value": "tier 52",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 701,
+  "quote": "<tr><td>Tier 1</td><td class=\"seq\">44</td><td>ε¹</td><td style=\"color:var(--text-secondary)\">First-order scaling</td></tr>",
+  "claim_id": "G1",
+  "value": "tier 44",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 702,
+  "quote": "<tr><td>Tier 2</td><td class=\"seq\">16</td><td>ε²</td><td style=\"color:var(--text-secondary)\">Second-order</td></tr>",
+  "claim_id": "G1",
+  "value": "tier 16",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 703,
+  "quote": "<tr><td>Tier 3</td><td class=\"seq\">4</td><td>ε³</td><td style=\"color:var(--text-secondary)\">Weakest generators</td></tr>",
+  "claim_id": "G1",
+  "value": "tier 4",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 704,
+  "quote": "<td style=\"color:var(--text-secondary)\">24A + 28A′ + 52E</td>",
+  "claim_id": "G2",
+  "value": "S3 decomposition",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 708,
+  "quote": "E-type irrep fraction = 2/3 at every bracket level",
+  "claim_id": "G2",
+  "value": "E fraction",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 708,
+  "quote": "40 null generators: 32 syzygies + 8 momentum zeros",
+  "claim_id": "G3",
+  "value": "40 null",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 715,
+  "quote": "<tr><td>1/r (Newton/Coulomb)</td><td class=\"seq\">116</td><td style=\"color:var(--violet); font-weight:600;\">117</td><td>+1</td><td>Singular</td></tr>",
+  "claim_id": "E1",
+  "value": "quantum 117",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 716,
+  "quote": "<tr><td>1/r² (Calogero-Moser)</td><td class=\"seq\">116</td><td style=\"color:var(--violet); font-weight:600;\">117</td><td>+1</td><td>Singular</td></tr>",
+  "claim_id": "E1",
+  "value": "quantum 117",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 719,
+  "quote": "<tr><td>r² (harmonic)</td><td style=\"color:var(--red)\">15</td><td style=\"color:var(--red)\">15</td><td>+0</td><td>Regular</td></tr>",
+  "claim_id": "E2",
+  "value": "harmonic no quantum growth",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 720,
+  "quote": "<tr><td>r⁴ (quartic regular)</td><td class=\"seq\">116</td><td class=\"seq\">116</td><td>+0</td><td>Regular</td></tr>",
+  "claim_id": "E2",
+  "value": "r^4 no quantum growth",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 724,
+  "quote": "117th generator: sum-of-squares proof g = −(9/4)[(A−B)² + A²], negative semi-definite · Legendre P₃ (octupole) · 1/r¹⁴ collision divergence · NOT conserved",
+  "claim_id": "E3",
+  "value": "117th generator",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 745,
+  "quote": "Predict weakest generator landscape from symbolic structure. R²=0.630 correlation.",
+  "claim_id": "NEW",
+  "value": "SV #116 prediction R2 0.630",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 757,
+  "quote": "Result: N=5 gives [10, 25, 145]. Formula L2(N)=N(4N²−9N+3)/2 (N≥4) confirmed. L3 came later: 5,965 (item 5.7).",
+  "claim_id": "D5",
+  "value": "N=5",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 758,
+  "quote": "Result: all three potentials confirmed [6, 14, 62] (Apr 1, 2026, 500 samples each).",
+  "claim_id": "D7",
+  "value": "N=4 potentials",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 759,
+  "quote": "Result: classical [3, 6, 17, 116]; quantum [3, 6, 17, 116] (no growth).",
+  "claim_id": "B10",
+  "value": "r^4 classical and quantum",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 759,
+  "quote": "quantum [3, 6, 17, 116] (no growth). Quantum corrections exist but are linearly dependent.",
+  "claim_id": "E2",
+  "value": "polynomial potentials no quantum growth",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 760,
+  "quote": "All 20 integers q = 1 to 20 give [3, 6, 17, 116], by exact rank over ℚ (April 15, 2026).",
+  "claim_id": "C5",
+  "value": "charge magnitudes",
+  "setting": "several",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 761,
+  "quote": "Decomposition done April 15, 2026: the six pairs split as triv + std + hook, and of 23,226 candidates through level 3, 1,260 are independent.",
+  "claim_id": "G12",
+  "value": "S4 decomposition N=4",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 761,
+  "quote": "of 23,226 candidates through level 3, 1,260 are independent.",
+  "claim_id": "D4",
+  "value": "N=4 candidates 23226",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 762,
+  "quote": "Identified in May 2026 as the Jacobi algebra sp(4,ℝ) ⋉ h₂, by matching invariants.",
+  "claim_id": "B7",
+  "value": "harmonic identification",
+  "setting": "unstated",
+  "strength": "hedged",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 763,
+  "quote": "Both give [3, 6, 17, 116] (April 15, 2026).",
+  "claim_id": "C4",
+  "value": "H3+ and O3",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 775,
+  "quote": "Done on a smaller scale in April 2026: 500 exponents at level 2 and 76 at level 3. The 1,015-value AWS run was stopped to save cost.",
+  "claim_id": "B16",
+  "value": "exponent counts",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 775,
+  "quote": "Dips the sweep showed near r² were rounding error: exact modular ranks at 1.9, 1.99, 1.999 and 2.001 are all 116.",
+  "claim_id": "B15",
+  "value": "dips near r^2 are rounding error",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 776,
+  "quote": "All three systems give [3, 6, 17, 116] using a truncated series (April 2026).",
+  "claim_id": "B3",
+  "value": "Yukawa truncated series",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 776,
+  "quote": "Exact modular ranks without truncation also give 116 (December 2026).",
+  "claim_id": "B3",
+  "value": "Yukawa exact",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 777,
+  "quote": "Result: 4 of 7 directly confirmed [3, 6, 17, 116]; 3 (Sun-Earth-Moon, Sun-Jupiter-Asteroid, LISA) show rank deficit at extreme mass ratios",
+  "claim_id": "C7",
+  "value": "named systems",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 777,
+  "quote": "consistent with mass invariance theorem (SVD conditioning, not algebraic)",
+  "claim_id": "C1",
+  "value": "mass theorem",
+  "setting": "unstated",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 779,
+  "quote": "Resolve concentric ring features and isosceles beads. Est. $3–12.",
+  "claim_id": "G6",
+  "value": "rings and beads",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 791,
+  "quote": "Wolfram Language 14.3 reproduces [3, 6, 17, 116] for both 1/r (40s) and 1/r² (50s)",
+  "claim_id": "A11",
+  "value": "Wolfram",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 791,
+  "quote": "and the harmonic closure [3, 6, 13, 15, 15] through L=4 (Apr 21, 2026).",
+  "claim_id": "B6",
+  "value": "harmonic",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 791,
+  "quote": "The headline numbers now stand on three separate systems",
+  "claim_id": "A11",
+  "value": "three CAS",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 792,
+  "quote": "Submitted Apr 21, 2026; published Jul 29, 2026 as <strong>A395423</strong>.",
+  "claim_id": "A17",
+  "value": "OEIS published",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 792,
+  "quote": "Extended to a(4) = 5914 by Robert P. P. McKone, Nov 2026.",
+  "claim_id": "A17",
+  "value": "OEIS extension",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 793,
+  "quote": "Proved by Robert P. P. McKone for equal masses, planar, 1/r (OEIS A395423, Nov 2026).",
+  "claim_id": "A5",
+  "value": "a(4) proved",
+  "setting": "plane",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 793,
+  "quote": "Our modular computations support the result and give the same value for 1/r² and 1/r³, where no proof is known yet.",
+  "claim_id": "A6",
+  "value": "5914 other potentials",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 793,
+  "quote": "On a line our modular runs give less, and the value depends on the masses: 5,026 for equal masses, 5,042 for generic ones.",
+  "claim_id": "A7",
+  "value": "line values 5026/5042",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 805,
+  "quote": "Result: [3, 6, 17, 117], one extra dimension vs classical 116. Confirmed in both d=1 and d=2.",
+  "claim_id": "E1",
+  "value": "quantum 117",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 806,
+  "quote": "Sum-of-squares proof: g = −(9/4)[(A−B)² + A²], negative semi-definite. Legendre P₃ (octupole) structure.",
+  "claim_id": "E3",
+  "value": "117th generator",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 807,
+  "quote": "Tested 1/r, 1/r², 1/r³, 1/r⁴ (all singular → +1), r², r⁴ (polynomial → no growth).",
+  "claim_id": "E1",
+  "value": "quantum classification",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 807,
+  "quote": "Classification: singularity at r=0 is load-bearing for quantum correction.",
+  "claim_id": "B12",
+  "value": "singularity class",
+  "setting": "unstated",
+  "strength": "conjecture",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 808,
+  "quote": "the commutant dimensions once listed here (40 quantum, 41 classical) counted linear relations among the 156 generators.",
+  "claim_id": "E4",
+  "value": "commutant dims 40 41 corrected",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 808,
+  "quote": "At level 3, only H_total itself commutes with H_total in either case, so quantization removes nothing.",
+  "claim_id": "E4",
+  "value": "conservation law not removed",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 809,
+  "quote": "Predict [6, 14, 63] if singularity universality extends to higher N.",
+  "claim_id": "E1",
+  "value": "N=4 quantum prediction",
+  "setting": "unstated",
+  "strength": "conjecture",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 810,
+  "quote": "1PN (−1/r − 1/r²): classical [3,6,17,116], quantum [3,6,17,117].",
+  "claim_id": "B4",
+  "value": "post-Newtonian composite",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 811,
+  "quote": "5,965 by modular rank (July 2026): two primes, two seeds, and a separate elimination run.",
+  "claim_id": "D5",
+  "value": "N=5 L3",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 826,
+  "quote": "0.001 to 10⁶ (25+ configs)",
+  "claim_id": "C2",
+  "value": "mass ratios tested",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 827,
+  "quote": "<tr><td>Spatial dimension d</td><td style=\"color:var(--text-secondary)\">d = 1, 2, 3</td><td class=\"inv-yes\">✓ Invariant</td>",
+  "claim_id": "C3",
+  "value": "d",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 828,
+  "quote": "1/r, 1/r², 1/r³, 1/r⁴, log(r), composite",
+  "claim_id": "B1",
+  "value": "potential types",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 829,
+  "quote": "<tr><td>Charge sign</td><td style=\"color:var(--text-secondary)\">All-attract, all-repulse, mixed</td><td class=\"inv-yes\">✓ Invariant</td>",
+  "claim_id": "C4",
+  "value": "charge sign",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 830,
+  "quote": "<tr><td>Charge magnitude</td><td style=\"color:var(--text-secondary)\">|q| = 1–20 (all 20 values)</td>",
+  "claim_id": "C5",
+  "value": "charge magnitude",
+  "setting": "several",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 840,
+  "quote": "<tr><td>Sun-Earth-Moon</td><td style=\"color:var(--text-secondary)\">1 : 3×10⁻⁶ : 3.7×10⁻⁸</td><td class=\"seq\">[3, 6, 17, 116]‡‡</td>",
+  "claim_id": "C7",
+  "value": "SEM",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 841,
+  "quote": "<tr><td>Sun-Jupiter-Asteroid</td><td style=\"color:var(--text-secondary)\">1 : 9.5×10⁻⁴ : 10⁻¹⁰</td><td class=\"seq\">[3, 6, 17, 116]‡‡</td>",
+  "claim_id": "C7",
+  "value": "SJA",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 843,
+  "quote": "<tr><td>Triple BH (LISA)</td><td style=\"color:var(--text-secondary)\">1:0.01:10⁻⁵</td><td class=\"seq\">[3, 6, 17, 116]†</td>",
+  "claim_id": "C7",
+  "value": "LISA",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 851,
+  "quote": "<tr><td>Helium atom</td><td style=\"color:var(--text-secondary)\">(+2,−1,−1)</td>",
+  "claim_id": "C7",
+  "value": "helium",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 852,
+  "quote": "<tr><td>Li⁺ ion</td><td style=\"color:var(--text-secondary)\">(+3,−1,−1)</td><td style=\"color:var(--text-secondary)\">12789:1:1</td>",
+  "claim_id": "C6",
+  "value": "Li+ 116",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 856,
+  "quote": "<td style=\"color:var(--text-secondary)\">(+1,+1,−1)</td><td style=\"color:var(--text-secondary)\">1836:1836:1</td><td class=\"seq\">[3, 6, 17, 116]</td>",
+  "claim_id": "C6",
+  "value": "H2+ 116",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 864,
+  "quote": "<td style=\"color:var(--text-secondary)\">Integrable in 1D, same sequence</td>",
+  "claim_id": "H4",
+  "value": "CM integrable",
+  "setting": "line",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 865,
+  "quote": "<td style=\"color:var(--text-secondary)\">Jahn-Teller ring observed</td>",
+  "claim_id": "G6",
+  "value": "ring feature 1/r^3",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 866,
+  "quote": "<td style=\"color:var(--text-secondary)\">Quantum: [3,6,17,117], singular class confirmed</td>",
+  "claim_id": "E1",
+  "value": "quantum 1/r^4",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 869,
+  "quote": "<td style=\"color:var(--red)\">[3, 6, 13, 15]</td><td style=\"color:var(--red)\">FINITE: saturates at dim 15</td>",
+  "claim_id": "B6",
+  "value": "harmonic",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 870,
+  "quote": "<td style=\"color:var(--text-secondary)\">Polynomial, not closed by level 3; quantum: no growth (+0)</td>",
+  "claim_id": "B10",
+  "value": "r^4",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 871,
+  "quote": "<tr><td>Penning trap</td><td style=\"color:var(--text-secondary)\">1/r + harmonic</td><td class=\"seq\">[3, 6, 17, 116]</td>",
+  "claim_id": "B5",
+  "value": "Penning trap",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 879,
+  "quote": "<td style=\"color:var(--text-secondary)\">Truncated series, Apr 2026</td>",
+  "claim_id": "B3",
+  "value": "named Yukawa truncated",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 886,
+  "quote": "† Inferred from mass ratio sweep + diagnostic (SymPy 1.10.1 artifact corrected); exact modular rank 116 at these masses (December 2026).",
+  "claim_id": "C7",
+  "value": "LISA",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 888,
+  "quote": "‡‡ Exact modular rank at these masses (December 2026). The April 2026 atlas scans saw only 102–108 and 91–100",
+  "claim_id": "C7",
+  "value": "SEM SJA exact rank",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 894,
+  "quote": "Papers (4 Drafted + 1 Outline)",
+  "claim_id": "NEW",
+  "value": "paper count",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 899,
+  "quote": "Super-exponential growth of the Poisson algebra generated by pairwise Hamiltonians of the planar three-body problem",
+  "claim_id": "A15",
+  "value": "paper 1 title",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 901,
+  "quote": "Dimension sequence [3, 6, 17, 116], mass invariance theorem, potential comparison (harmonic/Newton/CM)",
+  "claim_id": "A1",
+  "value": "paper 1",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 901,
+  "quote": "level-4 lower bound d(4) ≥ 5,604 (since proved to be 5,914)",
+  "claim_id": "A8",
+  "value": "old bound 5604",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 901,
+  "quote": "(since proved to be 5,914)",
+  "claim_id": "A5",
+  "value": "a(4) proved",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 901,
+  "quote": "Reframed from \"non-integrability certificate\" to \"structural algebraic invariant\" after CM reckoning.",
+  "claim_id": "H4",
+  "value": "reframing",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 909,
+  "quote": "S₃-equivariant jet filtration of the three-body Poisson algebra: tier decomposition, integer scaling exponents, and syzygy structure",
+  "claim_id": "G4",
+  "value": "paper 2 title",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 911,
+  "quote": "52+44+16+4 = 116 tier decomposition. CG verification: 24A + 28A' + 52E.",
+  "claim_id": "G1",
+  "value": "tiers",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 911,
+  "quote": "Integer-quantized scaling exponents α = 0, 1, 2, 3.",
+  "claim_id": "G4",
+  "value": "integer exponents",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 911,
+  "quote": "32 syzygies + 8 true zeros.",
+  "claim_id": "G3",
+  "value": "40 null",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 921,
+  "quote": "N=4 sequence [6, 14, 62, 1260] (L3 exact, Apr 11, 2026).",
+  "claim_id": "D4",
+  "value": "N=4",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 921,
+  "quote": "N=5 sequence [10, 25, 145] (L2; L3 OOM-blocked).",
+  "claim_id": "D5",
+  "value": "N=5 L3 unknown (out of date)",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 921,
+  "quote": "N=7 [21, 56, 476], N=8 [28, 76, 748].",
+  "claim_id": "D8",
+  "value": "N=7,8",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 921,
+  "quote": "L1=N(3N−5)/2, L2=N(4N²−9N+3)/2 (N≥4).",
+  "claim_id": "D3",
+  "value": "L2 formula",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 921,
+  "quote": "d-independence for N=3 and N=4.",
+  "claim_id": "C3",
+  "value": "d independence N=3,4",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 921,
+  "quote": "Charge-sign invariance. Mass invariance proved over ℚ(m₁,m₂,m₃).",
+  "claim_id": "C4",
+  "value": "charge sign",
+  "setting": "several",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 921,
+  "quote": "Mass invariance proved over ℚ(m₁,m₂,m₃).",
+  "claim_id": "C1",
+  "value": "mass proved",
+  "setting": "several",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 929,
+  "quote": "The Poisson Algebra of Pairwise Interactions: A Calogero-Moser Integrability Test",
+  "claim_id": "H4",
+  "value": "paper 4 title",
+  "setting": "line",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 931,
+  "quote": "1D CM (exactly integrable) gives [3, 6, 17, 116]. Galperin superintegrable mass ratios all universal.",
+  "claim_id": "H4",
+  "value": "CM; Galperin special masses",
+  "setting": "line",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 931,
+  "quote": "Galperin superintegrable mass ratios all universal.",
+  "claim_id": "C8",
+  "value": "special mass cases",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 939,
+  "quote": "Moyal bracket correction, universality across singular potentials, and the 117th generator",
+  "claim_id": "E1",
+  "value": "paper 5 title",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 941,
+  "quote": "Quantum rank [3, 6, 17, 117] (+1 vs classical).",
+  "claim_id": "E1",
+  "value": "quantum",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 941,
+  "quote": "117th generator: negative semi-definite, Legendre P₃ angular structure, 1/r¹⁴ collision divergence, NOT conserved ([G,H]≠0, 919 terms).",
+  "claim_id": "E3",
+  "value": "117th",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 941,
+  "quote": "polynomial rⁿ → no growth. Energy bound ruled out: the 117th generator is not conserved.",
+  "claim_id": "E2",
+  "value": "polynomial no growth",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 975,
+  "quote": "(2) the cumulative dimension sequence d_N(n) depends only on N;",
+  "claim_id": "B12",
+  "value": "universality conjecture",
+  "setting": "several",
+  "strength": "conjecture",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 975,
+  "quote": "(1) the pairwise Poisson algebra is infinite-dimensional;",
+  "claim_id": "A13",
+  "value": "infinite-dimensional",
+  "setting": "several",
+  "strength": "conjecture",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 975,
+  "quote": "(3) the sequence is independent of spatial dimension, potential type (within singular class), mass ratios, and charge configurations.",
+  "claim_id": "NEW",
+  "value": "conjecture (3)",
+  "setting": "several",
+  "strength": "conjecture",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 975,
+  "quote": "For N ≥ 3 particles in d ≥ 1 spatial dimensions, interacting via a singular central potential",
+  "claim_id": "NEW",
+  "value": "DEFINITION: setting of conjecture",
+  "setting": "several",
+  "strength": "flat",
+  "note": "DEFINITION: setting of conjecture"
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 976,
+  "quote": "(1) used to claim infinite GK dimension, which is wrong.",
+  "claim_id": "A14",
+  "value": "infinite GK dimension retracted",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 976,
+  "quote": "On a line it holds through level 3 and then fails: level 4 is 5,026 for equal masses and 5,042 for generic ones, against 5,914 in the plane (modular ranks).",
+  "claim_id": "A7",
+  "value": "line level 4",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 976,
+  "quote": "On a line it holds through level 3 and then fails",
+  "claim_id": "A2",
+  "value": "line same through level 3",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 976,
+  "quote": "against 5,914 in the plane (modular ranks).",
+  "claim_id": "A5",
+  "value": "plane 5914",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 976,
+  "quote": "The old claim that regular potentials give finite algebras is also wrong: in the plane, only r² is known to close.",
+  "claim_id": "B11",
+  "value": "only r^2 closes",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 978,
+  "quote": "<span class=\"check\">✓</span> N=3 sequence proved",
+  "claim_id": "A1",
+  "value": "N=3 proved",
+  "setting": "plane",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 979,
+  "quote": "<span class=\"check\">✓</span> N=4 sequence [6,14,62,1260]",
+  "claim_id": "D4",
+  "value": "N=4",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 980,
+  "quote": "<span class=\"check\">✓</span> Mass invariance proved over ℚ(m₁,m₂,m₃)",
+  "claim_id": "C1",
+  "value": "mass proved",
+  "setting": "several",
+  "strength": "proved",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 981,
+  "quote": "<span class=\"check\">✓</span> d-independence (d=1,2,3) through level 3",
+  "claim_id": "C3",
+  "value": "d",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 982,
+  "quote": "<span class=\"check\">✓</span> Potential-type invariance (5+ types)",
+  "claim_id": "B1",
+  "value": "potentials",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 983,
+  "quote": "<span class=\"check\">✓</span> Charge-sign invariance",
+  "claim_id": "C4",
+  "value": "charge sign",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 984,
+  "quote": "<span class=\"check\">✓</span> N=5 sequence [10,25,145]",
+  "claim_id": "D5",
+  "value": "N=5",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 985,
+  "quote": "<span class=\"check\">✓</span> N=4 with 1/r², 1/r³, log(r) → [6,14,62]",
+  "claim_id": "D7",
+  "value": "N=4 potentials",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 991,
+  "quote": "the quantum Moyal bracket algebra is exactly one dimension larger than the classical Poisson bracket algebra at level 3",
+  "claim_id": "E1",
+  "value": "quantum +1",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 991,
+  "quote": "The extra generator is negative semi-definite (Legendre P₃ angular structure, 1/r¹⁴ divergence at collision), and is NOT conserved.",
+  "claim_id": "E3",
+  "value": "117th",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 991,
+  "quote": "For polynomial potentials (rⁿ), no extra dimension was found through level 3.",
+  "claim_id": "E2",
+  "value": "polynomial",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 993,
+  "quote": "<span class=\"check\">✓</span> 1/r: [3,6,17,117] vs classical 116",
+  "claim_id": "E1",
+  "value": "quantum",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 998,
+  "quote": "<span class=\"check\">✓</span> r⁴: no quantum growth",
+  "claim_id": "E2",
+  "value": "r^4",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 1000,
+  "quote": "<span class=\"check\">✓</span> log(r): [3,6,17,117] confirmed (d=1)",
+  "claim_id": "E1",
+  "value": "quantum log (conflicts with README claim of no +1 for log composite)",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 1006,
+  "quote": "has its critical locus at exactly the fixed-point set of the S_N action.",
+  "claim_id": "G8",
+  "value": "critical locus conjecture",
+  "setting": "unstated",
+  "strength": "conjecture",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 1006,
+  "quote": "Rank drops occur only at symmetric configurations: Lagrange (S₃), Euler (Z₂), isosceles (Z₂).",
+  "claim_id": "G5",
+  "value": "rank drops at Lagrange, Euler, isosceles",
+  "setting": "plane",
+  "strength": "conjecture",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 1006,
+  "quote": "Rank drops occur only at symmetric configurations: Lagrange (S₃), Euler (Z₂), isosceles (Z₂).",
+  "claim_id": "G6",
+  "value": "isosceles",
+  "setting": "plane",
+  "strength": "conjecture",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 1007,
+  "quote": "exact ranks for equal masses with 1/r show a drop at the Lagrange triangle and at the symmetric Euler point, but none at the isosceles triangles tested.",
+  "claim_id": "G5",
+  "value": "rank drops Lagrange Euler not isosceles",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 1007,
+  "quote": "but none at the isosceles triangles tested.",
+  "claim_id": "G6",
+  "value": "no isosceles drop",
+  "setting": "plane",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 1009,
+  "quote": "<span class=\"check\">✓</span> 99,000 grid points, 11 configs",
+  "claim_id": "I2",
+  "value": "99,000 grid points",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 1010,
+  "quote": "<span class=\"check\">✓</span> No non-symmetric anomalies found",
+  "claim_id": "G8",
+  "value": "critical locus evidence",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 1018,
+  "quote": "the S_N symmetric fixed point of the cosmic N-body problem corresponds to the homogeneous, isotropic universe.",
+  "claim_id": "H2",
+  "value": "cosmology",
+  "setting": "unstated",
+  "strength": "conjecture",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 1018,
+  "quote": "an algebraic explanation for the dimensional reduction from ~3×10⁸⁰ degrees of freedom to the Friedmann equation's single scale factor a(t).",
+  "claim_id": "H2",
+  "value": "cosmology",
+  "setting": "unstated",
+  "strength": "conjecture",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 1020,
+  "quote": "<span class=\"check\">✓</span> d=3 explicitly computed",
+  "claim_id": "C3",
+  "value": "d=3",
+  "setting": "3D",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 1021,
+  "quote": "<span class=\"check\">✓</span> Charge-sign invariant (EM too)",
+  "claim_id": "C4",
+  "value": "charge",
+  "setting": "several",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 1031,
+  "quote": "<strong>P1:</strong> N=5, d=1 → [10, 25, 145] confirmed through L2; L3 = 5,965 (modular rank, Jul 2026)",
+  "claim_id": "D5",
+  "value": "N=5",
+  "setting": "line",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 1032,
+  "quote": "<strong>P2:</strong> N=4 with 1/r², 1/r³, log(r) → all confirmed [6, 14, 62] (Apr 1, 2026)",
+  "claim_id": "D7",
+  "value": "N=4 potentials",
+  "setting": "unstated",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 1033,
+  "quote": "<strong>P3:</strong> d(4) for 1/r² → matches d(4) = 5,914 for 1/r (modular rank, Jul 2026; also 1/r³)",
+  "claim_id": "A6",
+  "value": "5914 other potentials",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 1060,
+  "quote": "<strong>1/r² result:</strong> 92 via L1, 63 via L2, 0 xreplace",
+  "claim_id": "NEW",
+  "value": "lambdify layer stats",
+  "setting": "unstated",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 1076,
+  "quote": "10,000 / 10,000 valid points · ranks 102–108 · dynamic range 10²⁰–10²⁶",
+  "claim_id": "C7",
+  "value": "SEM atlas",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 1078,
+  "quote": "10,000 / 10,000 valid points · ranks 91–100 · dynamic range 10²⁵–10³² (most extreme)",
+  "claim_id": "C7",
+  "value": "SJA atlas",
+  "setting": "plane",
+  "strength": "numerical",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 1079,
+  "quote": "<strong>Level-4 mpmath rank:</strong> stopped at 667/15,000 rows; superseded by McKone's proof of 5,914",
+  "claim_id": "A8",
+  "value": "mpmath level 4 superseded",
+  "setting": "plane",
+  "strength": "flat",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 1098,
+  "quote": "SymPy version sensitivity: 1.10.1 fails 63/156 L3 expressions",
+  "claim_id": "C9",
+  "value": "SymPy",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ },
+ {
+  "file": "website/tracker.html",
+  "line": 1100,
+  "quote": "Li⁺ 111 and H₂⁺ 115 were undersampling artifacts. Exact modular ranks give 116 for both",
+  "claim_id": "C6",
+  "value": "Li+ H2+",
+  "setting": "unstated",
+  "strength": "exact",
+  "note": ""
+ }
+]

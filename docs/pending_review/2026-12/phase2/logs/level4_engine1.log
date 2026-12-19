@@ -1,0 +1,4 @@
+1/r    basis 116, functions 6650, level 4 = 5914 [92 s]
+1/r^2  basis 116, functions 6650, level 4 = 5895 [187 s]
+log r  basis 116, functions 6650, level 4 = 5453 [282 s]
+r^4    basis 116, functions 6650, level 4 = 4892 [377 s]

@@ -1,0 +1,37 @@
+=== small_claims, prime 2147483579
+G3  156 brackets: identically zero 0 | rank 116 | other exact relations 40
+    distinct up to a factor: 151 | repeated: 5
+G1  1/r     one generic shape, running totals by Taylor order 0..3: [52, 96, 112, 116]  steps [52, 44, 16, 4]
+G1  1/r^2   one generic shape, running totals by Taylor order 0..3: [52, 96, 112, 116]  steps [52, 44, 16, 4]
+G1  log r   one generic shape, running totals by Taylor order 0..3: [52, 96, 112, 116]  steps [52, 44, 16, 4]
+G1  r^4     one generic shape, running totals by Taylor order 0..3: [52, 96, 112, 116]  steps [52, 44, 16, 4]
+G1  Yukawa  one generic shape, running totals by Taylor order 0..3: [52, 96, 112, 116]  steps [52, 44, 16, 4]
+E4  classical dim L_3 116 | elements commuting with the total energy: 1
+E4  quantum   dim L_3 116 | elements commuting with the total energy: 1
+=== small2, prime 2147483579
+I2  scans 29 | [('1/r', 14), ('1/r2', 14), ('harmonic', 1)] | levels [('3', 29)]
+D7  N=5 d=1 1/r     [10, 25, 145] ok
+D7  N=5 d=2 1/r     [10, 25, 145] ok
+D7  N=5 d=1 1/r^2   [10, 25, 145] ok
+D7  N=5 d=2 1/r^2   [10, 25, 145] ok
+D7  N=5 d=1 log r   [10, 25, 145] ok
+D7  N=5 d=2 log r   [10, 25, 145] ok
+D7  N=5 d=1 Yukawa  [10, 25, 145] ok
+D7  N=5 d=2 Yukawa  [10, 25, 145] ok
+D7  N=5 d=1 r^4     [10, 25, 145] ok
+D7  N=5 d=2 r^4     [10, 25, 145] ok
+D7  N=5 d=1 r^2     [10, 25, 44] *** differs from [10, 25, 145]
+D7  N=5 d=2 r^2     [10, 25, 44] *** differs from [10, 25, 145]
+D7  N=5 d=1 1/r unequal masses [10, 25, 145]
+D7  N=6 d=1 1/r     [15, 39, 279] ok
+D7  N=6 d=1 1/r^2   [15, 39, 279] ok
+D7  N=6 d=1 log r   [15, 39, 274] *** differs from [15, 39, 279]
+D7  N=6 d=1 Yukawa  [15, 39, 279] ok
+D7  N=6 d=1 r^4     [15, 39, 279] ok
+D7  N=6 d=1 r^2     [15, 39, 65] *** differs from [15, 39, 279]
+D7  N=6 d=1 1/r unequal masses [15, 39, 279]
+=== degrees, prime 2147483579
+r^4 line | level-3 degrees {6: 39, 8: 78, 10: 21}
+   rank of level-3 generators up to each degree: {6: 24, 8: 81, 10: 102} | with levels 0 to 2: {6: 38, 8: 95, 10: 116}
+neural gradient | level-3 degrees {18: 27, 26: 81, 34: 30}
+   rank of level-3 generators up to each degree: {18: 18, 26: 78, 34: 105} | with levels 0 to 2: {18: 32, 26: 92, 34: 119}

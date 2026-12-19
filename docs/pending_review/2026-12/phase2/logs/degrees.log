@@ -1,0 +1,4 @@
+r^4 line | level-3 degrees {6: 39, 8: 78, 10: 21}
+   rank of level-3 generators up to each degree: {6: 24, 8: 81, 10: 102} | with levels 0 to 2: {6: 38, 8: 95, 10: 116}
+neural gradient | level-3 degrees {18: 27, 26: 81, 34: 30}
+   rank of level-3 generators up to each degree: {18: 18, 26: 78, 34: 105} | with levels 0 to 2: {18: 32, 26: 92, 34: 119}
