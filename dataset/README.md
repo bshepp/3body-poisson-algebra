@@ -416,7 +416,7 @@ SVD rank convergence as a function of sample count, for multiple (N, d, potentia
 
 ## Reproduction
 
-All data was generated from the code at [github.com/bshepp/3body](https://github.com/bshepp/3body).
+All data was generated from the code at [github.com/bshepp/3body-poisson-algebra](https://github.com/bshepp/3body-poisson-algebra).
 
 ### Requirements
 
@@ -428,7 +428,7 @@ All data was generated from the code at [github.com/bshepp/3body](https://github
 ### Rebuilding the Dataset
 
 ```bash
-git clone https://github.com/bshepp/3body.git
+git clone https://github.com/bshepp/3body-poisson-algebra.git
 cd 3body
 pip install pandas pyarrow
 python dataset/build_dataset.py
