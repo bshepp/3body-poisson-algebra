@@ -1,5 +1,5 @@
 ---
-license: mit
+license: cc-by-4.0
 task_categories:
   - tabular-regression
   - tabular-classification
@@ -465,4 +465,4 @@ If you use this dataset, please cite:
 
 ## License
 
-MIT License. See the [repository](https://github.com/bshepp/3body) for full terms.
+The dataset is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The code that produced it is Apache-2.0; see the [repository](https://github.com/bshepp/3body-poisson-algebra).

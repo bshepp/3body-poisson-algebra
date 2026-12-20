@@ -484,4 +484,4 @@ If you use this software or its results, please cite this repository via its Zen
 
 ## License
 
-Code is released under the [MIT License](LICENSE). Papers, figures, and the Hugging Face dataset are released under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/). Please cite the papers if you use them.
+Code is released under the [Apache License 2.0](LICENSE) (releases up to v0.2.0 were MIT). Copyright 2026 Brian Sheppard. Papers, figures, and the Hugging Face dataset are released under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/). Please cite the papers if you use them.

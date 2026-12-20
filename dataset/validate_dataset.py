@@ -35,7 +35,7 @@ def test_yaml_frontmatter():
     parts = content.split("---", 2)
     assert len(parts) >= 3, "Could not find YAML frontmatter"
     meta = yaml.safe_load(parts[1])
-    assert meta["license"] == "mit"
+    assert meta["license"] == "cc-by-4.0"
     assert len(meta["configs"]) == 13, f"Expected 13 configs, got {len(meta['configs'])}"
     print(f"YAML frontmatter: {len(meta['configs'])} configs, license={meta['license']}  OK")
 

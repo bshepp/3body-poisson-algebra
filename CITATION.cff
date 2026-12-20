@@ -20,7 +20,7 @@ authors:
 type: software
 version: 0.2.0
 date-released: "2026-11-08"
-license: MIT
+license: Apache-2.0
 repository-code: "https://github.com/bshepp/3body-poisson-algebra"
 url: "https://nbody.briansheppard.com"
 keywords:

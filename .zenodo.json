@@ -10,7 +10,7 @@
     }
   ],
   "upload_type": "software",
-  "license": "MIT",
+  "license": "apache-2.0",
   "access_right": "open",
   "keywords": [
     "Lie algebra",

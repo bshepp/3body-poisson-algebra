@@ -308,7 +308,7 @@ Browse the full dataset at [bshepp/pairwise-poisson-algebras](https://huggingfac
 | `contextuality` | 16 | KS/PM contextuality tests (all non-contextual) |
 | `convergence_trajectories` | 77 | SVD rank convergence vs sample count |
 
-The code that generated all results is at [github.com/bshepp/3body-poisson-algebra](https://github.com/bshepp/3body-poisson-algebra). MIT licensed.
+The code that generated all results is at [github.com/bshepp/3body-poisson-algebra](https://github.com/bshepp/3body-poisson-algebra). Apache-2.0 licensed.
 
 ## Open problems
 
