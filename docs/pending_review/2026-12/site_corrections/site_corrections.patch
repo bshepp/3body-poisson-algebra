@@ -64,7 +64,7 @@ index aae4cd8..51cf6e1 100644
      </div>
    </div>
 diff --git a/website/tracker.html b/website/tracker.html
-index 98d9d06..648aba2 100644
+index 98d9d06..640823f 100644
 --- a/website/tracker.html
 +++ b/website/tracker.html
 @@ -523,7 +523,7 @@ body::before {
@@ -131,7 +131,7 @@ index 98d9d06..648aba2 100644
          <div class="phase-items">
            <div class="work-item"><span class="id">2.1</span><div><div class="title">N=5 Level 1–2</div><div class="desc">Third data point for d_N(k) vs N. Result: N=5 gives [10, 25, 145]. Formula L2(N)=N(4N²−9N+3)/2 (N≥4) confirmed. L3 came later: 5,965 (item 5.7).</div></div><span class="chip chip-done">Done</span></div>
 -          <div class="work-item"><span class="id">2.2</span><div><div class="title">N=4 with 1/r², 1/r³, log(r)</div><div class="desc">Result: all three potentials confirmed [6, 14, 62] (Apr 1, 2026, 500 samples each). Paper 3 prediction #2 confirmed: potential invariance holds at N=4.</div></div><span class="chip chip-done">Done</span></div>
-+          <div class="work-item"><span class="id">2.2</span><div><div class="title">N=4 with 1/r², 1/r³, log(r)</div><div class="desc">Result: all three potentials confirmed [6, 14, 62] (Apr 1, 2026, 500 samples each). Paper 3 prediction #2 confirmed through level 2. At level 3, log r differs: 1,186 against 1,260 in the plane (December 2026).</div></div><span class="chip chip-done">Done</span></div>
++          <div class="work-item"><span class="id">2.2</span><div><div class="title">N=4 with 1/r², 1/r³, log(r)</div><div class="desc">Result: all three potentials confirmed [6, 14, 62] (Apr 1, 2026, 500 samples each). Paper 3 prediction #2 confirmed through level 2. At level 3, log r with equal pair couplings differs: 1,186 against 1,260 in the plane (December 2026).</div></div><span class="chip chip-done">Done</span></div>
            <div class="work-item"><span class="id">2.3</span><div><div class="title">r⁴ Potential (Regular)</div><div class="desc">Result: classical [3, 6, 17, 116]; quantum [3, 6, 17, 116] (no growth). Quantum corrections exist but are linearly dependent. Unlike the singular potentials, r⁴ gains nothing from quantization.</div></div><span class="chip chip-done">Done</span></div>
            <div class="work-item"><span class="id">2.4</span><div><div class="title">Charge Sweep Phase 3 (+1/+q/−1)</div><div class="desc">All 20 integers q = 1 to 20 give [3, 6, 17, 116], by exact rank over ℚ (April 15, 2026).</div></div><span class="chip chip-done">Done</span></div>
            <div class="work-item"><span class="id">2.5</span><div><div class="title">S₄ Tier Decomposition (N=4)</div><div class="desc">Decomposition done April 15, 2026: the six pairs split as triv + std + hook, and of 23,226 candidates through level 3, 1,260 are independent. How the tiers split for N=4 is still open.</div></div><span class="chip chip-done">Done</span></div>
@@ -171,8 +171,8 @@ index 98d9d06..648aba2 100644
 -            <tr><td>Spatial dimension d</td><td style="color:var(--text-secondary)">d = 1, 2, 3</td><td class="inv-yes">✓ Invariant</td><td class="inv-yes">✓ Invariant</td><td class="inv-unknown">d=1 only</td></tr>
 -            <tr><td>Potential type</td><td style="color:var(--text-secondary)">1/r, 1/r², 1/r³, 1/r⁴, log(r), composite</td><td class="inv-yes">✓ Invariant</td><td class="inv-yes">✓ Confirmed</td><td class="inv-unknown">1/r only</td></tr>
 +            <tr><td>Mass ratios</td><td style="color:var(--text-secondary)">0.001 to 10⁶ (25+ configs)</td><td class="inv-yes">✓ to level 3</td><td class="inv-yes">✓ (3 configs)</td><td class="inv-unknown">-</td></tr>
-+            <tr><td>Spatial dimension d</td><td style="color:var(--text-secondary)">d = 1, 2, 3</td><td class="inv-yes">✓ to level 3</td><td class="inv-yes">✓ to level 3 (1/r)</td><td class="inv-unknown">differs at N=5, level 3</td></tr>
-+            <tr><td>Potential type</td><td style="color:var(--text-secondary)">1/r, 1/r², 1/r³, 1/r⁴, log(r), composite</td><td class="inv-yes">✓ to level 3</td><td class="inv-yes">✓ to level 2; log r differs at level 3</td><td class="inv-unknown">1/r only</td></tr>
++            <tr><td>Spatial dimension d</td><td style="color:var(--text-secondary)">d = 1, 2, 3</td><td class="inv-yes">✓ to level 3</td><td class="inv-yes">✓ to level 3 (1/r; all orderings on a line)</td><td class="inv-unknown">differs at N=5, level 3</td></tr>
++            <tr><td>Potential type</td><td style="color:var(--text-secondary)">1/r, 1/r², 1/r³, 1/r⁴, log(r), composite</td><td class="inv-yes">✓ to level 3</td><td class="inv-yes">✓ to level 2; log r with equal pair couplings differs at level 3</td><td class="inv-unknown">1/r only</td></tr>
              <tr><td>Charge sign</td><td style="color:var(--text-secondary)">All-attract, all-repulse, mixed</td><td class="inv-yes">✓ Invariant</td><td class="inv-unknown">Not tested</td><td class="inv-unknown">-</td></tr>
              <tr><td>Charge magnitude</td><td style="color:var(--text-secondary)">|q| = 1–20 (all 20 values)</td><td class="inv-yes">✓ Invariant</td><td class="inv-unknown">Not tested</td><td class="inv-unknown">-</td></tr>
            </tbody>
@@ -199,14 +199,14 @@ index 98d9d06..648aba2 100644
          <h4>Universality Conjecture (Revised, March 2026)</h4>
          <p>For N ≥ 3 particles in d ≥ 1 spatial dimensions, interacting via a singular central potential: (1) the pairwise Poisson algebra is infinite-dimensional; (2) the cumulative dimension sequence d_N(n) depends only on N; (3) the sequence is independent of spatial dimension, potential type (within singular class), mass ratios, and charge configurations.</p>
 -        <p style="margin-top:0.6rem;"><strong>Update, December 2026:</strong> (1) used to claim infinite GK dimension, which is wrong. In the plane, (3) holds in every case computed. On a line it holds through level 3 and then fails: level 4 is 5,026 for equal masses and 5,042 for generic ones, against 5,914 in the plane (modular ranks). The old claim that regular potentials give finite algebras is also wrong: in the plane, only r² is known to close.</p>
-+        <p style="margin-top:0.6rem;"><strong>Update, December 2026:</strong> (1) used to claim infinite GK dimension, which is wrong. Part (3) holds for three bodies through level 3, in every case computed. Beyond that it fails (modular ranks, not proofs). At level 4 in the plane the dimension depends on the potential: 5,914 for 1/r, 1/r³, 1/r⁴, Yukawa and a generic power of r, but 5,895 for 1/r² and 5,453 for log r. In 3D, 1/r again gives 5,914. On a line, counting all orderings of the bodies, level 4 for 1/r is 5,026 for equal masses and 5,042 for generic ones. For four bodies at level 3 with equal masses, log r gives 1,186 in the plane where 1/r gives 1,260. For five bodies at level 3, 1/r gives 6,000 in the plane and 5,965 on a line (all orderings). The old claim that regular potentials give finite algebras is also wrong: in the plane, only r² is known to close.</p>
++        <p style="margin-top:0.6rem;"><strong>Update, December 2026:</strong> (1) used to claim infinite GK dimension, which is wrong. Part (3) holds for three bodies through level 3, in every case computed. Beyond that it fails (modular ranks, not proofs). At level 4 in the plane with equal masses the dimension depends on the potential: 5,914 for 1/r, 1/r³, 1/r⁴, Yukawa and a generic power of r, but 5,895 for 1/r² and 5,453 for log r. In 3D, 1/r again gives 5,914. On a line, counting all orderings of the bodies, level 4 for 1/r is 5,026 for three identical bodies, 5,027 when only the masses are made generic, and 5,042 when the pair couplings are generic too. A pair coupling is the strength of one pair's interaction. In gravity it is the product of the two masses. For four bodies at level 3 in the plane, 1/r gives 1,260. log r gives 1,186 when the pair couplings are equal, for every set of masses tried, and 1,260 when they are generic. For five bodies at level 3, 1/r gives 6,000 in the plane and 5,965 on a line (all orderings). The old claim that regular potentials give finite algebras is also wrong: in the plane, only r² is known to close.</p>
          <div class="evidence-grid">
            <div class="evidence"><span class="check">✓</span> N=3 sequence proved</div>
            <div class="evidence"><span class="check">✓</span> N=4 sequence [6,14,62,1260]</div>
            <div class="evidence"><span class="check">✓</span> Mass invariance proved over ℚ(m₁,m₂,m₃)</div>
 -          <div class="evidence"><span class="check">✓</span> d-independence (d=1,2,3) through level 3</div>
 -          <div class="evidence"><span class="check">✓</span> Potential-type invariance (5+ types)</div>
-+          <div class="evidence"><span class="check">✓</span> d-independence (d=1,2,3) through level 3 for N=3 and N=4 (1/r)</div>
++          <div class="evidence"><span class="check">✓</span> d-independence (d=1,2,3) through level 3 for N=3 and N=4 (1/r; on a line, all orderings)</div>
 +          <div class="evidence"><span class="check">✓</span> Potential-type invariance for N=3 through level 3</div>
            <div class="evidence"><span class="check">✓</span> Charge-sign invariance</div>
            <div class="evidence"><span class="check">✓</span> N=5 sequence [10,25,145]</div>
@@ -243,7 +243,7 @@ index 98d9d06..648aba2 100644
            <div class="evidence"><span class="check">✓</span> <strong>P1:</strong> N=5, d=1 → [10, 25, 145] confirmed through L2; L3 = 5,965 (modular rank, Jul 2026)</div>
 -          <div class="evidence"><span class="check">✓</span> <strong>P2:</strong> N=4 with 1/r², 1/r³, log(r) → all confirmed [6, 14, 62] (Apr 1, 2026)</div>
 -          <div class="evidence"><span class="check">✓</span> <strong>P3:</strong> d(4) for 1/r² → matches d(4) = 5,914 for 1/r (modular rank, Jul 2026; also 1/r³)</div>
-+          <div class="evidence"><span class="check">✓</span> <strong>P2:</strong> N=4 with 1/r², 1/r³, log(r) → all confirmed [6, 14, 62] (Apr 1, 2026). At level 3, 1/r² and 1/r³ give 1,260 like 1/r, but log r gives 1,186 in the plane (December 2026)</div>
++          <div class="evidence"><span class="check">✓</span> <strong>P2:</strong> N=4 with 1/r², 1/r³, log(r) → all confirmed [6, 14, 62] (Apr 1, 2026). At level 3, 1/r² and 1/r³ give 1,260 like 1/r, but log r with equal pair couplings gives 1,186 in the plane (December 2026)</div>
 +          <div class="evidence"><span class="pending">✗</span> <strong>P3:</strong> failed. d(4) for 1/r² is 5,895, not the 5,914 of 1/r (December 2026). The match reported in July counted formulas with 1/r as a free symbol, not functions. 1/r³ does give 5,914</div>
          </div>
        </div>

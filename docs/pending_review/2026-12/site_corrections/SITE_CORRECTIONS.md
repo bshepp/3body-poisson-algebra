@@ -1,8 +1,38 @@
-# Proposed site corrections (draft for Brian's review)
+# Site corrections of December 2026
 
-**Status: draft, nothing applied or deployed. Written by Claude, 2026-12-17.** Source of every number: `../PHASE2_RESULTS.md`.
+**Status: applied to `website/` on 2026-12-26. That commit deployed nothing: the live site changes only when the four pages are uploaded.** Drafted by Claude on 2026-12-17 and checked in the audit of 2026-12-25. Source of the numbers: `../PHASE2_RESULTS.md`, and for the mass and coupling values the table below.
 
-The patch `site_corrections.patch` holds exactly the edits below. `build_patch.py` rebuilds both files; to drop an edit, delete its `ed(...)` line and rerun.
+The patch `site_corrections.patch` holds exactly the edits below. `build_patch.py` built both files from the pages as they were before the patch. It stops if run again, because the pages have changed.
+
+## What changed from the draft of 17 December
+
+The audit of 25 December checked every number in the draft and found them right. It asked for three changes of wording. They are in edits 20, 21, 24, 28, 31 and 32.
+
+1. Edit 20 said that on a line level 4 for 1/r is 5,026 for equal masses and 5,042 for generic ones. The 5,042 needs generic pair couplings as well as generic masses. With generic masses and equal couplings it is 5,027.
+2. Edits 20, 24, 28 and 32 gave 1,186 for log r with four bodies, for equal masses or with no condition. The condition is equal pair couplings. With generic couplings log r gives 1,260.
+3. Edits 21 and 31 said that for four bodies the dimension of space does not matter through level 3. On a line that holds when all orderings of the bodies are counted. One fixed order gives 1,232.
+
+Edit 20 also gained the words "with equal masses" in its sentence on the plane, to match edits 2 and 26.
+
+The pair coupling c_ij is the factor in H_ij = |p_i|²/2m_i + |p_j|²/2m_j + c_ij V(r_ij). The December runs with unequal masses set c_ij = m_i m_j, so masses and couplings changed together. The audit ran them apart. Each value is a rank mod p of functions at random points, with p1 = 2³¹ − 1 and p2 = 2147483399.
+
+| case | masses | couplings | value | primes |
+|---|---|---|---|---|
+| Three bodies, line, all orderings, 1/r, level 4 | equal | equal | 5,026 | p1, p2 |
+| same | 2:3:7 | equal | 5,027 | p1, p2 |
+| same | 1:1:5 | equal | 5,027 | p1 |
+| same | 2:3:7 | m_i m_j | 5,042 | p1 |
+| same | 5:11:13 | 2, 3, 7 | 5,042 | p1, p2 |
+| Four bodies, plane, log r, level 3 | equal | equal | 1,186 | p1, p2 |
+| same | 1:1:1:5 | equal | 1,186 | p1 |
+| same | 2:3:7:11 | equal | 1,186 | p1 |
+| same | equal | 2, 3, 5, 7, 11, 13 | 1,260 | p1, p2 |
+| same | 2:3:7:11 | m_i m_j | 1,260 | p1 |
+| Four bodies, line, one fixed order, 1/r, level 3 | equal | equal | 1,232 | p1 |
+
+The rows with equal masses and equal couplings, the rows with couplings m_i m_j, and the 1,232 are also in `../PHASE2_RESULTS.md`. The other six rows come from the audit, whose scripts and logs are not in the repository.
+
+## The edits
 
 ### 1. `index.html`: Quantum callout
 
@@ -122,13 +152,13 @@ The patch `site_corrections.patch` holds exactly the edits below. `build_patch.p
 
 **Before:** Update, December 2026: (1) used to claim infinite GK dimension, which is wrong. In the plane, (3) holds in every case computed. On a line it holds through level 3 and then fails: level 4 is 5,026 for equal masses and 5,042 for generic ones, against 5,914 in the plane (modular ranks). The old claim that regular potentials give finite algebras is also wrong: in the plane, only r² is known to close.
 
-**After:** Update, December 2026: (1) used to claim infinite GK dimension, which is wrong. Part (3) holds for three bodies through level 3, in every case computed. Beyond that it fails (modular ranks, not proofs). At level 4 in the plane the dimension depends on the potential: 5,914 for 1/r, 1/r³, 1/r⁴, Yukawa and a generic power of r, but 5,895 for 1/r² and 5,453 for log r. In 3D, 1/r again gives 5,914. On a line, counting all orderings of the bodies, level 4 for 1/r is 5,026 for equal masses and 5,042 for generic ones. For four bodies at level 3 with equal masses, log r gives 1,186 in the plane where 1/r gives 1,260. For five bodies at level 3, 1/r gives 6,000 in the plane and 5,965 on a line (all orderings). The old claim that regular potentials give finite algebras is also wrong: in the plane, only r² is known to close.
+**After:** Update, December 2026: (1) used to claim infinite GK dimension, which is wrong. Part (3) holds for three bodies through level 3, in every case computed. Beyond that it fails (modular ranks, not proofs). At level 4 in the plane with equal masses the dimension depends on the potential: 5,914 for 1/r, 1/r³, 1/r⁴, Yukawa and a generic power of r, but 5,895 for 1/r² and 5,453 for log r. In 3D, 1/r again gives 5,914. On a line, counting all orderings of the bodies, level 4 for 1/r is 5,026 for three identical bodies, 5,027 when only the masses are made generic, and 5,042 when the pair couplings are generic too. A pair coupling is the strength of one pair's interaction. In gravity it is the product of the two masses. For four bodies at level 3 in the plane, 1/r gives 1,260. log r gives 1,186 when the pair couplings are equal, for every set of masses tried, and 1,260 when they are generic. For five bodies at level 3, 1/r gives 6,000 in the plane and 5,965 on a line (all orderings). The old claim that regular potentials give finite algebras is also wrong: in the plane, only r² is known to close.
 
 ### 21. `tracker.html`: Universality conjecture, evidence item
 
 **Before:** d-independence (d=1,2,3) through level 3
 
-**After:** d-independence (d=1,2,3) through level 3 for N=3 and N=4 (1/r)
+**After:** d-independence (d=1,2,3) through level 3 for N=3 and N=4 (1/r; on a line, all orderings)
 
 ### 22. `tracker.html`: Universality conjecture, evidence item
 
@@ -146,7 +176,7 @@ The patch `site_corrections.patch` holds exactly the edits below. `build_patch.p
 
 **Before:** all confirmed [6, 14, 62] (Apr 1, 2026)
 
-**After:** all confirmed [6, 14, 62] (Apr 1, 2026). At level 3, 1/r² and 1/r³ give 1,260 like 1/r, but log r gives 1,186 in the plane (December 2026)
+**After:** all confirmed [6, 14, 62] (Apr 1, 2026). At level 3, 1/r² and 1/r³ give 1,260 like 1/r, but log r with equal pair couplings gives 1,186 in the plane (December 2026)
 
 ### 25. `tracker.html`: Prediction P3
 
@@ -170,7 +200,7 @@ The patch `site_corrections.patch` holds exactly the edits below. `build_patch.p
 
 **Before:** Paper 3 prediction #2 confirmed: potential invariance holds at N=4.
 
-**After:** Paper 3 prediction #2 confirmed through level 2. At level 3, log r differs: 1,186 against 1,260 in the plane (December 2026).
+**After:** Paper 3 prediction #2 confirmed through level 2. At level 3, log r with equal pair couplings differs: 1,186 against 1,260 in the plane (December 2026).
 
 ### 29. `tracker.html`: Scaling table note
 
@@ -188,10 +218,10 @@ The patch `site_corrections.patch` holds exactly the edits below. `build_patch.p
 
 **Before:** ✓ Invariant | ✓ Invariant | d=1 only
 
-**After:** ✓ to level 3 | ✓ to level 3 (1/r) | differs at N=5, level 3
+**After:** ✓ to level 3 | ✓ to level 3 (1/r; all orderings on a line) | differs at N=5, level 3
 
 ### 32. `tracker.html`: Evidence matrix, potential row
 
 **Before:** ✓ Invariant | ✓ Confirmed | 1/r only
 
-**After:** ✓ to level 3 | ✓ to level 2; log r differs at level 3 | 1/r only
+**After:** ✓ to level 3 | ✓ to level 2; log r with equal pair couplings differs at level 3 | 1/r only
