@@ -201,11 +201,11 @@ def fig_svd_spectrum():
 
     ckpt_path = os.path.join(os.path.dirname(__file__), "..", "nbody",
                              "checkpoints_N3_d1_1r2")
+    ckpt_file = os.path.join(ckpt_path, "level_3.pkl")
     eval_matrix = None
 
     try:
         import pickle
-        ckpt_file = os.path.join(ckpt_path, "level_3.pkl")
         if os.path.exists(ckpt_file):
             with open(ckpt_file, "rb") as f:
                 ckpt = pickle.load(f)
@@ -215,13 +215,12 @@ def fig_svd_spectrum():
         print(f"  Warning: couldn't load checkpoint: {e}")
 
     if eval_matrix is None:
-        print("  SVD spectrum: reconstructing from saved run data...")
-        svals = np.concatenate([
-            np.logspace(np.log10(4.5), np.log10(0.0003), 116),
-            np.full(40, 1e-15),
-        ])
-    else:
-        _, svals, _ = np.linalg.svd(eval_matrix, full_matrices=False)
+        # No stand-in data: the spectrum is drawn only from a computed matrix.
+        print("  SVD spectrum: not drawn, no evaluation matrix at "
+              f"{os.path.normpath(ckpt_file)}")
+        return False
+
+    _, svals, _ = np.linalg.svd(eval_matrix, full_matrices=False)
 
     fig, ax = plt.subplots(figsize=(7, 5))
     idx = np.arange(1, len(svals) + 1)
@@ -252,6 +251,7 @@ def fig_svd_spectrum():
     plt.savefig(path.replace(".png", ".pdf"), bbox_inches="tight")
     plt.close()
     print(f"  Saved {path}")
+    return True
 
 
 # ===================================================================
@@ -355,7 +355,7 @@ if __name__ == "__main__":
     fig_mass_invariance()
 
     print("Figure 4: SVD spectrum")
-    fig_svd_spectrum()
+    svd_drawn = fig_svd_spectrum()
 
     print("Figure 5: Dimension grid")
     fig_dimension_grid()
@@ -363,4 +363,7 @@ if __name__ == "__main__":
     print("\nTable: Full comparison")
     generate_table()
 
-    print("\nAll artifacts generated successfully.")
+    if svd_drawn:
+        print("\nAll artifacts generated successfully.")
+    else:
+        print("\nDone. Figure 4 (SVD spectrum) was not drawn; see above.")

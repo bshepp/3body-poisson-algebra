@@ -71,27 +71,6 @@ exact = df[(df["N"] == 3) & (df["is_exact"] == True) & (df["dim_L3"].notna())]
 print(exact[["potential", "bracket_type", "dim_L3"]].to_string(index=False))
 ```
 
-Output (abridged):
-
-```
-    potential bracket_type  dim_L3
-         1/r      poisson     116
-       1/r^2      poisson     116
-       1/r^3      poisson     116
-       1/r^4      poisson     116
-         r^4      poisson     116
-         r^5      poisson     116
-          ...          ...     ...
-         r^10     poisson     116
-         log      poisson     116
-  composite(...)  poisson     116
-     yukawa(...)  poisson     116
-         1/r        moyal     117    # quantum: +1
-         r^1      poisson       5    # exceptional
-         r^2      poisson      15    # exceptional
-         r^3      poisson     109    # exceptional
-```
-
 Sixteen different potentials, singular and polynomial, power-law, transcendental, and exponentially screened, all produce dimension 116 at level 3. Only three are exceptional:
 
 - **\\(r^1\\) (linear)**: The algebra closes at dimension 5. It is the filiform nilpotent Lie algebra \\(L_{5,2}\\).
@@ -136,21 +115,6 @@ The `physical_systems` split tests this at extreme astrophysical mass ratios:
 ds = load_dataset("bshepp/pairwise-poisson-algebras", "physical_systems")
 df = ds["train"].to_pandas()
 print(df[["system_label", "category", "matches_universal"]].to_string(index=False))
-```
-
-```
-              system_label        category  matches_universal
-           Helium Atom           atomic              True
-              H- Ion              atomic              True
-              H3+ Ion         molecular              True
-        Ozone Nuclei          molecular              True
-     Sun-Earth-Moon      astrophysical              True
-  Sun-Jupiter-Asteroid  astrophysical              True
-    Triple BH (LISA)    astrophysical              True
-       Tritium/He-3          nuclear              True
-      Dusty Plasma           plasma              True
-           p-n-n            nuclear              True
-                ...              ...               ...
 ```
 
 From the hydrogen molecular ion \\(m = 1836\, m_e\\) to Yukawa nuclear systems (tritium/He-3, proton-neutron-neutron scattering), the algebra is always [3, 6, 17, 116]. At the most extreme ratio in the dataset, the Sun-Jupiter-Asteroid system (\\(10^{10}\\)), the direct float64 numerical rank drops to 91-100 because the SVD conditioning breaks down at that dynamic range, not because the algebra changes: the symbolic proof over \\(\mathbb{Q}(m_1, m_2, m_3)\\) establishes that the true rank remains 116 for generic masses; these physical values show no sign of lying on an exceptional subvariety.
