@@ -7101,3 +7101,42 @@ equal-mass Lagrange triangle.
 `tracker.html`. A full sync was not run: the July wording corrections are still held for review
 (commit `92ceb0d`), and the local `data/figures/manifest.json` no longer matches what `figures.html`
 reads. The deploy note in `project_status.md` said the live site carries current `main`; corrected.
+
+## 2026-12-25/26 — full audit; 38 site corrections live
+
+**1. Audit of 25 December (done with Claude).** It checked every number in the site corrections
+drafted on 17 December and found them right. It asked for three changes of wording; they are at the
+top of `docs/pending_review/2026-12/site_corrections/SITE_CORRECTIONS.md`. The report is not in the
+repository yet. Its other findings wait for review.
+
+**2. Removals (commit `b9c0828`).** `papers/arXiv-gr-qc9712085v1.gz` was the source of an unrelated
+arXiv paper and is out of the tree. It is still in the history and in tags v0.1.0 and v0.2.0.
+`papers/calogero/svd_spectrum_calogero_1D.pdf` did not come from a computation and is removed.
+`papers/calogero/generate_artifacts.py` now draws that figure only from a stored evaluation matrix.
+Two blocks in `article/hf_article_physics.md` were shown as output that the code above them does not
+print. They are removed.
+
+**3. Site corrections (pull request 5, merged as `f3f2341`).** 38 edits to four pages: `index.html` 4,
+`about.html` 1, `article.html` 1, `tracker.html` 32. Edits 1 to 32 are the December draft (commit
+`ebe8a43`). Edits 33 to 38 correct six more statements on the tracker (commit `8b4482a`). The pages
+now say the following. The Moyal bracket gives 3, 6, 17, 116, and the 117 came from an error in our
+code. The neural sweep gives three values at level 3: 119, 117 and 47. Level 4 depends on the
+potential: in the plane with equal masses 1/r gives 5,914, 1/r^2 gives 5,895 and log r gives 5,453.
+On a line, level 4 for 1/r is 5,026, 5,027 or 5,042, depending on the masses and the pair couplings.
+Four bodies in the plane with log r give 1,186 at level 3 when the pair couplings are equal, and
+1,260 when they are generic. `SITE_CORRECTIONS.md` has the text before and after each edit.
+
+**4. Site deploy, 26 December.** The four pages were uploaded by name with `aws s3 cp` (content type
+`text/html;charset=utf-8`) and invalidated in CloudFront, together with `/`. No sync was run. Before
+the upload the four live pages equalled the pages at `b9c0828`, so the upload changed only the
+corrected places. After it, the twelve tracked pages and icons under `website/` equal the live
+copies, line endings aside. The bucket has no versioning. The deploy note in `project_status.md` is
+brought up to date.
+
+**5. Not corrected yet.** The home page headline, the article body, the data files behind the
+Datasets and Interactive pages, and the figure titles. The data files are not in git: `website/data/`
+exists only on disk and in the bucket. Section 1 of `docs/project_status.md` still reports the
+quantum sequence as 3, 6, 17, 117.
+
+**6. Housekeeping.** The status line of `SITE_CORRECTIONS.md` said the pages were not deployed;
+corrected. `CLAUDE.local.md` is now in `.gitignore`.

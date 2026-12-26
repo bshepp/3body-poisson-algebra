@@ -49,6 +49,7 @@ heartbeats/
 .vscode/
 .idea/
 .claude/
+CLAUDE.local.md
 *.swp
 *.swo
 

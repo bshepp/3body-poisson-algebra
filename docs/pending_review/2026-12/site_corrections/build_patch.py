@@ -120,7 +120,7 @@ ed(T, "Planned paper 5, title", 'and the 117th generator</div>', None, 'and the 
 def plain(s): s = re.sub(r"</t[dh]>\s*<t[dh]", " | <td", s); s = re.sub(r"</(div|p|h\d)>", " ", s); return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", s))).strip()
 HEADER = '''# Site corrections of December 2026
 
-**Status: applied to `website/` on 2026-12-26, in two commits. Neither deployed anything: the live site changes only when the four pages are uploaded.** Edits 1 to 32 were drafted by Claude on 2026-12-17 and checked in the audit of 2026-12-25. Edits 33 to 38 were written by Claude on 2026-12-26. Source of the numbers: `../PHASE2_RESULTS.md`, and for the mass and coupling values the table below.
+**Status: applied to `website/` on 2026-12-26, in two commits, and live since the same day. The four pages were uploaded by name and invalidated; no sync was run.** Edits 1 to 32 were drafted by Claude on 2026-12-17 and checked in the audit of 2026-12-25. Edits 33 to 38 were written by Claude on 2026-12-26. Source of the numbers: `../PHASE2_RESULTS.md`, and for the mass and coupling values the table below.
 
 The patch `site_corrections.patch` holds exactly the edits below. `build_patch.py` built both files from the pages as they were before the patch. It stops if run again, because the pages have changed.
 
