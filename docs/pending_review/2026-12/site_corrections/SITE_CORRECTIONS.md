@@ -1,6 +1,6 @@
 # Site corrections of December 2026
 
-**Status: applied to `website/` on 2026-12-26. That commit deployed nothing: the live site changes only when the four pages are uploaded.** Drafted by Claude on 2026-12-17 and checked in the audit of 2026-12-25. Source of the numbers: `../PHASE2_RESULTS.md`, and for the mass and coupling values the table below.
+**Status: applied to `website/` on 2026-12-26, in two commits. Neither deployed anything: the live site changes only when the four pages are uploaded.** Edits 1 to 32 were drafted by Claude on 2026-12-17 and checked in the audit of 2026-12-25. Edits 33 to 38 were written by Claude on 2026-12-26. Source of the numbers: `../PHASE2_RESULTS.md`, and for the mass and coupling values the table below.
 
 The patch `site_corrections.patch` holds exactly the edits below. `build_patch.py` built both files from the pages as they were before the patch. It stops if run again, because the pages have changed.
 
@@ -31,6 +31,10 @@ The pair coupling c_ij is the factor in H_ij = |p_i|²/2m_i + |p_j|²/2m_j + c_i
 | Four bodies, line, one fixed order, 1/r, level 3 | equal | equal | 1,232 | p1 |
 
 The rows with equal masses and equal couplings, the rows with couplings m_i m_j, and the 1,232 are also in `../PHASE2_RESULTS.md`. The other six rows come from the audit, whose scripts and logs are not in the repository.
+
+## Edits 33 to 38
+
+The 32 edits of the draft left six statements on the tracker that were wrong or out of step with the corrected text. Edits 33 to 38 correct them. They went in as a second commit. They use only numbers that are in the table above or in `../PHASE2_RESULTS.md`.
 
 ## The edits
 
@@ -225,3 +229,39 @@ The rows with equal masses and equal couplings, the rows with couplings m_i m_j,
 **Before:** ✓ Invariant | ✓ Confirmed | 1/r only
 
 **After:** ✓ to level 3 | ✓ to level 2; log r with equal pair couplings differs at level 3 | 1/r only
+
+### 33. `tracker.html`: Timeline, scaling probes entry
+
+**Before:** N=4 potential universality confirmed for 1/r², 1/r³, log(r).
+
+**After:** N=4 potential universality confirmed for 1/r², 1/r³, log(r) through level 2. Correction, December 2026: at level 3, log r with equal pair couplings gives 1,186 in the plane, where 1/r gives 1,260.
+
+### 34. `tracker.html`: Timeline tier entry and Paper 2 card (2 places)
+
+**Before:** 32 syzygies + 8 true zeros.
+
+**After:** 40 linear relations among the 156 brackets (the earlier split into 32 syzygies + 8 true zeros was not real: no bracket is zero).
+
+### 35. `tracker.html`: Work item 2.3
+
+**Before:** Unlike the singular potentials, r⁴ gains nothing from quantization.
+
+**After:** r⁴ gains nothing from quantization, and neither do the singular potentials (corrected December 2026; see 5.1).
+
+### 36. `tracker.html`: Work item 4.3, sentence on a line
+
+**Before:** On a line our modular runs give less, and the value depends on the masses: 5,026 for equal masses, 5,042 for generic ones.
+
+**After:** On a line, counting all orderings of the bodies, our modular runs give less: 5,026 for three identical bodies, 5,027 when only the masses are made generic, and 5,042 when the pair couplings (the strength of each pair's interaction) are generic too.
+
+### 37. `tracker.html`: Evidence matrix, charge rows (2 places)
+
+**Before:** ✓ Invariant | Not tested
+
+**After:** ✓ to level 3 | Not tested
+
+### 38. `tracker.html`: Planned paper 5, title
+
+**Before:** and the 117th generator
+
+**After:** and the 117th generator (withdrawn December 2026)

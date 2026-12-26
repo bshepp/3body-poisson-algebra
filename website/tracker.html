@@ -558,7 +558,7 @@ body::before {
         <div class="timeline-entry milestone">
           <div class="timeline-date">April 2026</div>
           <div class="timeline-title">N=5–8 Scaling Probes Complete</div>
-          <div class="timeline-body">First dimension sequences beyond N=4: N=5→[10,25,145], N=6→[15,39,279], N=7→[21,56,476]. Confirms d(0)=C(N,2) pattern. N=4 potential universality confirmed for 1/r², 1/r³, log(r).</div>
+          <div class="timeline-body">First dimension sequences beyond N=4: N=5→[10,25,145], N=6→[15,39,279], N=7→[21,56,476]. Confirms d(0)=C(N,2) pattern. N=4 potential universality confirmed for 1/r², 1/r³, log(r) through level 2. <strong>Correction, December 2026:</strong> at level 3, log r with equal pair couplings gives 1,186 in the plane, where 1/r gives 1,260.</div>
         </div>
 
         <div class="timeline-entry milestone">
@@ -582,7 +582,7 @@ body::before {
         <div class="timeline-entry milestone">
           <div class="timeline-date">Feb–Mar 2026</div>
           <div class="timeline-title">S₃ Tier Decomposition Established</div>
-          <div class="timeline-body">Level-3: 52 + 44 + 16 + 4 = 116 generators. Integer-quantized scaling exponents (α = 0,1,2,3). CG decomposition: 24A + 28A' + 52E (E-fraction = 2/3 constant). 32 syzygies + 8 true zeros.</div>
+          <div class="timeline-body">Level-3: 52 + 44 + 16 + 4 = 116 generators. Integer-quantized scaling exponents (α = 0,1,2,3). CG decomposition: 24A + 28A' + 52E (E-fraction = 2/3 constant). 40 linear relations among the 156 brackets (the earlier split into 32 syzygies + 8 true zeros was not real: no bracket is zero).</div>
         </div>
 
         <div class="timeline-entry milestone">
@@ -756,7 +756,7 @@ body::before {
         <div class="phase-items">
           <div class="work-item"><span class="id">2.1</span><div><div class="title">N=5 Level 1–2</div><div class="desc">Third data point for d_N(k) vs N. Result: N=5 gives [10, 25, 145]. Formula L2(N)=N(4N²−9N+3)/2 (N≥4) confirmed. L3 came later: 5,965 (item 5.7).</div></div><span class="chip chip-done">Done</span></div>
           <div class="work-item"><span class="id">2.2</span><div><div class="title">N=4 with 1/r², 1/r³, log(r)</div><div class="desc">Result: all three potentials confirmed [6, 14, 62] (Apr 1, 2026, 500 samples each). Paper 3 prediction #2 confirmed through level 2. At level 3, log r with equal pair couplings differs: 1,186 against 1,260 in the plane (December 2026).</div></div><span class="chip chip-done">Done</span></div>
-          <div class="work-item"><span class="id">2.3</span><div><div class="title">r⁴ Potential (Regular)</div><div class="desc">Result: classical [3, 6, 17, 116]; quantum [3, 6, 17, 116] (no growth). Quantum corrections exist but are linearly dependent. Unlike the singular potentials, r⁴ gains nothing from quantization.</div></div><span class="chip chip-done">Done</span></div>
+          <div class="work-item"><span class="id">2.3</span><div><div class="title">r⁴ Potential (Regular)</div><div class="desc">Result: classical [3, 6, 17, 116]; quantum [3, 6, 17, 116] (no growth). Quantum corrections exist but are linearly dependent. r⁴ gains nothing from quantization, and neither do the singular potentials (corrected December 2026; see 5.1).</div></div><span class="chip chip-done">Done</span></div>
           <div class="work-item"><span class="id">2.4</span><div><div class="title">Charge Sweep Phase 3 (+1/+q/−1)</div><div class="desc">All 20 integers q = 1 to 20 give [3, 6, 17, 116], by exact rank over ℚ (April 15, 2026).</div></div><span class="chip chip-done">Done</span></div>
           <div class="work-item"><span class="id">2.5</span><div><div class="title">S₄ Tier Decomposition (N=4)</div><div class="desc">Decomposition done April 15, 2026: the six pairs split as triv + std + hook, and of 23,226 candidates through level 3, 1,260 are independent. How the tiers split for N=4 is still open.</div></div><span class="chip chip-done">Done</span></div>
           <div class="work-item"><span class="id">2.6</span><div><div class="title">Harmonic Dimension 15: Rep Theory Derivation</div><div class="desc">Identified in May 2026 as the Jacobi algebra sp(4,ℝ) ⋉ h₂, by matching invariants.</div></div><span class="chip chip-done">Done</span></div>
@@ -790,7 +790,7 @@ body::before {
         <div class="phase-items">
           <div class="work-item"><span class="id">4.1</span><div><div class="title">Independent CAS Verification (Mathematica and SageMath)</div><div class="desc">Wolfram Language 14.3 reproduces [3, 6, 17, 116] for both 1/r (40s) and 1/r² (50s), and the harmonic closure [3, 6, 13, 15, 15] through L=4 (Apr 21, 2026). Independent rank algorithm: <code>MatrixRank</code> over <code>Rationals</code> on a <code>SparseArray</code>. SageMath confirms both with ranks modulo a large prime (May 2026). The headline numbers now stand on three separate systems: two exact rational ranks (SymPy and Wolfram) plus a modular one (SageMath).</div></div><span class="chip chip-done">Done</span></div>
           <div class="work-item"><span class="id">4.2</span><div><div class="title">OEIS Submission of [3, 6, 17, 116]: <a href="https://oeis.org/A395423" target="_blank" rel="noopener" style="color:var(--phosphor); text-decoration:none;">A395423</a></div><div class="desc">Submitted Apr 21, 2026; published Jul 29, 2026 as <strong>A395423</strong>. Extended to a(4) = 5914 by Robert P. P. McKone, Nov 2026. Four further candidate sequences drafted (N=4 singular, N=3 harmonic, L2 closed-form, A095794 cross-reference) for follow-on submission.</div></div><span class="chip chip-done">Done</span></div>
-          <div class="work-item"><span class="id">4.3</span><div><div class="title">Level-4 Dimension: d(4) = 5,914</div><div class="desc">Proved by Robert P. P. McKone for equal masses, planar, 1/r (OEIS A395423, Nov 2026). Our modular computations support the result. <strong>Correction, December 2026:</strong> they do not give the same value for 1/r². Level 4 depends on the potential. In the plane with equal masses we get 5,914 for 1/r³, 1/r⁴, Yukawa and a generic power of r, but 5,895 for 1/r² and 5,453 for log r (computed, not proved). On a line our modular runs give less, and the value depends on the masses: 5,026 for equal masses, 5,042 for generic ones.</div></div><span class="chip chip-done">Done</span></div>
+          <div class="work-item"><span class="id">4.3</span><div><div class="title">Level-4 Dimension: d(4) = 5,914</div><div class="desc">Proved by Robert P. P. McKone for equal masses, planar, 1/r (OEIS A395423, Nov 2026). Our modular computations support the result. <strong>Correction, December 2026:</strong> they do not give the same value for 1/r². Level 4 depends on the potential. In the plane with equal masses we get 5,914 for 1/r³, 1/r⁴, Yukawa and a generic power of r, but 5,895 for 1/r² and 5,453 for log r (computed, not proved). On a line, counting all orderings of the bodies, our modular runs give less: 5,026 for three identical bodies, 5,027 when only the masses are made generic, and 5,042 when the pair couplings (the strength of each pair's interaction) are generic too.</div></div><span class="chip chip-done">Done</span></div>
         </div>
       </div>
 
@@ -826,8 +826,8 @@ body::before {
             <tr><td>Mass ratios</td><td style="color:var(--text-secondary)">0.001 to 10⁶ (25+ configs)</td><td class="inv-yes">✓ to level 3</td><td class="inv-yes">✓ (3 configs)</td><td class="inv-unknown">-</td></tr>
             <tr><td>Spatial dimension d</td><td style="color:var(--text-secondary)">d = 1, 2, 3</td><td class="inv-yes">✓ to level 3</td><td class="inv-yes">✓ to level 3 (1/r; all orderings on a line)</td><td class="inv-unknown">differs at N=5, level 3</td></tr>
             <tr><td>Potential type</td><td style="color:var(--text-secondary)">1/r, 1/r², 1/r³, 1/r⁴, log(r), composite</td><td class="inv-yes">✓ to level 3</td><td class="inv-yes">✓ to level 2; log r with equal pair couplings differs at level 3</td><td class="inv-unknown">1/r only</td></tr>
-            <tr><td>Charge sign</td><td style="color:var(--text-secondary)">All-attract, all-repulse, mixed</td><td class="inv-yes">✓ Invariant</td><td class="inv-unknown">Not tested</td><td class="inv-unknown">-</td></tr>
-            <tr><td>Charge magnitude</td><td style="color:var(--text-secondary)">|q| = 1–20 (all 20 values)</td><td class="inv-yes">✓ Invariant</td><td class="inv-unknown">Not tested</td><td class="inv-unknown">-</td></tr>
+            <tr><td>Charge sign</td><td style="color:var(--text-secondary)">All-attract, all-repulse, mixed</td><td class="inv-yes">✓ to level 3</td><td class="inv-unknown">Not tested</td><td class="inv-unknown">-</td></tr>
+            <tr><td>Charge magnitude</td><td style="color:var(--text-secondary)">|q| = 1–20 (all 20 values)</td><td class="inv-yes">✓ to level 3</td><td class="inv-unknown">Not tested</td><td class="inv-unknown">-</td></tr>
           </tbody>
         </table>
       </div>
@@ -908,7 +908,7 @@ body::before {
         <div>
           <div class="paper-title">S₃-equivariant jet filtration of the three-body Poisson algebra: tier decomposition, integer scaling exponents, and syzygy structure</div>
           <div class="paper-file">paper2_s3_filtration.tex</div>
-          <div class="paper-desc">52+44+16+4 = 116 tier decomposition. CG verification: 24A + 28A' + 52E. E-fraction = 2/3 at every bracket level. 32 syzygies + 8 true zeros. Integer-quantized scaling exponents α = 0, 1, 2, 3.</div>
+          <div class="paper-desc">52+44+16+4 = 116 tier decomposition. CG verification: 24A + 28A' + 52E. E-fraction = 2/3 at every bracket level. 40 linear relations among the 156 brackets (the earlier split into 32 syzygies + 8 true zeros was not real: no bracket is zero). Integer-quantized scaling exponents α = 0, 1, 2, 3.</div>
         </div>
         <span class="paper-status paper-draft">Draft</span>
       </div>
@@ -936,7 +936,7 @@ body::before {
       <div class="paper-entry">
         <div class="paper-num">5</div>
         <div>
-          <div class="paper-title">Quantum deformation of the three-body Poisson algebra: Moyal bracket correction, universality across singular potentials, and the 117th generator</div>
+          <div class="paper-title">Quantum deformation of the three-body Poisson algebra: Moyal bracket correction, universality across singular potentials, and the 117th generator (withdrawn December 2026)</div>
           <div class="paper-file">quantum_algebra.py &middot; (paper5 draft not yet started)</div>
           <div class="paper-desc"><strong>Withdrawn, December 2026.</strong> The quantum rank is [3, 6, 17, 116], the same as the classical one. The +1 and the 117th generator came from an error in quantum_algebra.py, so this paper has no result to report.</div>
         </div>
